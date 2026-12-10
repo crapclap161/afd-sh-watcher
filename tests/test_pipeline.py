@@ -358,3 +358,14 @@ def test_overrides_persist_and_unverified_does_not_override(root):
     evs = list(store.events.values())
     evs[0] = evs[0].model_copy(update={"resulting_status": "unverified", "stage": "unclear", "event_date": "2026-12-31"})
     assert project(evs)[0] != "unverified"
+
+
+def test_queued_doc_not_in_feed_is_refetched(root):
+    run(root, [item()], None)  # ohne Provider: bleibt in der Queue
+    store = Store(root)
+    assert store.documents[DID]["status"] == "queued"
+    from monitor.config import load_settings
+    fp = FakeProvider({DID: result(DID)})
+    pipe = Pipeline(store, load_settings(), [src()], lambda c, k: [], fp, ai(), today="2026-02-01", refetch=lambda cfg, url: TEXT)
+    pipe.run()
+    assert fp.calls and len(store.policies) == 1
