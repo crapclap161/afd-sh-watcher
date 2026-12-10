@@ -340,11 +340,19 @@ class Pipeline:
         payload = [{"policy_id": p.id, "title": p.title, "beschreibung": p.short_description, "instrument": p.instrument,
                     "ebene": p.government_level, "status": p.current_status} for p in (pols[i] for i in ids)]
         try:
-            if self.provider.name != "fake":
-                self.budget.reserve(len(str(payload)) // 2 + 800, self.ai_cfg.max_output_tokens_per_call)
-            res, usage = self.provider.consolidate(payload, self.ai_cfg.max_output_tokens_per_call)
-            if self.provider.name != "fake":
-                self.budget.record(usage.input_tokens, usage.output_tokens)
+            c = self.ai_cfg
+            if getattr(self.provider, "consolidation_model", None):
+                if c.consolidation_input_price_per_mtok is None or c.consolidation_output_price_per_mtok is None:
+                    return  # anderes Modell ohne bekannte Preise: keine Kosten riskieren
+                self.budget.prices = (c.consolidation_input_price_per_mtok, c.consolidation_output_price_per_mtok)
+            try:
+                if self.provider.name != "fake":
+                    self.budget.reserve(len(str(payload)) // 2 + 800, c.max_output_tokens_per_call)
+                res, usage = self.provider.consolidate(payload, c.max_output_tokens_per_call)
+                if self.provider.name != "fake":
+                    self.budget.record(usage.input_tokens, usage.output_tokens)
+            finally:
+                self.budget.prices = None
             self.stats["ai_requests"] += 1
         except BudgetExceeded as e:
             self.stats["budget_stop"] = str(e)

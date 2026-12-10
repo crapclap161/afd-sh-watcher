@@ -57,7 +57,12 @@ class AIConfig(BaseModel):
     max_requests_per_run: int = 12
     max_input_tokens_per_day: int = 120_000
     max_output_tokens_per_day: int = 30_000
-    max_output_tokens_per_call: int = 2_000
+    max_output_tokens_per_call: int = 8_000  # Reasoning-Tokens zählen mit
+    reasoning_effort: str | None = None
+    consolidation_model: str = ""
+    consolidation_reasoning_effort: str | None = None
+    consolidation_input_price_per_mtok: float | None = None
+    consolidation_output_price_per_mtok: float | None = None
     daily_budget_usd: float | None = None
     monthly_budget_usd: float | None = None
     input_price_per_mtok: float | None = None
@@ -77,6 +82,12 @@ class AIConfig(BaseModel):
             provider=(env.get("AI_PROVIDER") or "none").strip().lower(),
             allow_paid=(env.get("AI_ALLOW_PAID") or "").strip().lower() in ("1", "true", "yes"),
             model=(env.get("AI_MODEL") or "").strip(),
+            max_output_tokens_per_call=i("AI_MAX_OUTPUT_TOKENS_PER_CALL", 8_000),
+            reasoning_effort=(env.get("AI_REASONING_EFFORT") or "").strip().lower() or None,
+            consolidation_model=(env.get("AI_CONSOLIDATION_MODEL") or "").strip(),
+            consolidation_reasoning_effort=(env.get("AI_CONSOLIDATION_REASONING_EFFORT") or "").strip().lower() or None,
+            consolidation_input_price_per_mtok=f("AI_CONSOLIDATION_INPUT_PRICE_PER_MTOK"),
+            consolidation_output_price_per_mtok=f("AI_CONSOLIDATION_OUTPUT_PRICE_PER_MTOK"),
             max_requests_per_day=i("AI_MAX_REQUESTS_PER_DAY", 30),
             max_requests_per_run=i("AI_MAX_REQUESTS_PER_RUN", 12),
             max_input_tokens_per_day=i("AI_MAX_INPUT_TOKENS_PER_DAY", 120_000),
