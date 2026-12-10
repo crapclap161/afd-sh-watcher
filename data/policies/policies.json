@@ -340,6 +340,19 @@
           ],
           "name": "AfD Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -347,7 +360,8 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_0700629c6ace1b30"
+        "ev_0700629c6ace1b30",
+        "ev_239d318181a5fad3"
       ],
       "first_event_date": "2026-12-08",
       "geography": "Sachsen-Anhalt",
@@ -360,7 +374,7 @@
           "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
           "document_id": "doc_0fdeeac1fb13e110",
           "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
-          "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+          "locator": null,
           "support": "attributed"
         }
       ],
@@ -369,7 +383,7 @@
       "schema_version": 1,
       "short_description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen.",
       "title": "Abschaffung der Inklusion an Schulen",
-      "updated_at": "2026-12-10T22:17:18Z"
+      "updated_at": "2026-12-10T22:40:21Z"
     },
     {
       "actors": [
@@ -385,6 +399,19 @@
           ],
           "name": "AfD Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -392,7 +419,8 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_0ac56c6a3e388875"
+        "ev_0ac56c6a3e388875",
+        "ev_c54136e393fccafa"
       ],
       "first_event_date": "2026-12-08",
       "geography": "Sachsen-Anhalt",
@@ -405,7 +433,7 @@
           "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
           "document_id": "doc_0fdeeac1fb13e110",
           "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
-          "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+          "locator": null,
           "support": "attributed"
         }
       ],
@@ -414,7 +442,7 @@
       "schema_version": 1,
       "short_description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, an Schulen Sonderklassen für geflüchtete Kinder einzuführen.",
       "title": "Einführung von Sonderklassen für geflüchtete Kinder",
-      "updated_at": "2026-12-10T22:17:18Z"
+      "updated_at": "2026-12-10T22:40:21Z"
     },
     {
       "actors": [

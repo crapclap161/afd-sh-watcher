@@ -187,6 +187,98 @@
     {
       "analysis_metadata": {
         "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+          "text": "Laut Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen."
+        }
+      ],
+      "description": "Laut Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen.",
+      "event_date": "2026-12-08",
+      "event_date_precision": "day",
+      "event_type": "Bericht über eine Ankündigung im Wahlprogramm",
+      "evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+          "document_id": "doc_0fdeeac1fb13e110",
+          "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_239d318181a5fad3",
+      "origin": "ai_validated",
+      "policy_id": "pol_af8ea9e266f6",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T22:40:21Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+          "text": "Laut Ticker hat die AfD in ihrem Wahlprogramm angekündigt, an Schulen Sonderklassen für geflüchtete Kinder einzuführen."
+        }
+      ],
+      "description": "Laut Ticker hat die AfD in ihrem Wahlprogramm angekündigt, an Schulen Sonderklassen für geflüchtete Kinder einzuführen.",
+      "event_date": "2026-12-08",
+      "event_date_precision": "day",
+      "event_type": "Bericht über eine Ankündigung im Wahlprogramm",
+      "evidence": [
+        {
+          "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+          "document_id": "doc_0fdeeac1fb13e110",
+          "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_c54136e393fccafa",
+      "origin": "ai_validated",
+      "policy_id": "pol_bfadc3f94eaa",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T22:40:21Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
         "prompt_hash": "e2716749f3cc7f1d",
         "provider": "openai",
         "schema_version": "1"
