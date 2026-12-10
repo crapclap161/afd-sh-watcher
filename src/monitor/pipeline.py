@@ -359,6 +359,7 @@ class Pipeline:
         if self.provider is not None and not self.no_ai:
             self.stats["requeued"] = self.requeue_stale()
         status = self.fetch_all()
+        self.consolidate()  # zuerst: bereits vorhandene Doppelte bereinigen, bevor das Budget für neue Artikel verbraucht wird
         self.analyze_queue()
         self.consolidate()
         self.store.queue = sorted(d for d, v in self.store.documents.items() if v["status"] == "queued")

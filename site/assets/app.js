@@ -1,5 +1,5 @@
 import { load, loadYears } from './api.js';
-import { el, badge, extLink, fmtDate, fmtTime, sourceList, paginate, STATUS, STAGE, LEVEL, KIND } from './render.js';
+import { el, badge, extLink, sectionLabel, fmtDate, fmtTime, sourceList, paginate, STATUS, STAGE, LEVEL, KIND } from './render.js';
 
 const KEY = 'afd-monitor-theme';
 const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -124,7 +124,9 @@ function latestUpdate(p, ev) {
 
 function originLink(refs, dm) {
   const d = refs.map(r => dm[r.document_id]).find(Boolean);
-  return d ? el('p', { class: 'origin' }, 'Ursprungsmeldung: ', extLink(d.url, d.title || d.source_id), ' ', el('span', { class: 'muted' }, '(' + (KIND[d.source_kind] || d.source_kind) + ')')) : null;
+  if (!d) return null;
+  const r = refs.find(x => dm[x.document_id] === d), sec = sectionLabel(r && r.locator);
+  return el('p', { class: 'origin' }, 'Ursprungsmeldung: ', extLink(d.url, sec || d.title || d.source_id), ' ', el('span', { class: 'muted' }, '(' + (sec ? 'in: ' + (d.title || d.source_id) + ', ' : '') + (KIND[d.source_kind] || d.source_kind) + ')'));
 }
 
 function detail(main, live, p, events, dm) {
