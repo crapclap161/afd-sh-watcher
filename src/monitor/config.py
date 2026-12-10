@@ -37,6 +37,7 @@ class SourceCfg(BaseModel):
     regional: bool = False  # Quelle ist ausschließlich Sachsen-Anhalt-bezogen
     verification_date: str | None = None
     terms_note: str | None = None
+    archive_supported: str = "unknown"
 
 
 def load_settings(root: Path = ROOT) -> Settings:
@@ -50,6 +51,7 @@ def load_sources(root: Path = ROOT) -> list[SourceCfg]:
 
 class AIConfig(BaseModel):
     provider: str = "none"
+    allow_paid: bool = False
     model: str = ""
     max_requests_per_day: int = 30
     max_requests_per_run: int = 12
@@ -73,6 +75,7 @@ class AIConfig(BaseModel):
 
         return cls(
             provider=(env.get("AI_PROVIDER") or "none").strip().lower(),
+            allow_paid=(env.get("AI_ALLOW_PAID") or "").strip().lower() in ("1", "true", "yes"),
             model=(env.get("AI_MODEL") or "").strip(),
             max_requests_per_day=i("AI_MAX_REQUESTS_PER_DAY", 30),
             max_requests_per_run=i("AI_MAX_REQUESTS_PER_RUN", 12),

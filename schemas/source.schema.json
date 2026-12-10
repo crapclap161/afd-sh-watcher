@@ -1,0 +1,129 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "content_hash": {
+      "title": "Content Hash",
+      "type": "string"
+    },
+    "date_precision": {
+      "default": "day",
+      "enum": [
+        "day",
+        "month",
+        "year"
+      ],
+      "title": "Date Precision",
+      "type": "string"
+    },
+    "document_number": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Document Number"
+    },
+    "first_seen_at": {
+      "title": "First Seen At",
+      "type": "string"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "last_fetched_at": {
+      "title": "Last Fetched At",
+      "type": "string"
+    },
+    "link_status": {
+      "default": "ok",
+      "enum": [
+        "ok",
+        "restricted",
+        "unavailable",
+        "unknown"
+      ],
+      "title": "Link Status",
+      "type": "string"
+    },
+    "procedure_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Procedure Id"
+    },
+    "published_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Published At"
+    },
+    "published_date": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Published Date"
+    },
+    "schema_version": {
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "source_kind": {
+      "enum": [
+        "official",
+        "party",
+        "media",
+        "other"
+      ],
+      "title": "Source Kind",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "url": {
+      "title": "Url",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "source_id",
+    "url",
+    "title",
+    "source_kind",
+    "first_seen_at",
+    "last_fetched_at",
+    "content_hash"
+  ],
+  "title": "SourceDocument",
+  "type": "object"
+}

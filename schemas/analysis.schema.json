@@ -1,0 +1,343 @@
+{
+  "$defs": {
+    "AIActor": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "initiator",
+            "supporter",
+            "opponent",
+            "decision_maker",
+            "implementer"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "role"
+      ],
+      "title": "AIActor",
+      "type": "object"
+    },
+    "AIClaim": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/AIEvidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "evidence"
+      ],
+      "title": "AIClaim",
+      "type": "object"
+    },
+    "AIEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "exact_support_span": {
+          "title": "Exact Support Span",
+          "type": "string"
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Locator"
+        }
+      },
+      "required": [
+        "document_id",
+        "locator",
+        "exact_support_span"
+      ],
+      "title": "AIEvidence",
+      "type": "object"
+    },
+    "AINews": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Category"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/AIClaim"
+          },
+          "title": "Claims",
+          "type": "array"
+        },
+        "summary_de": {
+          "title": "Summary De",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "summary_de",
+        "category",
+        "claims"
+      ],
+      "title": "AINews",
+      "type": "object"
+    },
+    "AIPolicyCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "actors": {
+          "items": {
+            "$ref": "#/$defs/AIActor"
+          },
+          "title": "Actors",
+          "type": "array"
+        },
+        "ambiguity_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ambiguity Reason"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/AIClaim"
+          },
+          "title": "Claims",
+          "type": "array"
+        },
+        "event_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Event Date"
+        },
+        "existing_policy_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Existing Policy Id"
+        },
+        "geography": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Geography"
+        },
+        "instrument": {
+          "enum": [
+            "law",
+            "motion",
+            "regulation",
+            "budget",
+            "administrative_measure",
+            "other"
+          ],
+          "title": "Instrument",
+          "type": "string"
+        },
+        "procedure_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Procedure Ids",
+          "type": "array"
+        },
+        "proposed_event_type": {
+          "title": "Proposed Event Type",
+          "type": "string"
+        },
+        "proposed_stage": {
+          "enum": [
+            "announced",
+            "submitted",
+            "referred",
+            "debated",
+            "amended",
+            "adopted",
+            "promulgated",
+            "effective",
+            "implementing",
+            "implemented",
+            "rejected",
+            "withdrawn",
+            "lapsed",
+            "repealed",
+            "unclear"
+          ],
+          "title": "Proposed Stage",
+          "type": "string"
+        },
+        "proposed_status": {
+          "enum": [
+            "planned",
+            "in_progress",
+            "done",
+            "rejected",
+            "unverified"
+          ],
+          "title": "Proposed Status",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "existing_policy_id",
+        "title",
+        "instrument",
+        "geography",
+        "procedure_ids",
+        "actors",
+        "proposed_event_type",
+        "event_date",
+        "proposed_stage",
+        "proposed_status",
+        "claims",
+        "ambiguity_reason"
+      ],
+      "title": "AIPolicyCandidate",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "government_level": {
+      "anyOf": [
+        {
+          "enum": [
+            "state",
+            "municipal",
+            "federal_impact"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Government Level"
+    },
+    "needs_review": {
+      "title": "Needs Review",
+      "type": "boolean"
+    },
+    "news": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AINews"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "policy_candidates": {
+      "items": {
+        "$ref": "#/$defs/AIPolicyCandidate"
+      },
+      "title": "Policy Candidates",
+      "type": "array"
+    },
+    "region": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Region"
+    },
+    "relevance": {
+      "enum": [
+        "relevant",
+        "irrelevant",
+        "uncertain"
+      ],
+      "title": "Relevance",
+      "type": "string"
+    },
+    "relevance_reason": {
+      "title": "Relevance Reason",
+      "type": "string"
+    },
+    "review_reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Review Reasons",
+      "type": "array"
+    }
+  },
+  "required": [
+    "relevance",
+    "relevance_reason",
+    "region",
+    "government_level",
+    "news",
+    "policy_candidates",
+    "needs_review",
+    "review_reasons"
+  ],
+  "title": "AnalysisResult",
+  "type": "object"
+}

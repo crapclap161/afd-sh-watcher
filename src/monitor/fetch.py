@@ -49,7 +49,7 @@ class Fetcher:
                  transport: httpx.BaseTransport | None = None, resolver=socket.getaddrinfo, sleep=time.sleep):
         self.ua, self.rate, self.max_bytes = user_agent, rate_limit, max_bytes
         self.client = httpx.Client(timeout=20, follow_redirects=False, transport=transport,
-                                   headers={"User-Agent": user_agent})
+                                   headers={"User-Agent": user_agent, "Accept-Encoding": "identity"})
         self.resolver, self.sleep = resolver, sleep
         self._last: dict[str, float] = {}
         self._robots: dict[str, robotparser.RobotFileParser | None] = {}
@@ -80,7 +80,8 @@ class Fetcher:
         rp = self._robots[origin]
         return rp is not None and rp.can_fetch(self.ua, url)
 
-    def _get(self, url: str, allowed_hosts: list[str], robots: bool = True, headers=None) -> httpx.Response:
+    def _get(self, url: str, allowed_hosts: list[str], robots: bool = True, headers=None, max_bytes: int | None = None) -> httpx.Response:
+        limit = max_bytes or self.max_bytes
         for _ in range(6):
             check_url(url, allowed_hosts, self.resolver)
             if robots and not self._allowed_by_robots(url, allowed_hosts):
@@ -93,7 +94,7 @@ class Fetcher:
                         buf = bytearray()
                         for chunk in r.iter_bytes():
                             buf += chunk
-                            if len(buf) > self.max_bytes:
+                            if len(buf) > limit:
                                 raise FetchError("response too large")
                         resp = httpx.Response(r.status_code, headers=r.headers, content=bytes(buf), request=r.request)
                 except httpx.HTTPError as e:
@@ -113,8 +114,8 @@ class Fetcher:
             return resp
         raise FetchError("too many redirects")
 
-    def get(self, url: str, allowed_hosts: list[str]) -> httpx.Response:
-        r = self._get(url, allowed_hosts)
+    def get(self, url: str, allowed_hosts: list[str], max_bytes: int | None = None) -> httpx.Response:
+        r = self._get(url, allowed_hosts, max_bytes=max_bytes)
         if r.status_code in (401, 403, 429):
             raise FetchError(f"http {r.status_code}")  # keine Umgehung
         if r.status_code >= 400:

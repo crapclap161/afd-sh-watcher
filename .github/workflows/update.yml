@@ -1,0 +1,137 @@
+name: Update
+# Läuft täglich um 09:00, 15:00 und 21:00 Uhr Europe/Berlin.
+# Die Zeitplan-Syntax mit "timezone" konnte hier nicht gegen die GitHub-Doku verifiziert werden. Daher: UTC-Cron für Sommer- und
+# Winterzeit plus Guard (monitor.cli should-run), der nur im Fenster nach 09/15/21 Uhr Ortszeit und höchstens einmal pro Fenster läuft.
+# GitHub-Schedules sind "best effort"; verpasste Daten holt der nächste Lauf nach.
+on:
+  schedule:
+    - cron: "5 7,8,13,14,19,20 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "update, backfill oder rebuild"
+        type: choice
+        options: [update, backfill, rebuild]
+        default: update
+      from_date:
+        description: "Backfill ab (YYYY-MM-DD)"
+        type: string
+        required: false
+      to_date:
+        description: "Backfill bis (YYYY-MM-DD)"
+        type: string
+        required: false
+concurrency:
+  group: afd-monitor-write
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.lock && pip install -e . --no-deps
+      - name: Zeitfenster-Guard (nur Schedule)
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "run=$(python -m monitor.cli should-run)" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Eingaben validieren
+        if: steps.guard.outputs.run == 'true'
+        env:
+          MODE: ${{ github.event.inputs.mode || 'update' }}
+          FROM_DATE: ${{ github.event.inputs.from_date }}
+          TO_DATE: ${{ github.event.inputs.to_date }}
+        run: |
+          case "$MODE" in update|backfill|rebuild) ;; *) echo "ungültiger Modus"; exit 1;; esac
+          for d in "$FROM_DATE" "$TO_DATE"; do
+            if [ -n "$d" ] && ! echo "$d" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'; then echo "ungültiges Datum"; exit 1; fi
+          done
+      - name: Tests
+        if: steps.guard.outputs.run == 'true'
+        run: pytest -q
+      - name: Abruf und Analyse (update/backfill)
+        if: steps.guard.outputs.run == 'true' && (github.event.inputs.mode || 'update') != 'rebuild'
+        env:
+          MODE: ${{ github.event.inputs.mode || 'update' }}
+          FROM_DATE: ${{ github.event.inputs.from_date }}
+          TO_DATE: ${{ github.event.inputs.to_date }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'none' }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_ALLOW_PAID: ${{ vars.AI_ALLOW_PAID }}
+          AI_MAX_REQUESTS_PER_DAY: ${{ vars.AI_MAX_REQUESTS_PER_DAY }}
+          AI_MAX_REQUESTS_PER_RUN: ${{ vars.AI_MAX_REQUESTS_PER_RUN }}
+          AI_MAX_INPUT_TOKENS_PER_DAY: ${{ vars.AI_MAX_INPUT_TOKENS_PER_DAY }}
+          AI_MAX_OUTPUT_TOKENS_PER_DAY: ${{ vars.AI_MAX_OUTPUT_TOKENS_PER_DAY }}
+          AI_DAILY_BUDGET_USD: ${{ vars.AI_DAILY_BUDGET_USD }}
+          AI_MONTHLY_BUDGET_USD: ${{ vars.AI_MONTHLY_BUDGET_USD }}
+          AI_INPUT_PRICE_PER_MTOK: ${{ vars.AI_INPUT_PRICE_PER_MTOK }}
+          AI_OUTPUT_PRICE_PER_MTOK: ${{ vars.AI_OUTPUT_PRICE_PER_MTOK }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ "$MODE" = "backfill" ]; then
+            args=(backfill)
+            [ -n "$FROM_DATE" ] && args+=(--from "$FROM_DATE")
+            [ -n "$TO_DATE" ] && args+=(--to "$TO_DATE")
+            python -m monitor.cli "${args[@]}"
+          else
+            python -m monitor.cli update
+          fi
+      - name: Datenintegrität prüfen
+        if: steps.guard.outputs.run == 'true'
+        run: python -m monitor.cli validate
+      - name: Daten committen (nur data/, ohne Force-Push)
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Keine Datenänderung"; exit 0; fi
+          git commit -m "Daten-Update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase || { echo "Rebase-Konflikt, Abbruch"; git rebase --abort; exit 1; }
+          done
+          exit 1
+      - id: pages
+        if: steps.guard.outputs.run == 'true'
+        uses: actions/configure-pages@v5
+      - name: Website bauen (offline, ohne Secrets)
+        if: steps.guard.outputs.run == 'true'
+        env:
+          BASE_URL: ${{ vars.BASE_URL || steps.pages.outputs.base_url }}
+        run: python -m monitor.cli build --base-url "$BASE_URL" --out dist
+      - if: steps.guard.outputs.run == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Job-Zusammenfassung
+        if: steps.guard.outputs.run == 'true'
+        run: python -m monitor.cli validate >> "$GITHUB_STEP_SUMMARY"
+    outputs:
+      deploy: ${{ steps.guard.outputs.run }}
+  deploy:
+    needs: update
+    if: needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
