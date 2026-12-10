@@ -3,11 +3,11 @@
     "_run": {
       "ai_blocked": null,
       "ai_requests": 12,
-      "at": "2026-12-10T22:04:06Z",
-      "changed_docs": 1,
-      "fetched": 140,
-      "last_success_at": "2026-12-10T22:04:06Z",
-      "new_docs": 139,
+      "at": "2026-12-10T22:20:01Z",
+      "changed_docs": 2,
+      "fetched": 166,
+      "last_success_at": "2026-12-10T22:20:01Z",
+      "new_docs": 40,
       "run_status": "ok"
     },
     "sources": {
@@ -29,10 +29,10 @@
       },
       "landtag_pm": {
         "archive": "ja (Jahreslisten auf derselben Seite, derzeit nur aktuelles Jahr ausgewertet)",
-        "checked_from": "2026-04-13",
+        "checked_from": "2026-01-12",
         "checked_to": "2026-12-03",
         "desired_from": "2016-01-01",
-        "documents": 15,
+        "documents": 29,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mdr_sachsen_anhalt": {
@@ -50,6 +50,14 @@
         "desired_from": "2016-01-01",
         "documents": 0,
         "gaps": "Nicht geprüft."
+      },
+      "tagesschau_innenpolitik": {
+        "archive": "nein (RSS enthält nur aktuelle Beiträge)",
+        "checked_from": "2026-12-08",
+        "checked_to": "2026-12-10",
+        "desired_from": "2016-01-01",
+        "documents": 26,
+        "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "volksstimme": {
         "archive": "Quelle deaktiviert",

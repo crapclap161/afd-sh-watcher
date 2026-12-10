@@ -1,4 +1,701 @@
 {
-  "items": [],
+  "items": [
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Artikelanfang",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_0490e446514e_20a103b98032d617_c2",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Fraktion im Landtag von Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_9a7aaa414b1675d3"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_0490e446514e",
+      "instrument": "motion",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Artikelanfang",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_0490e446514e_20a103b98032d617_c2",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Dem Bericht zufolge reichte die AfD-Fraktion in Sachsen-Anhalt am 10. Dezember 2026 einen Antrag zur Kündigung mehrerer Rundfunkstaatsverträge ein.",
+      "title": "Kündigung mehrerer Rundfunkstaatsverträge durch Sachsen-Anhalt",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_121cceae5a81_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Wagenknecht zeigt sich bei Migration und Inklusion offen für Gespräche mit der AfD",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_81c56299575f11cb"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_121cceae5a81",
+      "instrument": "other",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_121cceae5a81_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Wagenknecht zeigt sich bei Migration und Inklusion offen für Gespräche mit der AfD",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Der Liveticker schreibt der AfD den Plan zu, den gemeinsamen Unterricht von Kindern mit und ohne Behinderung abzuschaffen.",
+      "title": "Abschaffung des gemeinsamen Unterrichts von Kindern mit und ohne Behinderung",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1b90671012fc_1ef6ef210dca714e_c1",
+              "document_id": "doc_1ef6ef210dca714e",
+              "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+              "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_142efef294cf6100"
+      ],
+      "first_event_date": "2026-12-07",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_1b90671012fc",
+      "instrument": "other",
+      "last_event_date": "2026-12-07",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_1b90671012fc_1ef6ef210dca714e_c1",
+          "document_id": "doc_1ef6ef210dca714e",
+          "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+          "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Laut MDR will die AfD den staatlichen Einzug der Kirchensteuer abschaffen lassen.",
+      "title": "Abschaffung des staatlichen Einzugs der Kirchensteuer",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund (AfD)",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_b70649410b930f31"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_2a250c34c361",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Ministerpräsident Ulrich Siegmund hat nach eigenen Angaben mit dem Aufbau einer Stabsstelle für Großansiedlungen in der Staatskanzlei begonnen.",
+      "title": "Aufbau einer Stabsstelle für Großansiedlungen in der Staatskanzlei",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_339c9fd18a97_1e767657d756275e_c1",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_339c9fd18a97_1e767657d756275e_c2",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Fraktion im Landtag von Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_b91489acbec61bef"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_339c9fd18a97",
+      "instrument": "motion",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_339c9fd18a97_1e767657d756275e_c1",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_339c9fd18a97_1e767657d756275e_c2",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Die AfD-Fraktion im Landtag von Sachsen-Anhalt hat einen Antrag zur Kündigung der Rundfunkstaatsverträge eingereicht.",
+      "title": "Antrag zur Kündigung der Rundfunkstaatsverträge",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_4858387a3626_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Landesschülerrat kritisiert die Bildungspläne der AfD – Rausch: Es wird noch beraten",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "unclear",
+      "current_status": "unverified",
+      "event_ids": [
+        "ev_bf91fb91322641ca"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_4858387a3626",
+      "instrument": "other",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_4858387a3626_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Landesschülerrat kritisiert die Bildungspläne der AfD – Rausch: Es wird noch beraten",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Eine Vertreterin des Landesschülerrats schrieb dem AfD-Wahlprogramm den Vorschlag zu, Kinder im Asylverfahren oder mit Migrationshintergrund in eigenen Klassen zu unterrichten.",
+      "title": "Der AfD zugeschriebener Vorschlag für getrennte Klassen für Kinder im Asylverfahren oder mit Migrationshintergrund",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_0700629c6ace1b30"
+      ],
+      "first_event_date": "2026-12-08",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_af8ea9e266f6",
+      "instrument": "other",
+      "last_event_date": "2026-12-08",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+          "document_id": "doc_0fdeeac1fb13e110",
+          "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+          "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen.",
+      "title": "Abschaffung der Inklusion an Schulen",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_0ac56c6a3e388875"
+      ],
+      "first_event_date": "2026-12-08",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_bfadc3f94eaa",
+      "instrument": "other",
+      "last_event_date": "2026-12-08",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+          "document_id": "doc_0fdeeac1fb13e110",
+          "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+          "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, an Schulen Sonderklassen für geflüchtete Kinder einzuführen.",
+      "title": "Einführung von Sonderklassen für geflüchtete Kinder",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_db053aaa99ec_1e767657d756275e_c1",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_db053aaa99ec_1e767657d756275e_c2",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Fraktion im Landtag von Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_0ac0db63b81e57a1"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_db053aaa99ec",
+      "instrument": "other",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_db053aaa99ec_1e767657d756275e_c1",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_db053aaa99ec_1e767657d756275e_c2",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Nach Angaben des medienpolitischen Sprechers der AfD-Fraktion, Tobias Rausch, soll eine Kommission offene Sach- und Rechtsfragen klären und eine Neuorganisation des öffentlich-rechtlichen Rundfunks vorbereiten.",
+      "title": "Kommission zur Vorbereitung einer Neuorganisation des öffentlich-rechtlichen Rundfunks",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Nothdurft bekräftigt vor den Ländern Pläne zur Kündigung aller Rundfunkstaatsverträge",
+              "support": "attributed"
+            }
+          ],
+          "name": "Landesregierung Sachsen-Anhalt",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Nothdurft bekräftigt vor den Ländern Pläne zur Kündigung aller Rundfunkstaatsverträge",
+              "support": "attributed"
+            }
+          ],
+          "name": "Laurens Nothdurft (AfD)",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_13b052c9454aad81"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_e36eb968810d",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Nothdurft bekräftigt vor den Ländern Pläne zur Kündigung aller Rundfunkstaatsverträge",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
+      "title": "Kündigung sämtlicher Rundfunkstaatsverträge durch Sachsen-Anhalt",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e460534459af_20a103b98032d617_c1",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e460534459af_20a103b98032d617_c2",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_135d9ebdf82a5cd4"
+      ],
+      "first_event_date": "2026-12-10",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_e460534459af",
+      "instrument": "other",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_e460534459af_20a103b98032d617_c1",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_e460534459af_20a103b98032d617_c2",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Die AfD Sachsen-Anhalt hat laut Bericht einen „Grundfunk“ als Ersatz angekündigt.",
+      "title": "Einrichtung eines „Grundfunks“ als Ersatz in Sachsen-Anhalt",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f007455356b1_1ef6ef210dca714e_c1",
+              "document_id": "doc_1ef6ef210dca714e",
+              "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+              "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_9aef17957686e7cf"
+      ],
+      "first_event_date": "2026-12-07",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_f007455356b1",
+      "instrument": "budget",
+      "last_event_date": "2026-12-07",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_f007455356b1_1ef6ef210dca714e_c1",
+          "document_id": "doc_1ef6ef210dca714e",
+          "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+          "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Laut MDR plant die AfD, die staatlichen Zahlungen an die Kirchen neu zu verteilen.",
+      "title": "Neuverteilung staatlicher Zahlungen an die Kirchen",
+      "updated_at": "2026-12-10T22:17:18Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+              "document_id": "doc_07c5d5100c8ee5a7",
+              "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+              "locator": "Zwischenüberschrift",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+              "document_id": "doc_07c5d5100c8ee5a7",
+              "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+              "locator": "Einleitung",
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-10T22:17:18Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_cb27ff80b700afbc"
+      ],
+      "first_event_date": "2026-12-08",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_fa363449ae92",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-08",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+          "document_id": "doc_07c5d5100c8ee5a7",
+          "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+          "locator": "Zwischenüberschrift",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+          "document_id": "doc_07c5d5100c8ee5a7",
+          "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+          "locator": "Einleitung",
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Laut einer Zwischenüberschrift will die AfD nach einer Wahl Ulrich Siegmunds zum Ministerpräsidenten von Sachsen-Anhalt Rundfunkverträge kündigen.",
+      "title": "Kündigung von Rundfunkverträgen",
+      "updated_at": "2026-12-10T22:17:18Z"
+    }
+  ],
   "schema_version": 1
 }

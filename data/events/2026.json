@@ -1,0 +1,738 @@
+{
+  "items": [
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1b90671012fc_1ef6ef210dca714e_c1",
+              "document_id": "doc_1ef6ef210dca714e",
+              "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+              "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1b90671012fc_1ef6ef210dca714e_c1",
+          "text": "Laut MDR will die AfD den staatlichen Einzug der Kirchensteuer abschaffen lassen."
+        }
+      ],
+      "description": "Laut MDR will die AfD den staatlichen Einzug der Kirchensteuer abschaffen lassen.",
+      "event_date": "2026-12-07",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung",
+      "evidence": [
+        {
+          "claim_id": "pol_1b90671012fc_1ef6ef210dca714e_c1",
+          "document_id": "doc_1ef6ef210dca714e",
+          "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+          "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_142efef294cf6100",
+      "origin": "ai_validated",
+      "policy_id": "pol_1b90671012fc",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f007455356b1_1ef6ef210dca714e_c1",
+              "document_id": "doc_1ef6ef210dca714e",
+              "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+              "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f007455356b1_1ef6ef210dca714e_c1",
+          "text": "Laut MDR plant die AfD, die staatlichen Zahlungen an die Kirchen neu zu verteilen."
+        }
+      ],
+      "description": "Laut MDR plant die AfD, die staatlichen Zahlungen an die Kirchen neu zu verteilen.",
+      "event_date": "2026-12-07",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung",
+      "evidence": [
+        {
+          "claim_id": "pol_f007455356b1_1ef6ef210dca714e_c1",
+          "document_id": "doc_1ef6ef210dca714e",
+          "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
+          "locator": "Kirche befürchtet Einschnitte bei sozialen Angeboten",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9aef17957686e7cf",
+      "origin": "ai_validated",
+      "policy_id": "pol_f007455356b1",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+          "text": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen."
+        }
+      ],
+      "description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen.",
+      "event_date": "2026-12-08",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung im Wahlprogramm",
+      "evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_0fdeeac1fb13e110_c1",
+          "document_id": "doc_0fdeeac1fb13e110",
+          "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+          "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0700629c6ace1b30",
+      "origin": "ai_validated",
+      "policy_id": "pol_af8ea9e266f6",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+              "document_id": "doc_0fdeeac1fb13e110",
+              "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+              "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+          "text": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, an Schulen Sonderklassen für geflüchtete Kinder einzuführen."
+        }
+      ],
+      "description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, an Schulen Sonderklassen für geflüchtete Kinder einzuführen.",
+      "event_date": "2026-12-08",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung im Wahlprogramm",
+      "evidence": [
+        {
+          "claim_id": "pol_bfadc3f94eaa_0fdeeac1fb13e110_c1",
+          "document_id": "doc_0fdeeac1fb13e110",
+          "document_revision": "314d511eddbc5c597495c6bcb2ec3b70dedf7baef4e145b59656e4b3571c80db",
+          "locator": "Rechtsexperte: Was die AfD umsetzen könnte",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0ac56c6a3e388875",
+      "origin": "ai_validated",
+      "policy_id": "pol_bfadc3f94eaa",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+              "document_id": "doc_07c5d5100c8ee5a7",
+              "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+              "locator": "Zwischenüberschrift",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+              "document_id": "doc_07c5d5100c8ee5a7",
+              "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+              "locator": "Einleitung",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+          "text": "Laut einer Zwischenüberschrift will die AfD nach einer Wahl Ulrich Siegmunds zum Ministerpräsidenten von Sachsen-Anhalt Rundfunkverträge kündigen."
+        }
+      ],
+      "description": "Laut einer Zwischenüberschrift will die AfD nach einer Wahl Ulrich Siegmunds zum Ministerpräsidenten von Sachsen-Anhalt Rundfunkverträge kündigen.",
+      "event_date": "2026-12-08",
+      "event_date_precision": "day",
+      "event_type": "Bedingte Ankündigung",
+      "evidence": [
+        {
+          "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+          "document_id": "doc_07c5d5100c8ee5a7",
+          "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+          "locator": "Zwischenüberschrift",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
+          "document_id": "doc_07c5d5100c8ee5a7",
+          "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
+          "locator": "Einleitung",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_cb27ff80b700afbc",
+      "origin": "ai_validated",
+      "policy_id": "pol_fa363449ae92",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_db053aaa99ec_1e767657d756275e_c1",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_db053aaa99ec_1e767657d756275e_c1",
+          "text": "Nach Angaben des medienpolitischen Sprechers der AfD-Fraktion, Tobias Rausch, soll eine Kommission offene Sach- und Rechtsfragen klären und eine Neuorganisation des öffentlich-rechtlichen Rundfunks vorbereiten."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_db053aaa99ec_1e767657d756275e_c2",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_db053aaa99ec_1e767657d756275e_c2",
+          "text": "Rausch nannte als Ziel, die Finanzierung über den gesetzlich vorgeschriebenen Rundfunkbeitrag zu beenden."
+        }
+      ],
+      "description": "Nach Angaben des medienpolitischen Sprechers der AfD-Fraktion, Tobias Rausch, soll eine Kommission offene Sach- und Rechtsfragen klären und eine Neuorganisation des öffentlich-rechtlichen Rundfunks vorbereiten.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer Kommission",
+      "evidence": [
+        {
+          "claim_id": "pol_db053aaa99ec_1e767657d756275e_c1",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_db053aaa99ec_1e767657d756275e_c2",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0ac0db63b81e57a1",
+      "origin": "ai_validated",
+      "policy_id": "pol_db053aaa99ec",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e460534459af_20a103b98032d617_c1",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e460534459af_20a103b98032d617_c1",
+          "text": "Die AfD Sachsen-Anhalt hat laut Bericht einen „Grundfunk“ als Ersatz angekündigt."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e460534459af_20a103b98032d617_c2",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e460534459af_20a103b98032d617_c2",
+          "text": "Die AfD brachte laut Bericht ein Abo-Modell zur Finanzierung ins Gespräch und will prüfen, ob Landesmittel oder mehr Werbung zur Finanzierung dienen könnten."
+        }
+      ],
+      "description": "Die AfD Sachsen-Anhalt hat laut Bericht einen „Grundfunk“ als Ersatz angekündigt.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ersatzangebot angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_e460534459af_20a103b98032d617_c1",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_e460534459af_20a103b98032d617_c2",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_135d9ebdf82a5cd4",
+      "origin": "ai_validated",
+      "policy_id": "pol_e460534459af",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Nothdurft bekräftigt vor den Ländern Pläne zur Kündigung aller Rundfunkstaatsverträge",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_298c8c4aebb3ae17_c1",
+          "text": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen."
+        }
+      ],
+      "description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Bekräftigung der Kündigungsabsicht",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Nothdurft bekräftigt vor den Ländern Pläne zur Kündigung aller Rundfunkstaatsverträge",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_13b052c9454aad81",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_121cceae5a81_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Wagenknecht zeigt sich bei Migration und Inklusion offen für Gespräche mit der AfD",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_121cceae5a81_298c8c4aebb3ae17_c1",
+          "text": "Der Liveticker schreibt der AfD den Plan zu, den gemeinsamen Unterricht von Kindern mit und ohne Behinderung abzuschaffen."
+        }
+      ],
+      "description": "Der Liveticker schreibt der AfD den Plan zu, den gemeinsamen Unterricht von Kindern mit und ohne Behinderung abzuschaffen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Bericht über einen AfD-Plan",
+      "evidence": [
+        {
+          "claim_id": "pol_121cceae5a81_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Wagenknecht zeigt sich bei Migration und Inklusion offen für Gespräche mit der AfD",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_81c56299575f11cb",
+      "origin": "ai_validated",
+      "policy_id": "pol_121cceae5a81",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Artikelanfang",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_0490e446514e_20a103b98032d617_c1",
+          "text": "Dem Bericht zufolge reichte die AfD-Fraktion in Sachsen-Anhalt am 10. Dezember 2026 einen Antrag zur Kündigung mehrerer Rundfunkstaatsverträge ein."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0490e446514e_20a103b98032d617_c2",
+              "document_id": "doc_20a103b98032d617",
+              "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+              "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_0490e446514e_20a103b98032d617_c2",
+          "text": "Der Antrag nennt laut Bericht den 31. Dezember 2029 als vorgesehenen Kündigungstermin."
+        }
+      ],
+      "description": "Dem Bericht zufolge reichte die AfD-Fraktion in Sachsen-Anhalt am 10. Dezember 2026 einen Antrag zur Kündigung mehrerer Rundfunkstaatsverträge ein.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Antrag eingereicht",
+      "evidence": [
+        {
+          "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Artikelanfang",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_0490e446514e_20a103b98032d617_c2",
+          "document_id": "doc_20a103b98032d617",
+          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
+          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9a7aaa414b1675d3",
+      "origin": "ai_validated",
+      "policy_id": "pol_0490e446514e",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_2a250c34c361_298c8c4aebb3ae17_c1",
+          "text": "Ministerpräsident Ulrich Siegmund hat nach eigenen Angaben mit dem Aufbau einer Stabsstelle für Großansiedlungen in der Staatskanzlei begonnen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
+          "text": "Die Stabsstelle soll Ansiedlungsvorhaben zentral koordinieren und Unternehmen den Kontakt zu den zuständigen Stellen erleichtern."
+        }
+      ],
+      "description": "Ministerpräsident Ulrich Siegmund hat nach eigenen Angaben mit dem Aufbau einer Stabsstelle für Großansiedlungen in der Staatskanzlei begonnen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Gemeldeter Beginn des Aufbaus",
+      "evidence": [
+        {
+          "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b70649410b930f31",
+      "origin": "ai_validated",
+      "policy_id": "pol_2a250c34c361",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_339c9fd18a97_1e767657d756275e_c1",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_339c9fd18a97_1e767657d756275e_c1",
+          "text": "Die AfD-Fraktion im Landtag von Sachsen-Anhalt hat einen Antrag zur Kündigung der Rundfunkstaatsverträge eingereicht."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_339c9fd18a97_1e767657d756275e_c2",
+              "document_id": "doc_1e767657d756275e",
+              "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_339c9fd18a97_1e767657d756275e_c2",
+          "text": "Nach Angaben der AfD-Fraktion sollen die Verträge zum 31. Dezember 2029 gekündigt werden."
+        }
+      ],
+      "description": "Die AfD-Fraktion im Landtag von Sachsen-Anhalt hat einen Antrag zur Kündigung der Rundfunkstaatsverträge eingereicht.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Antragseinbringung",
+      "evidence": [
+        {
+          "claim_id": "pol_339c9fd18a97_1e767657d756275e_c1",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_339c9fd18a97_1e767657d756275e_c2",
+          "document_id": "doc_1e767657d756275e",
+          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b91489acbec61bef",
+      "origin": "ai_validated",
+      "policy_id": "pol_339c9fd18a97",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "e2716749f3cc7f1d",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_4858387a3626_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Landesschülerrat kritisiert die Bildungspläne der AfD – Rausch: Es wird noch beraten",
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_4858387a3626_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": "Landesschülerrat kritisiert die Bildungspläne der AfD – Rausch: Es wird noch beraten",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_4858387a3626_298c8c4aebb3ae17_c1",
+          "text": "Eine Vertreterin des Landesschülerrats schrieb dem AfD-Wahlprogramm den Vorschlag zu, Kinder im Asylverfahren oder mit Migrationshintergrund in eigenen Klassen zu unterrichten."
+        }
+      ],
+      "description": "Eine Vertreterin des Landesschülerrats schrieb dem AfD-Wahlprogramm den Vorschlag zu, Kinder im Asylverfahren oder mit Migrationshintergrund in eigenen Klassen zu unterrichten.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Nicht verifizierte Zuschreibung eines Wahlprogrammpunkts",
+      "evidence": [
+        {
+          "claim_id": "pol_4858387a3626_298c8c4aebb3ae17_c1",
+          "document_id": "doc_298c8c4aebb3ae17",
+          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+          "locator": "Landesschülerrat kritisiert die Bildungspläne der AfD – Rausch: Es wird noch beraten",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_bf91fb91322641ca",
+      "origin": "ai_validated",
+      "policy_id": "pol_4858387a3626",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "unverified",
+      "schema_version": 1,
+      "stage": "unclear",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    }
+  ],
+  "schema_version": 1
+}

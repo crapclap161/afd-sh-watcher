@@ -1,4 +1,50 @@
 {
-  "items": [],
+  "items": [
+    {
+      "created_at": "2026-12-10T22:17:18Z",
+      "document_id": "doc_07c5d5100c8ee5a7",
+      "id": "rev_a9ec1fb079fd",
+      "published_date": "2026-12-08",
+      "reasons": [
+        "Das Vorhaben wird nur in einer Zwischenüberschrift erwähnt. Der Artikel nennt weder die betroffenen Verträge noch eine Primärquelle für die Ankündigung."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/magdeburg-halle-bitterfeld-polizei-sicherheit,ministerpraesidentenwahl-protest-demonstartion-100.html"
+    },
+    {
+      "created_at": "2026-12-10T22:17:18Z",
+      "document_id": "doc_0fdeeac1fb13e110",
+      "id": "rev_14ff0d80bd7f",
+      "published_date": "2026-12-08",
+      "reasons": [
+        "policy:title_similarity_only"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-erster-afd-ministerpraesident-zweiter-wahlgang,liveticker-ministerpraesident-wahl-114.html"
+    },
+    {
+      "created_at": "2026-12-10T22:17:18Z",
+      "document_id": "doc_1ef6ef210dca714e",
+      "id": "rev_68c74263acc3",
+      "published_date": "2026-12-07",
+      "reasons": [
+        "Das Vorhaben zur Kündigung von Rundfunkverträgen ist nur in einer Überschrift belegt. Die betroffenen Verträge werden nicht genannt; der übrige Text beschreibt die Ministerpräsidentenwahl als noch bevorstehend.",
+        "policy:title_similarity_only"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis-zieschang-montag,liveticker-ministerpraesident-wahl-108.html"
+    },
+    {
+      "created_at": "2026-12-10T22:17:18Z",
+      "document_id": "doc_298c8c4aebb3ae17",
+      "id": "rev_958ce1f97411",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "Der Vorschlag für getrennte Klassen für Kinder im Asylverfahren oder mit Migrationshintergrund ist nur durch die Aussage einer Vertreterin des Landesschülerrats belegt. Der Wortlaut des Wahlprogramms fehlt, und der bereitgestellte Text bricht vor einer ausgeführten Antwort der AfD ab."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-nach-der-wahl,liveticker-ministerpraesident-wahl-124.html"
+    }
+  ],
   "schema_version": 1
 }
