@@ -33,10 +33,9 @@ nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 2px; margin: 0; 
 nav a { display: block; text-decoration: none; color: var(--text-2); padding: 5px 12px; border-radius: 999px; font-size: .95rem; }
 nav a:hover { background: var(--surface-2); color: var(--text); }
 nav a[aria-current="page"] { background: var(--surface-2); color: var(--text); font-weight: 600; }
-.theme { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
-.theme button { background: transparent; color: var(--text-2); border: 0; padding: 4px 12px; font: inherit; font-size: .88rem; cursor: pointer; }
-.theme button + button { border-left: 1px solid var(--border-soft); }
-.theme button[aria-pressed="true"] { background: var(--link); color: var(--surface); font-weight: 600; }
+.theme { display: inline-flex; margin-left: auto; }
+.theme button { background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: 999px; width: 2.4rem; height: 2.4rem; font-size: 1.15rem; line-height: 1; cursor: pointer; }
+.theme button:hover { background: var(--surface-2); }
 main { padding: 28px 0 56px; }
 main h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 6px; }
 .lead { color: var(--text-2); max-width: 70ch; margin: 0 0 6px; }

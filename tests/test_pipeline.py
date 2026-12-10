@@ -1,6 +1,7 @@
 """Pipeline mit Fake-Provider. Alle Inhalte sind ausdrücklich FIKTIV."""
 import json
 
+import pytest
 from conftest import ai, src
 
 from monitor.ai.base import AIError
@@ -406,3 +407,34 @@ def test_ai_config_env_options():
     from monitor.config import AIConfig
     c = AIConfig.from_env({"AI_REASONING_EFFORT": "High", "AI_CONSOLIDATION_MODEL": "gross", "AI_MAX_OUTPUT_TOKENS_PER_CALL": "5000"})
     assert c.reasoning_effort == "high" and c.consolidation_model == "gross" and c.max_output_tokens_per_call == 5000
+
+
+def test_dedupe_autofix_and_hard_check(root):
+    """Doppelte Belege, Ereignisse und Vorhaben werden bereinigt; die harte Prüfung schlägt bei Rest-Duplikaten an."""
+    from monitor.dedupe import autofix, problems
+    run(root, [item()], FakeProvider({DID: result(DID)}))
+    store = Store(root)
+    pid = next(iter(store.policies))
+    pol = store.policies[pid]
+    ev = store.events[pol.event_ids[0]]
+    # doppelter Beleg
+    ev.evidence = ev.evidence + ev.evidence
+    # doppeltes Ereignis
+    ev2 = ev.model_copy(update={"id": "ev_dup_fiktiv"})
+    store.events[ev2.id] = ev2
+    pol.event_ids.append(ev2.id)
+    # doppeltes Vorhaben (gleicher Titel)
+    pol2 = pol.model_copy(update={"id": "pol_dup_fiktiv", "event_ids": []})
+    ev3 = ev.model_copy(update={"id": "ev_dup2_fiktiv", "policy_id": pol2.id, "event_date": "2020-01-01"})
+    store.events[ev3.id] = ev3
+    pol2.event_ids = [ev3.id]
+    store.policies[pol2.id] = pol2
+    assert problems(store)
+    with pytest.raises(Exception, match="Duplikate"):
+        store.validate()
+    fixed = autofix(store)
+    assert fixed["evidence"] >= 1 and fixed["events"] == 1 and fixed["policies"] == 1
+    assert problems(store) == [] and len(store.policies) == 1
+    store.save()
+    # Quellenliste: doppelte ID wird erkannt
+    assert any("doppelte ID" in p for p in problems(store, [src(), src()]))

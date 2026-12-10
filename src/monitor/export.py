@@ -12,7 +12,7 @@ from . import SCHEMA_VERSION
 from .config import ROOT, Settings, SourceCfg
 from .health import build_health
 from .rss import build_feed
-from .storage import Store, write_atomic
+from .storage import IntegrityError, Store, write_atomic
 from .util import dumps
 
 STATUS_DE = {"planned": "Geplant", "in_progress": "In Arbeit", "done": "Umgesetzt", "rejected": "Gescheitert",
@@ -53,7 +53,11 @@ def build(store: Store, settings: Settings, sources: list[SourceCfg], out: Path,
           now: datetime | None = None) -> None:
     now = now or datetime.now(timezone.utc)
     base_url = base_url.rstrip("/") + "/"
+    from .dedupe import problems
     store.validate()
+    dup = problems(store, sources)
+    if dup:
+        raise IntegrityError("Duplikate: " + "; ".join(dup[:5]))
     hide = hidden_ids(store)
     if out.exists():
         shutil.rmtree(out)

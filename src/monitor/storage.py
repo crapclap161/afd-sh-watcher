@@ -64,6 +64,10 @@ class Store:
 
     # ---- Integrität ----
     def validate(self) -> None:
+        from .dedupe import problems
+        dup = problems(self)
+        if dup:
+            raise IntegrityError("Duplikate: " + "; ".join(dup[:5]))
         docs = self.documents
         def refs(evs, where):
             for r in evs:
@@ -92,6 +96,8 @@ class Store:
 
     # ---- Speichern ----
     def save(self) -> None:
+        from .dedupe import autofix
+        autofix(self)
         self.validate()
         d = self.root / "data"
         by_year: dict[str, list] = {}
