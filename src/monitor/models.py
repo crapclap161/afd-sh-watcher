@@ -171,3 +171,13 @@ class AnalysisResult(Strict):
     policy_candidates: list[AIPolicyCandidate]
     needs_review: bool
     review_reasons: list[str]
+
+
+class MergeGroup(Strict):
+    canonical_id: str
+    duplicate_ids: list[str]
+    reason: str
+
+
+class ConsolidationResult(Strict):
+    groups: list[MergeGroup]

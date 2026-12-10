@@ -294,3 +294,37 @@ def test_enrich_gives_fulltext_to_analysis(root):
                     enrich=lambda cfg, url: TEXT + " " + "Weiterer Volltext. " * 20)
     pipe.run()
     assert seen["len"] > len(TEXT)
+
+
+def _two_policies(root):
+    u2 = "https://quelle.test/zweiter"
+    t2 = "FIKTIV: Die AfD-Fraktion im Landtag von Sachsen-Anhalt will das Testvorhaben Alpha erneut vorantreiben. Drucksache 99/2."
+    d2 = doc_id_for(u2)
+    sp2 = "AfD-Fraktion im Landtag von Sachsen-Anhalt will das Testvorhaben Alpha erneut vorantreiben"
+    r2 = result(d2, stage="announced", status="planned", span=sp2, news=False)
+    r2["policy_candidates"][0].update(title="Alpha-Vorhaben (anderer Titel)", procedure_ids=[], event_date="2026-01-15")
+    return u2, t2, d2, r2
+
+
+def test_consolidation_merges_duplicates_keeps_evidence(root):
+    u2, t2, d2, r2 = _two_policies(root)
+    fp = FakeProvider({DID: result(DID), d2: r2})
+    store = Store(root)
+    from monitor.config import load_settings
+    pipe = Pipeline(store, load_settings(), [src()], lambda c, k: [item(), item(u2, t2, "FIKTIV Zweiter")], fp, ai(), today="2026-02-01")
+    pipe.run()
+    assert len(store.policies) == 2
+    ids = sorted(store.policies)
+    fp.consolidation = {"groups": [{"canonical_id": ids[0], "duplicate_ids": [ids[1]], "reason": "FIKTIV gleiche Maßnahme"}]}
+    store.coverage.pop("_consolidated", None)
+    pipe2 = Pipeline(store, load_settings(), [src()], lambda c, k: [], fp, ai(), today="2026-02-01")
+    pipe2.consolidate()
+    assert len(store.policies) == 1 and len(next(iter(store.policies.values())).event_ids) == 2
+    assert store.overrides[-1]["action"] == "merge" and store.overrides[-1]["target_id"] == ids[0]
+    store.save()  # referentielle Integrität
+    from monitor.consolidate import aliases
+    assert aliases(store)[ids[1]] == ids[0]
+    # ungültige Gruppe (unbekannte ID) wird ignoriert
+    from monitor.consolidate import apply_groups
+    from monitor.models import MergeGroup
+    assert apply_groups(store, [MergeGroup(canonical_id=ids[0], duplicate_ids=["pol_gibtsnicht"], reason="x")], "t") == 0

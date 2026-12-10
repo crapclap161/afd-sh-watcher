@@ -1,8 +1,8 @@
 """OpenAI-Anbindung (Responses API mit strukturierter Ausgabe). Nur in Actions/CLI, nie im Browser."""
 from __future__ import annotations
 
-from ..models import AnalysisResult
-from .base import AIError, Provider, Usage, build_input, load_prompt
+from ..models import AnalysisResult, ConsolidationResult
+from .base import CONSOLIDATE_PATH, AIError, Provider, Usage, build_consolidation_input, build_input, load_prompt
 
 
 class OpenAIProvider(Provider):
@@ -19,16 +19,10 @@ class OpenAIProvider(Provider):
             client = OpenAI(api_key=api_key, timeout=60, max_retries=0)
         self.client = client
 
-    def analyze(self, doc, candidates, max_output_tokens):
+    def _parse(self, instructions: str, payload: str, fmt, max_output_tokens: int):
         try:
-            resp = self.client.responses.parse(
-                model=self.model,
-                instructions=load_prompt(),
-                input=build_input(doc, candidates),
-                text_format=AnalysisResult,
-                max_output_tokens=max_output_tokens,
-                store=False,
-            )
+            resp = self.client.responses.parse(model=self.model, instructions=instructions, input=payload,
+                                               text_format=fmt, max_output_tokens=max_output_tokens, store=False)
         except Exception as e:  # Netzwerk, Auth, Limits: nur Typ melden, nie Inhalte/Keys
             raise AIError(f"provider_error:{type(e).__name__}") from e
         usage = Usage(getattr(resp.usage, "input_tokens", 0) or 0, getattr(resp.usage, "output_tokens", 0) or 0)
@@ -38,3 +32,9 @@ class OpenAIProvider(Provider):
             err.usage = usage  # type: ignore[attr-defined]
             raise err
         return parsed, usage
+
+    def analyze(self, doc, candidates, max_output_tokens):
+        return self._parse(load_prompt(), build_input(doc, candidates), AnalysisResult, max_output_tokens)
+
+    def consolidate(self, policies, max_output_tokens):
+        return self._parse(CONSOLIDATE_PATH.read_text("utf-8"), build_consolidation_input(policies), ConsolidationResult, max_output_tokens)

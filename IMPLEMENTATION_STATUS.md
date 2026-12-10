@@ -37,3 +37,7 @@ Spezifikation: CLAUDE_CODE_PROJEKTSPEZIFIKATION_V1_1.md. Stand: 2026-12-10.
 - Fehlendes Ereignisdatum: Berichtsdatum der Quelle. Volltext der Artikel wird (nur im Speicher) für die Analyse nachgeladen.
 - Prompt-Änderung reiht bereits analysierte Dokumente automatisch neu ein.
 - Nicht gelöst: amtliche Belege (Drucksachen) automatisch zuordnen; PADOKA ist per robots.txt gesperrt.
+
+## Zusammenführung und UI-Überarbeitung (2026-12-10)
+- Doppelte Vorhaben: bekannte Vorhaben werden pro Dokument neu an die KI gegeben (vorher nur pro Lauf), zusätzlich ein KI-Konsolidierungslauf (ein Aufruf, nur bei geänderter Vorhabenliste). Zusammenführungen stehen als `merge`-Override im Audit-Log (`data/overrides.json`); Ereignisse und Belege bleiben erhalten.
+- Neue Oberfläche: Statuskacheln oben (klickbar als Filter), Karten mit Statusfarbe, Quellen-Zähler und aufklappbaren Quellen, Detailseite mit Fakten und Zeitleiste.
