@@ -1,6 +1,30 @@
-# Alle Quellen sind bewusst deaktiviert, bis sie im Live-Test verifiziert wurden
-# (Endpunkt, robots.txt, Nutzungsbedingungen). Siehe README, Abschnitt "Quellen aktivieren".
+# Quellen. "enabled: true" nur nach Live-Prüfung (Endpunkt, robots.txt, Nutzungsbedingungen).
+# Prüfstand: 2026-12-10. Nutzungsbedingungen/Urheberrecht sind vom Betreiber zusätzlich zu prüfen (siehe README).
 sources:
+  - id: landtag_pm
+    name: Landtag Sachsen-Anhalt – Pressemitteilungen
+    kind: official
+    discovery_url: https://www.landtag.sachsen-anhalt.de/service/pressemitteilungen
+    endpoint: https://www.landtag.sachsen-anhalt.de/service/pressemitteilungen
+    adapter: landtag_pm
+    enabled: true
+    regional: true
+    allowed_hosts: [www.landtag.sachsen-anhalt.de]
+    archive_supported: "ja (Jahreslisten auf derselben Seite, derzeit nur aktuelles Jahr ausgewertet)"
+    verification_date: "2026-12-10"
+    terms_note: "robots.txt erlaubt Abruf (nur eine GO-PDF ausgeschlossen). Liste ist HTML, Meldungen sind PDF mit Text. Es werden nur Metadaten, eigene Kurzfassung und Link gespeichert."
+  - id: mdr_sachsen_anhalt
+    name: MDR Sachsen-Anhalt (RSS)
+    kind: media
+    discovery_url: https://www.mdr.de/nachrichten/sachsen-anhalt/
+    endpoint: https://www.mdr.de/nachrichten/sachsen-anhalt/index~rss2.xml
+    adapter: rss
+    enabled: true
+    regional: true
+    allowed_hosts: [www.mdr.de]
+    archive_supported: "nein (RSS enthält nur aktuelle Beiträge)"
+    verification_date: "2026-12-10"
+    terms_note: "Öffentlicher RSS-Feed, robots.txt erlaubt Abruf (Standard-Agenten). Nur Titel/Anreißer/Link werden verarbeitet; keine Volltexte gespeichert."
   - id: landtag_padoka
     name: Landtag Sachsen-Anhalt – PADOKA
     kind: official
@@ -8,17 +32,10 @@ sources:
     endpoint: null
     adapter: padoka
     enabled: false
+    regional: true
     allowed_hosts: [www.landtag.sachsen-anhalt.de, padoka.landtag.sachsen-anhalt.de]
-    note: "Kein verifizierter Abrufendpunkt. Adapter noch nicht implementiert."
-  - id: mdr_sachsen_anhalt
-    name: MDR Sachsen-Anhalt
-    kind: media
-    discovery_url: https://www.mdr.de/nachrichten/sachsen-anhalt/
-    endpoint: null
-    adapter: rss
-    enabled: false
-    allowed_hosts: [www.mdr.de]
-    note: "RSS-Endpunkt noch nicht verifiziert."
+    verification_date: "2026-12-10"
+    note: "Deaktiviert: robots.txt von padoka.landtag.sachsen-anhalt.de enthält 'User-agent: * / Disallow: /'. Automatisierter Abruf ist damit nicht erlaubt. Beim Landtag kann eine Freigabe angefragt werden."
   - id: volksstimme
     name: Volksstimme
     kind: media
@@ -27,7 +44,8 @@ sources:
     adapter: rss
     enabled: false
     allowed_hosts: [www.volksstimme.de]
-    note: "RSS-Endpunkt und Nutzungsbedingungen noch nicht verifiziert."
+    verification_date: "2026-12-10"
+    note: "Deaktiviert: robots.txt untersagt automatisierten Abruf/Text- und Data-Mining ohne ausdrückliche Erlaubnis (§ 44b UrhG-Vorbehalt). Kein verifizierter RSS-Endpunkt."
   - id: mz
     name: Mitteldeutsche Zeitung
     kind: media
@@ -36,4 +54,15 @@ sources:
     adapter: rss
     enabled: false
     allowed_hosts: [www.mz.de]
-    note: "RSS-Endpunkt und Nutzungsbedingungen noch nicht verifiziert."
+    verification_date: "2026-12-10"
+    note: "Deaktiviert: robots.txt untersagt automatisierten Abruf/Text- und Data-Mining ohne ausdrückliche Erlaubnis (§ 44b UrhG-Vorbehalt). Kein verifizierter RSS-Endpunkt."
+  - id: afd_fraktion_lsa
+    name: AfD-Fraktion Sachsen-Anhalt (Pressemitteilungen)
+    kind: party
+    discovery_url: https://afdfraktion-lsa.de/
+    endpoint: null
+    adapter: rss
+    enabled: false
+    allowed_hosts: [afdfraktion-lsa.de]
+    verification_date: null
+    note: "Nicht verifiziert: Host war in der Entwicklungsumgebung nicht erreichbar. Der Landtag verlinkt Beiträge der Fraktion unter /rss-feeds/afd. Nach Prüfung von robots.txt und Feed-Endpunkt aktivierbar."

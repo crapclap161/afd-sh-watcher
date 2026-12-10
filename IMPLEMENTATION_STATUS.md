@@ -1,17 +1,31 @@
-# Implementierungsstatus (Zwischenstand, Sitzung abgebrochen)
+# Implementierungsstatus
 
-Spezifikation: CLAUDE_CODE_PROJEKTSPEZIFIKATION_V1_1.md (Projektdateien).
+Spezifikation: CLAUDE_CODE_PROJEKTSPEZIFIKATION_V1_1.md. Stand: 2026-12-10.
 
 ## Entscheidungen
-- KI-Anbieter: **OpenAI** (nicht Gemini/Anthropic), Secret `OPENAI_API_KEY`, Variablen `AI_PROVIDER=openai`, `AI_MODEL` (explizit, vorher in OpenAI-Doku verifizieren).
-- KI nur in GitHub Actions, nie im Browser. Default `AI_PROVIDER=none`.
-- Alle Quellen in config/sources.yaml zunächst `enabled: false` (Live-Zugriff in der ersten Sitzung blockiert).
-- Deployment: GitHub Pages via Actions (deploy-pages), BASE_URL aus Pages-URL.
+- KI-Anbieter **OpenAI** (Wunsch des Betreibers), Responses API mit strukturierter Ausgabe; Modell explizit per `AI_MODEL`, kein Default (Modellnamen ändern sich, Preise per `AI_*_PRICE_PER_MTOK`).
+- Bezahlte Calls nur bei `AI_ALLOW_PAID=true` + bekannten Preisen + Budgets; sonst Queue bleibt.
+- Zeitplan: UTC-Cron für Sommer-/Winterzeit + Guard `should-run` (die `timezone`-Syntax von GitHub konnte hier nicht verifiziert werden, docs.github.com war gesperrt).
+- Pages-Deploy im selben Workflow (`actions/deploy-pages`). Actions-Versionen (checkout@v4, setup-python@v5, configure-pages@v5, upload-pages-artifact@v3, deploy-pages@v4) nicht live verifiziert (nicht pinning auf SHAs).
+- Rohtexte werden nicht gespeichert; Queue-Dokumente werden beim nächsten Lauf aus der Quelle erneut abgerufen (RSS: nur solange im Feed).
 
-## Fertig (ungetestet)
-pyproject, .gitignore, .env.example, config/*, prompts/analyze_de.md,
-src/monitor: models, util, config, fetch (SSRF/robots), sources/rss+base, relevance, evidence.
+## Quellen (Live-Prüfung 2026-12-10)
+| Quelle | Status | Grund |
+|---|---|---|
+| Landtag Pressemitteilungen (HTML-Liste + PDF) | **aktiv, live getestet** | robots.txt erlaubt, PDFs mit Text |
+| MDR Sachsen-Anhalt RSS (`index~rss2.xml`) | **aktiv, live getestet** | öffentlicher Feed, robots.txt erlaubt |
+| PADOKA | deaktiviert | robots.txt: `Disallow: /` für alle |
+| Volksstimme, MZ | deaktiviert | robots.txt/Vorbehalt untersagt automatisierten Abruf (§ 44b UrhG); kein RSS verifiziert |
+| AfD-Fraktion (afdfraktion-lsa.de) | deaktiviert, unverifiziert | Host in Entwicklungsumgebung nicht erreichbar |
 
-## Offen
-status.py, matching.py, storage.py, ai/(base, fake, openai, budget), pipeline.py, rss.py, export.py, health.py, cli.py,
-Schemas, Website (Theme hell/dunkel/system), Tests, ci.yml, update.yml, README mit Betreiberanleitung, Live-Verifikation der Quellen.
+## Tests
+- `pytest -q`: siehe unten (offline, fiktive Fixtures). `ruff check`: sauber.
+- Live-Smoke: `update --no-ai` gegen beide aktiven Quellen: 131 Dokumente abgerufen, 44 Kandidaten, Build und Validierung ok.
+- Browser-Smoke (Playwright, Unterpfad /repo/, mobil): hell/dunkel/System, Persistenz nach Reload, XSS-Titel als Text, Detailseite, keine Konsolenfehler.
+
+## Nicht verifiziert / offen
+- Kein echter OpenAI-Aufruf (kein Key); Anbindung nur gegen Fake-Client getestet. Modellname/Preise vom Betreiber zu prüfen.
+- Kein GitHub-Actions-Lauf, kein Pages-Deployment (Freigabe/Einstellungen durch den Betreiber nötig).
+- Backfill: nur Datumsfilter + Resume über bekannte Dokumente; kein historisches Archiv-Crawling.
+- Kontrast nicht mit Messwerkzeug geprüft (Paletten nach WCAG-AA-Zielen gewählt).
+- Impressum/Datenschutz nicht erstellt (Betreiberpflicht).

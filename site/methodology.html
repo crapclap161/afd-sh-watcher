@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodik – AfD Monitor Sachsen-Anhalt</title>
+<meta name="description" content="Neutrale Dokumentation von Nachrichten und Vorhaben mit AfD-Bezug in Sachsen-Anhalt, mit Originalbelegen.">
+<script src="assets/theme-init.js"></script>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="alternate" type="application/rss+xml" title="Meldungen" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Vorhaben" href="policies.xml">
+<link rel="alternate" type="application/rss+xml" title="Statusänderungen" href="updates.xml">
+</head>
+<body data-page="static">
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="site"><div class="wrap top">
+<h1>AfD Monitor Sachsen-Anhalt</h1>
+<nav aria-label="Hauptnavigation"><ul><li><a href="index.html">Meldungen</a></li><li><a href="policies.html">Vorhaben</a></li><li><a href="archive.html">Archiv</a></li><li><a href="sources.html">Quellen</a></li><li><a href="methodology.html" aria-current="page">Methodik</a></li><li><a href="corrections.html">Korrekturen</a></li></ul></nav>
+<div class="theme" role="group" aria-label="Farbschema"></div>
+</div></header>
+<div class="wrap"><main id="main" tabindex="-1">
+<h2>Methodik</h2>
+<h3>Ziel und Neutralität</h3><p>Diese Seite dokumentiert sachlich Nachrichten und politische Vorhaben mit direktem AfD-Bezug in Sachsen-Anhalt, einschließlich erfolgloser Vorhaben und Widersprüche. Sie ist kein Meinungsticker, trifft keine Prognosen und bewertet keine Personen.</p>
+<h3>Status</h3><ul><li><strong>◔ Geplant:</strong> konkret angekündigtes Vorhaben mit zuordenbarem Akteur und Beleg (eine Parteiquelle belegt nur die Aussage).</li><li><strong>◑ In Arbeit:</strong> förmlicher Antrag, Beratung, Beschluss oder eingeleitete Umsetzung; erfordert einen amtlichen Verfahrensbeleg.</li><li><strong>● Umgesetzt:</strong> amtlicher Beleg für Inkrafttreten bzw. tatsächliche Umsetzung. Ein Beschluss allein ist nicht „umgesetzt“.</li><li><strong>✕ Gescheitert:</strong> amtlich abgelehnt, zurückgezogen oder erledigt ohne Umsetzung.</li><li><strong>? Unklar:</strong> Existenz belegt, Status unklar.</li></ul>
+<p>Die Statusregeln sind Programmcode, keine Prompt-Anweisung. Medienberichte allein führen nie zu einem Endstatus. Ein fehlgeschlagener Abruf wird nie als „gescheitert“ gewertet.</p>
+<h3>KI-Einsatz</h3><p>Eine KI (OpenAI, nur im automatisierten Lauf auf GitHub, nie im Browser) extrahiert strukturierte Vorschläge aus Quellentexten. Veröffentlicht wird nur, was eine deterministische Belegprüfung besteht: Jede Behauptung benötigt eine im abgerufenen Dokument nachweisbare Belegstelle, URLs stammen ausschließlich aus den abgerufenen Quellen. Unsichere Fälle landen in einer Prüfliste und werden nicht veröffentlicht. Quellentexte werden an den KI-Anbieter übermittelt.</p>
+<h3>Quellenklassen</h3><p>A: amtliche Quellen (Landtag u.a.). B: Aussagen von Partei/Fraktion (belegen die Aussage, nicht deren Wahrheit). C: Medien. Es werden nur Metadaten, eigene Kurzfassungen und Links gespeichert, keine Volltexte.</p>
+<h3>Grenzen</h3><p>Die Abdeckung ist lückenhaft und nicht vollständig; siehe „Quellen“. Quellen, die automatisierten Abruf untersagen (robots.txt), werden nicht abgerufen. Der Zeitplan (täglich 09:00, 15:00, 21:00 Uhr, Europe/Berlin) ist „best effort“.</p>
+<h3>Korrekturen, Lizenz, Betreiber</h3><p>Siehe <a href="corrections.html">Korrekturen</a>. Der Code steht unter MIT-Lizenz; für Fremdinhalte (Quellen) gilt keine pauschale Lizenz. Impressum und Datenschutzerklärung muss der Betreiber vor Veröffentlichung selbst ergänzen; dies ist kein Rechtsrat.</p>
+<p id="live" class="muted" aria-live="polite"></p>
+<noscript><p class="notice">Diese Seite benötigt JavaScript, um die Daten anzuzeigen. Die RSS-Feeds funktionieren ohne.</p></noscript>
+</main></div>
+<footer class="site"><div class="wrap">
+<a href="feed.xml">RSS Meldungen</a><a href="policies.xml">RSS Vorhaben</a><a href="updates.xml">RSS Statusänderungen</a>
+<a href="news.csv">CSV Meldungen</a><a href="policies.csv">CSV Vorhaben</a><a href="events.csv">CSV Ereignisse</a>
+<a href="https://github.com/crapclap161/afd-sh-watcher" rel="noopener noreferrer">Repository</a><a href="methodology.html">Methodik</a>
+<p id="changed" class="muted"></p></div></footer>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
