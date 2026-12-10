@@ -12,8 +12,6 @@ def match_policy(cand: AIPolicyCandidate, policies: dict[str, Policy]) -> tuple[
         p = policies.get(cand.existing_policy_id)
         if p is None:
             return "review", None, "unknown_policy_id"
-        if p.instrument != cand.instrument:
-            return "review", None, "instrument_mismatch"
         return "existing", p, None
     if cand.procedure_ids:
         hits = [p for p in policies.values() if set(p.procedure_ids) & set(cand.procedure_ids)]

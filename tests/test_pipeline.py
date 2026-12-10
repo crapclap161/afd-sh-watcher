@@ -315,11 +315,12 @@ def test_consolidation_merges_duplicates_keeps_evidence(root):
     pipe.run()
     assert len(store.policies) == 2
     ids = sorted(store.policies)
-    fp.consolidation = {"groups": [{"canonical_id": ids[0], "duplicate_ids": [ids[1]], "reason": "FIKTIV gleiche Maßnahme"}]}
+    fp.consolidation = {"groups": [{"canonical_id": ids[0], "topic_title": "FIKTIV Thema Alpha", "duplicate_ids": [ids[1]], "reason": "FIKTIV gleiche Maßnahme"}]}
     store.coverage.pop("_consolidated", None)
     pipe2 = Pipeline(store, load_settings(), [src()], lambda c, k: [], fp, ai(), today="2026-02-01")
     pipe2.consolidate()
     assert len(store.policies) == 1 and len(next(iter(store.policies.values())).event_ids) == 2
+    assert next(iter(store.policies.values())).title == "FIKTIV Thema Alpha"
     assert store.overrides[-1]["action"] == "merge" and store.overrides[-1]["target_id"] == ids[0]
     store.save()  # referentielle Integrität
     from monitor.consolidate import aliases
@@ -327,4 +328,15 @@ def test_consolidation_merges_duplicates_keeps_evidence(root):
     # ungültige Gruppe (unbekannte ID) wird ignoriert
     from monitor.consolidate import apply_groups
     from monitor.models import MergeGroup
-    assert apply_groups(store, [MergeGroup(canonical_id=ids[0], duplicate_ids=["pol_gibtsnicht"], reason="x")], "t") == 0
+    assert apply_groups(store, [MergeGroup(canonical_id=ids[0], topic_title="x", duplicate_ids=["pol_gibtsnicht"], reason="x")], "t") == 0
+
+
+def test_new_report_on_same_topic_updates_existing_card(root):
+    """Neuer Bericht zum selben Thema (andere Maßnahme/Instrument) hängt sich per existing_policy_id an dieselbe Kachel."""
+    run(root, [item()], FakeProvider({DID: result(DID)}))
+    store = Store(root)
+    pid = next(iter(store.policies))
+    u2, t2, d2, r2 = _two_policies(root)
+    r2["policy_candidates"][0].update(existing_policy_id=pid, instrument="administrative_measure", title="Anderer Titel")
+    store2, _, _ = run(root, [item(u2, t2, "FIKTIV Zweiter")], FakeProvider({d2: r2}), now="2026-01-20T10:00:00Z")
+    assert len(store2.policies) == 1 and len(store2.events) == 2

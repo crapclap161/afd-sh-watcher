@@ -108,11 +108,18 @@ function policyCard({ p, ev, ids }, dm) {
     el('div', { class: 'meta' }, badge(p.current_status, p.current_stage), el('span', {}, 'Letztes Ereignis: ' + fmtDate(p.last_event_date))),
     el('h3', {}, el('a', { href: 'policies.html?id=' + encodeURIComponent(p.id) }, p.title)),
     el('p', {}, p.short_description),
+    latestUpdate(p, ev),
     el('ul', { class: 'chips' }, el('li', { class: 'chip' }, LEVEL[p.government_level]), el('li', { class: 'chip' }, ids.length + (ids.length === 1 ? ' Quelle' : ' Quellen')),
       el('li', { class: 'chip' }, ev.length + (ev.length === 1 ? ' Ereignis' : ' Ereignisse')),
       unconf ? el('li', { class: 'chip warn', title: HINT }, 'Unbestätigt: kein amtlicher Beleg') : el('li', { class: 'chip official' }, 'Amtlicher Beleg')),
     originLink(refs, dm),
     sourceDetails(refs, dm, 'Alle Quellen'));
+}
+
+function latestUpdate(p, ev) {
+  const last = [...ev].sort((a, b) => (b.event_date || '').localeCompare(a.event_date || ''))[0];
+  if (!last || ev.length < 2 || last.description === p.short_description) return null;
+  return el('p', { class: 'update' }, el('strong', {}, 'Neuester Stand (' + fmtDate(last.event_date) + '): '), last.description);
 }
 
 function originLink(refs, dm) {

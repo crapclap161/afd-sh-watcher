@@ -6,7 +6,7 @@ from datetime import date
 from typing import Callable
 
 from . import SCHEMA_VERSION
-from .ai.base import AIError, build_input, prompt_hash
+from .ai.base import CONSOLIDATE_PATH, AIError, build_input, prompt_hash
 from .ai.budget import Budget, BudgetExceeded
 from .config import AIConfig, Settings, SourceCfg
 from .consolidate import aliases, apply_groups
@@ -326,7 +326,7 @@ class Pipeline:
         if self.provider.name != "fake" and self.budget.paid_ready():
             return
         ids = sorted(pols)
-        key = sha256("|".join(ids) + prompt_hash() + "consolidate")
+        key = sha256("|".join(ids) + prompt_hash() + CONSOLIDATE_PATH.read_text("utf-8") + "consolidate")
         if self.store.coverage.get("_consolidated") == key:
             return
         payload = [{"policy_id": p.id, "title": p.title, "beschreibung": p.short_description, "instrument": p.instrument,
@@ -344,7 +344,7 @@ class Pipeline:
         except (AIError, NotImplementedError):
             return
         self.stats["merged_policies"] = apply_groups(self.store, res.groups, "ai-consolidation", self.now)
-        self.store.coverage["_consolidated"] = sha256("|".join(sorted(self.store.policies)) + prompt_hash() + "consolidate")
+        self.store.coverage["_consolidated"] = sha256("|".join(sorted(self.store.policies)) + prompt_hash() + CONSOLIDATE_PATH.read_text("utf-8") + "consolidate")
 
     def requeue_stale(self) -> int:
         """Dokumente, die mit einem anderen Prompt analysiert wurden, werden neu eingereiht (Prompt-Änderung)."""

@@ -20,7 +20,7 @@ def aliases(store: Store) -> dict[str, str]:
     return out
 
 
-def apply_merge(store: Store, keep_id: str, drop_id: str, reason: str, operator: str, now: str | None = None) -> bool:
+def apply_merge(store: Store, keep_id: str, drop_id: str, reason: str, operator: str, now: str | None = None, title: str | None = None) -> bool:
     keep, drop = store.policies.get(keep_id), store.policies.get(drop_id)
     if not keep or not drop or keep_id == drop_id or keep.government_level != drop.government_level:
         return False
@@ -35,6 +35,8 @@ def apply_merge(store: Store, keep_id: str, drop_id: str, reason: str, operator:
     dates = [e.event_date for e in evs if e.event_date]
     keep.first_event_date = min(dates) if dates else None
     keep.latest_evidence = sorted(evs, key=lambda e: (e.event_date or "", e.id))[-1].evidence
+    if title and title.strip():
+        keep.title = title.strip()[:140]
     keep.updated_at = now or now_utc()
     del store.policies[drop_id]
     store.overrides.append({"record_id": drop_id, "target_id": keep_id, "action": "merge", "reason": reason[:300],
@@ -50,5 +52,5 @@ def apply_groups(store: Store, groups, operator: str, now: str | None = None) ->
             continue  # nur gültige, disjunkte Gruppen
         used.update(ids)
         for d in g.duplicate_ids:
-            n += apply_merge(store, g.canonical_id, d, g.reason, operator, now)
+            n += apply_merge(store, g.canonical_id, d, g.reason, operator, now, g.topic_title)
     return n

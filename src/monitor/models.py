@@ -175,6 +175,7 @@ class AnalysisResult(Strict):
 
 class MergeGroup(Strict):
     canonical_id: str
+    topic_title: str
     duplicate_ids: list[str]
     reason: str
 
