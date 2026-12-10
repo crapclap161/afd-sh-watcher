@@ -27,6 +27,7 @@ class Override(BaseModel):
     action: str
     reason: str
     evidence_refs: list[str] = []
+    target_id: str | None = None
     operator: str
     timestamp: str
 

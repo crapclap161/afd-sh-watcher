@@ -21,7 +21,7 @@ tatsächliche Umsetzung (implemented), Ablehnung, Rückzug und Aufhebung. propos
 (announced=planned; submitted/referred/debated/amended/adopted/promulgated/implementing=in_progress; effective/implemented=done;
 rejected/withdrawn/lapsed=rejected).
 Beschluss allein bedeutet nicht umgesetzt. Medienberichte allein beweisen keinen Endstatus.
-Setze existing_policy_id nur bei eindeutig gleicher Maßnahme aus bekannte_vorhaben. Setze ambiguity_reason nur, wenn unklar ist,
+Prüfe zuerst bekannte_vorhaben: Gehört das Vorhaben zum selben politischen THEMA wie ein bekanntes Vorhaben (z. B. weiterer Schritt, neuer Bericht, Teilmaßnahme zum selben Thema), setze existing_policy_id und beschreibe den neuen Schritt in proposed_event_type. Lege nur dann ein neues Vorhaben an, wenn kein bekanntes zum Thema passt. Setze ambiguity_reason nur, wenn unklar ist,
 ob ein bestehendes Vorhaben gemeint ist; sonst null. Mehrere Vorhaben in einem Dokument getrennt ausgeben.
 Bei Widerspruch oder fehlendem Beleg setze needs_review=true.
 Gib ausschließlich schema-konformes JSON aus, keine Markdown-Blöcke.

@@ -12,7 +12,7 @@ export function extLink(url, text) {
   const h = safeUrl(url);
   return h ? el('a', { href: h, rel: 'noopener noreferrer', target: '_blank' }, text) : el('span', {}, text);
 }
-export const STATUS = { planned: ['Geplant', '◔'], in_progress: ['In Arbeit', '◑'], done: ['Umgesetzt', '●'], rejected: ['Gescheitert', '✕'], unverified: ['Unklar', '?'] };
+export const STATUS = { planned: ['Geplant', '○'], in_progress: ['In Arbeit', '◐'], done: ['Umgesetzt', '●'], rejected: ['Gescheitert', '✕'], unverified: ['Unklar', '?'] };
 export const STAGE = { announced: 'Angekündigt', submitted: 'Eingebracht', referred: 'Überwiesen', debated: 'Beraten', amended: 'Geändert', adopted: 'Beschlossen', promulgated: 'Verkündet', effective: 'In Kraft', implementing: 'Wird umgesetzt', implemented: 'Umgesetzt', rejected: 'Abgelehnt', withdrawn: 'Zurückgezogen', lapsed: 'Erledigt', repealed: 'Aufgehoben', unclear: 'Unklar' };
 export const LEVEL = { state: 'Land', municipal: 'Kommunal', federal_impact: 'Bund mit Landesbezug' };
 export const KIND = { official: 'amtlich', party: 'Partei', media: 'Medien', other: 'sonstige' };

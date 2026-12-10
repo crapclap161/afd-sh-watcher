@@ -67,8 +67,9 @@ def evaluate(stage: str, proposed_status: str, instrument: str, event_date: str 
         return review("revival_of_rejected_needs_review")
     if current_status == "done" and status in ("planned", "in_progress", "rejected"):
         return review("regression_from_done")
-    if current_status == "in_progress" and status == "planned":
-        return review("regression_to_planned")
+    if current_status in ("in_progress", "done") and status == "planned":
+        # Neue Ankündigung zum selben Thema ändert den bestehenden Status nicht (kein Rückschritt), wird aber als Ereignis erfasst.
+        return Decision(True, current_status, current_stage or stage, reason="topic_update_no_status_change")
     return Decision(True, status, stage)
 
 

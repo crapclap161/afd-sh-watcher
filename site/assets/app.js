@@ -25,18 +25,18 @@ function setupTheme() {
 function status(live, msg) { live.textContent = msg; }
 function errorBox(main, e) { main.prepend(el('p', { class: 'notice', role: 'alert' }, 'Daten konnten nicht geladen werden: ' + e.message)); }
 
-function filterBar(fields, onChange) {
-  const bar = el('form', { class: 'filters', role: 'search', 'aria-label': 'Filter' });
+function filterBar(fields, onChange, onReset) {
+  const bar = el('form', { class: 'filters', role: 'search', 'aria-label': 'Filter', autocomplete: 'off' });
   const inputs = {};
   for (const f of fields) {
-    const input = f.options ? el('select', {}, el('option', { value: '' }, 'alle'), f.options.map(([v, t]) => el('option', { value: v }, t))) : el('input', { type: f.type || 'search' });
+    const input = f.options ? el('select', { autocomplete: 'off' }, el('option', { value: '' }, f.noAll || 'alle'), f.options.map(([v, t]) => el('option', { value: v }, t))) : el('input', { type: f.type || 'search', autocomplete: 'off' });
     input.addEventListener('input', onChange); inputs[f.key] = input;
-    bar.append(el('label', {}, f.label, input));
+    bar.append(el('label', { class: f.wide ? 'grow' : null }, f.label, input));
   }
   const reset = el('button', { class: 'btn', type: 'button' }, 'Zurücksetzen');
-  reset.onclick = () => { Object.values(inputs).forEach(i => i.value = ''); onChange(); };
-  bar.append(el('label', {}, ' ', reset)); bar.addEventListener('submit', e => e.preventDefault());
-  return { bar, val: k => inputs[k].value.trim() };
+  reset.onclick = () => { Object.values(inputs).forEach(i => i.value = ''); if (onReset) onReset(); onChange(); };
+  bar.append(reset); bar.addEventListener('submit', e => e.preventDefault());
+  return { bar, val: k => inputs[k].value.trim(), reset };
 }
 
 async function banner(main) {
@@ -44,54 +44,114 @@ async function banner(main) {
   const last = h.last_success_at ? new Date(h.last_success_at) : null;
   const stale = !last || (Date.now() - last.getTime()) > h.stale_after_hours * 3600 * 1000;
   const bad = Object.entries(h.per_source_status).filter(([, s]) => s.status === 'failed').map(([k]) => k);
-  const p = el('p', { class: 'muted' }, 'Letzte erfolgreiche Aktualisierung: ' + fmtTime(h.last_success_at) + '. Nächster geplanter Lauf: ' + fmtTime(h.next_planned_at) + ' (keine Garantie).');
-  main.append(p);
-  if (stale) main.append(el('p', { class: 'notice' }, last ? 'Hinweis: Die letzte erfolgreiche Aktualisierung ist älter als ' + h.stale_after_hours + ' Stunden.' : 'Hinweis: Es gab noch keinen erfolgreichen Lauf. Die Seite zeigt noch keine Daten.'));
+  main.append(el('p', { class: 'updated' }, el('span', {}, 'Letzter erfolgreicher Lauf: ' + fmtTime(h.last_success_at)), el('span', {}, 'Nächster geplanter Lauf: ' + fmtTime(h.next_planned_at) + ' (ohne Gewähr)')));
+  if (stale) main.append(el('p', { class: 'notice' }, last ? 'Hinweis: Der letzte erfolgreiche Lauf ist älter als ' + h.stale_after_hours + ' Stunden.' : 'Hinweis: Es gab noch keinen erfolgreichen Lauf.'));
   if (bad.length) main.append(el('p', { class: 'notice' }, 'Quelle(n) mit Abruffehler: ' + bad.join(', ') + '. Vorhandene Daten bleiben erhalten.'));
 }
 
-function unconfirmed(p, dm, events) {
-  const refs = [...(events || []).flatMap(e => e.evidence), ...p.latest_evidence];
-  return !refs.some(r => dm[r.document_id] && dm[r.document_id].source_kind === 'official');
-}
 const HINT = 'Unbestätigt: bisher nur Medien- oder Parteiquellen, kein amtlicher Beleg.';
+
+function policyDocs(p, events) {
+  const ids = new Set();
+  for (const r of [...events.flatMap(e => e.evidence), ...p.latest_evidence]) ids.add(r.document_id);
+  return [...ids];
+}
+function isUnconfirmed(ids, dm) { return !ids.some(i => dm[i] && dm[i].source_kind === 'official'); }
+function sourceDetails(evidence, dm, label) {
+  const ids = [...new Set(evidence.map(r => r.document_id))].filter(i => dm[i]);
+  if (!ids.length) return null;
+  return el('details', { class: 'src' }, el('summary', {}, (label || 'Quellen') + ' (' + ids.length + ')'), sourceList(evidence, dm));
+}
 
 async function pagePolicies(main, live) {
   const [pols, docs, man] = await Promise.all([load('policies.json'), load('documents.json'), load('manifest.json')]);
   const dm = docs.items, id = new URLSearchParams(location.search).get('id');
-  if (!id) main.append(el('ul', { class: 'stats' }, [['Vorhaben', man.counts.policies], ...Object.entries(STATUS).map(([k, v]) => [v[0], man.counts.by_status[k] || 0])].map(([t, n]) => el('li', {}, el('strong', {}, String(n)), t))));
-  if (id) {
-    const p = pols.items.find(x => x.id === id);
-    if (!p) { main.append(el('p', { class: 'notice' }, 'Vorhaben nicht gefunden.'), el('a', { href: 'policies.html' }, 'Zur Liste')); return; }
-    const events = (await loadYears('events', man.event_years)).filter(e => e.policy_id === id);
-    let asc = true;
-    const tl = el('ol', { class: 'timeline' });
-    const sortBtn = el('button', { class: 'btn', type: 'button' }, 'Reihenfolge umkehren');
-    const draw = () => {
-      tl.replaceChildren(...[...events].sort((a, b) => (a.event_date || '9999').localeCompare(b.event_date || '9999') * (asc ? 1 : -1)).map(e =>
-        el('li', {}, el('div', { class: 'meta' }, el('strong', {}, fmtDate(e.event_date)), badge(e.resulting_status, e.stage), el('span', {}, e.event_type)),
-          el('p', {}, e.description), sourceList(e.evidence, dm))));
-    };
-    sortBtn.onclick = () => { asc = !asc; draw(); };
-    main.append(el('p', {}, el('a', { href: 'policies.html' }, '← Alle Vorhaben')), el('h2', {}, p.title), badge(p.current_status, p.current_stage),
-      unconfirmed(p, dm, events) ? el('p', { class: 'notice' }, HINT) : null,
-      p.current_stage === 'repealed' ? el('p', { class: 'notice' }, 'Hinweis: Dieses Vorhaben wurde später aufgehoben; der Status „Umgesetzt“ bleibt als Historie sichtbar.') : null,
-      el('p', {}, p.short_description), el('p', { class: 'meta' }, el('span', {}, LEVEL[p.government_level]), p.geography ? el('span', {}, p.geography) : null, el('span', {}, 'Instrument: ' + p.instrument)),
-      p.actors.length ? el('ul', {}, p.actors.map(a => el('li', {}, a.name + ' – ' + a.role))) : null, el('h3', {}, 'Ereignisse'), sortBtn, tl);
-    draw(); status(live, 'Vorhaben geladen.'); return;
+  const allEvents = await loadYears('events', man.event_years);
+  const byPolicy = {};
+  for (const e of allEvents) (byPolicy[e.policy_id] = byPolicy[e.policy_id] || []).push(e);
+
+  if (id) return detail(main, live, pols.items.find(x => x.id === id), byPolicy[id] || [], dm);
+
+  main.append(el('p', { class: 'updated' }, 'Aktualisiert: ' + fmtTime(man.generated_at)));
+  let statusFilter = '', page = 1;
+  const tiles = el('ul', { class: 'stats', 'aria-label': 'Vorhaben nach Status' });
+  const tileBtn = {};
+  for (const [k, v] of Object.entries(STATUS)) {
+    const b = el('button', { type: 'button', class: 'stat s-' + k, 'aria-pressed': 'false' }, el('strong', {}, String(man.counts.by_status[k] || 0)), el('span', {}, v[1] + ' ' + v[0]));
+    b.onclick = () => { statusFilter = statusFilter === k ? '' : k; page = 1; draw(); };
+    tileBtn[k] = b; tiles.append(el('li', {}, b));
   }
-  const list = el('div'); let page = 1;
-  const { bar, val } = filterBar([{ key: 'q', label: 'Textsuche' }, { key: 'status', label: 'Status', options: Object.entries(STATUS).map(([k, v]) => [k, v[0]]) }, { key: 'level', label: 'Ebene', options: Object.entries(LEVEL) }], () => { page = 1; draw(); });
+  const list = el('div');
+  const { bar, val, reset } = filterBar([
+    { key: 'q', label: 'Suche', wide: true }, { key: 'level', label: 'Ebene', options: Object.entries(LEVEL) },
+    { key: 'sort', label: 'Sortierung', options: [['title', 'Titel A–Z'], ['quellen', 'Meiste Quellen']], noAll: 'Letztes Ereignis' },
+  ], () => { page = 1; draw(); }, () => { statusFilter = ''; });
   function draw() {
-    const q = val('q').toLowerCase(), s = val('status'), lv = val('level');
-    const items = pols.items.filter(p => (!q || (p.title + ' ' + p.short_description).toLowerCase().includes(q)) && (!s || p.current_status === s) && (!lv || p.government_level === lv));
+    for (const [k, b] of Object.entries(tileBtn)) b.setAttribute('aria-pressed', String(statusFilter === k));
+    const q = val('q').toLowerCase(), lv = val('level'), sort = val('sort');
+    const rows = pols.items.map(p => ({ p, ev: byPolicy[p.id] || [] })).map(r => ({ ...r, ids: policyDocs(r.p, r.ev) }));
+    let items = rows.filter(r => (!q || (r.p.title + ' ' + r.p.short_description).toLowerCase().includes(q)) && (!statusFilter || r.p.current_status === statusFilter) && (!lv || r.p.government_level === lv));
+    items.sort(sort === 'title' ? (a, b) => a.p.title.localeCompare(b.p.title, 'de') : sort === 'quellen' ? (a, b) => b.ids.length - a.ids.length : (a, b) => (b.p.last_event_date || '').localeCompare(a.p.last_event_date || ''));
     status(live, items.length + ' Vorhaben gefunden.');
+    counter.textContent = items.length + ' von ' + pols.items.length + ' Vorhaben' + (statusFilter ? ' · Status: ' + STATUS[statusFilter][0] : '');
     if (!items.length) { list.replaceChildren(el('p', { class: 'notice' }, pols.items.length ? 'Kein Vorhaben passt zu den Filtern.' : 'Noch keine Vorhaben erfasst. Vorhaben erscheinen erst nach belegter Prüfung.')); return; }
-    paginate(items, page, 25, list, p => el('article', { class: 'card' }, el('div', { class: 'meta' }, badge(p.current_status, p.current_stage), el('span', {}, 'Letztes Ereignis: ' + fmtDate(p.last_event_date)), el('span', {}, LEVEL[p.government_level])),
-      el('h3', {}, el('a', { href: 'policies.html?id=' + encodeURIComponent(p.id) }, p.title)), el('p', {}, p.short_description), unconfirmed(p, dm) ? el('p', { class: 'muted' }, HINT) : null, sourceList(p.latest_evidence, dm)), n => { page = n; draw(); });
+    paginate(items, page, 20, list, r => policyCard(r, dm), n => { page = n; draw(); window.scrollTo({ top: 0 }); });
   }
-  main.append(bar, list); draw();
+  const counter = el('p', { class: 'count', 'aria-hidden': 'true' });
+  main.append(tiles, bar, counter, list); draw();
 }
+
+function policyCard({ p, ev, ids }, dm) {
+  const unconf = isUnconfirmed(ids, dm);
+  const refs = [...ev.flatMap(e => e.evidence), ...p.latest_evidence];
+  return el('article', { class: 'card s-' + p.current_status },
+    el('div', { class: 'meta' }, badge(p.current_status, p.current_stage), el('span', {}, 'Letztes Ereignis: ' + fmtDate(p.last_event_date))),
+    el('h3', {}, el('a', { href: 'policies.html?id=' + encodeURIComponent(p.id) }, p.title)),
+    el('p', {}, p.short_description),
+    latestUpdate(p, ev),
+    el('ul', { class: 'chips' }, el('li', { class: 'chip' }, LEVEL[p.government_level]), el('li', { class: 'chip' }, ids.length + (ids.length === 1 ? ' Quelle' : ' Quellen')),
+      el('li', { class: 'chip' }, ev.length + (ev.length === 1 ? ' Ereignis' : ' Ereignisse')),
+      unconf ? el('li', { class: 'chip warn', title: HINT }, 'Unbestätigt: kein amtlicher Beleg') : el('li', { class: 'chip official' }, 'Amtlicher Beleg')),
+    originLink(refs, dm),
+    sourceDetails(refs, dm, 'Alle Quellen'));
+}
+
+function latestUpdate(p, ev) {
+  const last = [...ev].sort((a, b) => (b.event_date || '').localeCompare(a.event_date || ''))[0];
+  if (!last || ev.length < 2 || last.description === p.short_description) return null;
+  return el('p', { class: 'update' }, el('strong', {}, 'Neuester Stand (' + fmtDate(last.event_date) + '): '), last.description);
+}
+
+function originLink(refs, dm) {
+  const d = refs.map(r => dm[r.document_id]).find(Boolean);
+  return d ? el('p', { class: 'origin' }, 'Ursprungsmeldung: ', extLink(d.url, d.title || d.source_id), ' ', el('span', { class: 'muted' }, '(' + (KIND[d.source_kind] || d.source_kind) + ')')) : null;
+}
+
+function detail(main, live, p, events, dm) {
+  if (!p) { main.append(el('p', { class: 'notice' }, 'Vorhaben nicht gefunden.'), el('a', { href: 'index.html' }, 'Zur Übersicht')); return; }
+  main.querySelector('h1')?.remove(); main.querySelector('.lead')?.remove();
+  const ids = policyDocs(p, events);
+  let asc = true;
+  const tl = el('ol', { class: 'timeline', 'aria-label': 'Ereignisse' });
+  const draw = () => tl.replaceChildren(...[...events].sort((a, b) => (a.event_date || '9999').localeCompare(b.event_date || '9999') * (asc ? 1 : -1)).map(e =>
+    el('li', { class: 's-' + e.resulting_status },
+      el('div', { class: 'meta' }, el('strong', {}, fmtDate(e.event_date)), badge(e.resulting_status, e.stage), el('span', {}, e.event_type)),
+      el('p', {}, e.description), sourceList(e.evidence, dm))));
+  const sortBtn = el('button', { class: 'btn', type: 'button' }, 'Reihenfolge umkehren');
+  sortBtn.onclick = () => { asc = !asc; draw(); };
+  const fact = (k, v) => el('div', { class: 'fact' }, el('b', {}, k), v);
+  main.append(...[el('a', { class: 'back', href: 'index.html' }, '← Alle Vorhaben'), el('h1', {}, p.title), el('div', { class: 'meta' }, badge(p.current_status, p.current_stage)),
+    isUnconfirmed(ids, dm) ? el('p', { class: 'notice' }, HINT) : null,
+    p.current_stage === 'repealed' ? el('p', { class: 'notice' }, 'Hinweis: Dieses Vorhaben wurde später aufgehoben; der Status „Umgesetzt“ bleibt als Historie sichtbar.') : null,
+    el('p', { class: 'lead' }, p.short_description),
+    el('div', { class: 'facts' }, fact('Ebene', LEVEL[p.government_level]), fact('Gebiet', p.geography || 'Sachsen-Anhalt'), fact('Instrument', p.instrument),
+      fact('Erstes Ereignis', fmtDate(p.first_event_date)), fact('Letztes Ereignis', fmtDate(p.last_event_date)), fact('Quellen', String(ids.length))),
+    p.actors.length ? el('div', {}, el('h3', {}, 'Beteiligte'), el('ul', {}, p.actors.map(a => el('li', {}, a.name + ' – ' + ROLE[a.role])))) : null,
+    el('h3', {}, 'Quellen / Ursprungsmeldungen'), sourceList([...events.flatMap(e => e.evidence), ...p.latest_evidence], dm),
+    el('h3', {}, 'Ereignisse und Belege'), sortBtn, tl].filter(Boolean));
+  draw(); status(live, 'Vorhaben geladen.');
+}
+const ROLE = { initiator: 'Initiator', supporter: 'Unterstützer', opponent: 'Gegner', decision_maker: 'Entscheidungsträger', implementer: 'Umsetzer' };
 
 async function pageArchive(main, live) {
   const man = await load('manifest.json');
@@ -127,7 +187,7 @@ async function init() {
   const main = document.querySelector('main'), live = document.getElementById('live');
   const page = document.body.dataset.page;
   try {
-    if (page !== 'static') await banner(main);
+    if (page === 'sources') await banner(main);
     if (page === 'policies') await pagePolicies(main, live);
     else if (page === 'archive') await pageArchive(main, live);
     else if (page === 'sources') await pageSources(main);

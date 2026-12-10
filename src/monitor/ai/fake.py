@@ -1,7 +1,7 @@
 """Offline-Provider für Tests: liefert vorab konfigurierte Ergebnisse je document_id."""
 from __future__ import annotations
 
-from ..models import AnalysisResult
+from ..models import AnalysisResult, ConsolidationResult
 from .base import AIError, Provider, Usage
 
 
@@ -13,6 +13,7 @@ class FakeProvider(Provider):
         self.results = results or {}
         self.default = default
         self.calls: list[str] = []
+        self.consolidation: dict | None = None
 
     def analyze(self, doc, candidates, max_output_tokens):
         self.calls.append(doc["id"])
@@ -29,3 +30,7 @@ class FakeProvider(Provider):
             except Exception as e:  # ungültiges JSON/Schema
                 raise AIError("invalid_output") from e
         return r, Usage(100, 50)
+
+    def consolidate(self, policies, max_output_tokens):
+        self.calls.append("consolidate")
+        return ConsolidationResult(**(self.consolidation or {"groups": []})), Usage(100, 50)

@@ -6,9 +6,10 @@ from datetime import date
 from typing import Callable
 
 from . import SCHEMA_VERSION
-from .ai.base import AIError, build_input, prompt_hash
+from .ai.base import CONSOLIDATE_PATH, AIError, build_input, prompt_hash
 from .ai.budget import Budget, BudgetExceeded
 from .config import AIConfig, Settings, SourceCfg
+from .consolidate import aliases, apply_groups
 from .evidence import EvidenceError, validate_claims
 from .matching import match_policy
 from .models import Actor, AIPolicyCandidate, AnalysisResult, EvidenceRef, NewsItem, Policy, PolicyEvent, SourceDocument
@@ -125,9 +126,9 @@ class Pipeline:
         if why:
             self.stats["ai_blocked"] = why
             return
-        ctx = self._policy_ctx()
-        ctx_hash = sha256(str(ctx))[:12]
         for did in pending:
+            ctx = self._policy_ctx()  # pro Dokument neu: im selben Lauf angelegte Vorhaben sind sofort bekannt
+            ctx_hash = sha256(str(ctx))[:12]
             if did not in self.texts:
                 continue  # Text derzeit nicht verfügbar; bleibt in der Queue
             rec = self.store.documents[did]
@@ -269,6 +270,8 @@ class Pipeline:
         event_date = cand.event_date or doc.published_date
         if res.government_level is None:
             raise _Review("government_level_missing")
+        if cand.existing_policy_id:
+            cand = cand.model_copy(update={"existing_policy_id": aliases(self.store).get(cand.existing_policy_id, cand.existing_policy_id)})
         kind, pol, why = match_policy(cand, self.store.policies)
         if kind == "review":
             raise _Review(why or "match")
@@ -315,6 +318,34 @@ class Pipeline:
         self.stats["accepted_events"] += 1
         return True
 
+    def consolidate(self) -> None:
+        """Ein KI-Aufruf, der doppelte Vorhaben erkennt; nur bei geänderter Vorhabenliste."""
+        pols = self.store.policies
+        if len(pols) < 2 or self.no_ai or self.provider is None:
+            return
+        if self.provider.name != "fake" and self.budget.paid_ready():
+            return
+        ids = sorted(pols)
+        key = sha256("|".join(ids) + prompt_hash() + CONSOLIDATE_PATH.read_text("utf-8") + "consolidate")
+        if self.store.coverage.get("_consolidated") == key:
+            return
+        payload = [{"policy_id": p.id, "title": p.title, "beschreibung": p.short_description, "instrument": p.instrument,
+                    "ebene": p.government_level, "status": p.current_status} for p in (pols[i] for i in ids)]
+        try:
+            if self.provider.name != "fake":
+                self.budget.reserve(len(str(payload)) // 2 + 800, self.ai_cfg.max_output_tokens_per_call)
+            res, usage = self.provider.consolidate(payload, self.ai_cfg.max_output_tokens_per_call)
+            if self.provider.name != "fake":
+                self.budget.record(usage.input_tokens, usage.output_tokens)
+            self.stats["ai_requests"] += 1
+        except BudgetExceeded as e:
+            self.stats["budget_stop"] = str(e)
+            return
+        except (AIError, NotImplementedError):
+            return
+        self.stats["merged_policies"] = apply_groups(self.store, res.groups, "ai-consolidation", self.now)
+        self.store.coverage["_consolidated"] = sha256("|".join(sorted(self.store.policies)) + prompt_hash() + CONSOLIDATE_PATH.read_text("utf-8") + "consolidate")
+
     def requeue_stale(self) -> int:
         """Dokumente, die mit einem anderen Prompt analysiert wurden, werden neu eingereiht (Prompt-Änderung)."""
         cur, n = prompt_hash(), 0
@@ -329,6 +360,7 @@ class Pipeline:
             self.stats["requeued"] = self.requeue_stale()
         status = self.fetch_all()
         self.analyze_queue()
+        self.consolidate()
         self.store.queue = sorted(d for d, v in self.store.documents.items() if v["status"] == "queued")
         return status
 
