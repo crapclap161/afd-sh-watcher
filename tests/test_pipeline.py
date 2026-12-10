@@ -340,3 +340,21 @@ def test_new_report_on_same_topic_updates_existing_card(root):
     r2["policy_candidates"][0].update(existing_policy_id=pid, instrument="administrative_measure", title="Anderer Titel")
     store2, _, _ = run(root, [item(u2, t2, "FIKTIV Zweiter")], FakeProvider({d2: r2}), now="2026-01-20T10:00:00Z")
     assert len(store2.policies) == 1 and len(store2.events) == 2
+
+
+def test_overrides_persist_and_unverified_does_not_override(root):
+    u2, t2, d2, r2 = _two_policies(root)
+    fp = FakeProvider({DID: result(DID), d2: r2})
+    store = Store(root)
+    from monitor.config import load_settings
+    Pipeline(store, load_settings(), [src()], lambda c, k: [item(), item(u2, t2, "FIKTIV Zweiter")], fp, ai(), today="2026-02-01").run()
+    ids = sorted(store.policies)
+    fp.consolidation = {"groups": [{"canonical_id": ids[0], "topic_title": "T", "duplicate_ids": [ids[1]], "reason": "r"}]}
+    store.coverage.pop("_consolidated", None)
+    Pipeline(store, load_settings(), [src()], lambda c, k: [], fp, ai(), today="2026-02-01").consolidate()
+    store.save()
+    assert Store(root).overrides[-1]["action"] == "merge"  # Audit-Log bleibt erhalten
+    from monitor.status import project
+    evs = list(store.events.values())
+    evs[0] = evs[0].model_copy(update={"resulting_status": "unverified", "stage": "unclear", "event_date": "2026-12-31"})
+    assert project(evs)[0] != "unverified"

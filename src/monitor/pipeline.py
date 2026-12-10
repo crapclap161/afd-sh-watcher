@@ -355,7 +355,13 @@ class Pipeline:
                 n += 1
         return n
 
+    def reproject_all(self) -> None:
+        for pol in self.store.policies.values():
+            evs = [self.store.events[i] for i in pol.event_ids]
+            pol.current_status, pol.current_stage, pol.last_event_date = project(evs)
+
     def run(self) -> str:
+        self.reproject_all()
         if self.provider is not None and not self.no_ai:
             self.stats["requeued"] = self.requeue_stale()
         status = self.fetch_all()
