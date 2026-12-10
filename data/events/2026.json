@@ -477,6 +477,98 @@
     {
       "analysis_metadata": {
         "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_42e9516473cbc734_c1",
+              "document_id": "doc_42e9516473cbc734",
+              "document_revision": "9f3086bbd7e672fc071b0ce1fee44833e5cccd57471b1be74f3b20cf48045370",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_42e9516473cbc734_c1",
+          "text": "Der MDR berichtet in einer Überschrift, dass die AfD nach Siegmunds Wahl Rundfunkverträge kündigen will."
+        }
+      ],
+      "description": "Der MDR berichtet in einer Überschrift, dass die AfD nach Siegmunds Wahl Rundfunkverträge kündigen will.",
+      "event_date": "2026-12-09",
+      "event_date_precision": "day",
+      "event_type": "Bericht über die Absicht der AfD, Rundfunkverträge zu kündig",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_42e9516473cbc734_c1",
+          "document_id": "doc_42e9516473cbc734",
+          "document_revision": "9f3086bbd7e672fc071b0ce1fee44833e5cccd57471b1be74f3b20cf48045370",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_fa79f7076984abd0",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+              "document_id": "doc_484b5931ab090875",
+              "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+          "text": "Die AfD Sachsen-Anhalt kündigt in ihrem Regierungsprogramm an, Förderschulen auszubauen."
+        }
+      ],
+      "description": "Die AfD Sachsen-Anhalt kündigt in ihrem Regierungsprogramm an, Förderschulen auszubauen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung des Ausbaus von Förderschulen im Regierungsprogr",
+      "evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+          "document_id": "doc_484b5931ab090875",
+          "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0928fb16534044d0",
+      "origin": "ai_validated",
+      "policy_id": "pol_af8ea9e266f6",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
         "prompt_hash": "e2716749f3cc7f1d",
         "provider": "openai",
         "schema_version": "1"
@@ -851,6 +943,190 @@
       "policy_id": "pol_e36eb968810d",
       "previous_status": "planned",
       "recorded_at": "2026-12-10T22:51:44Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_ee94f0cb2d5a_484b5931ab090875_c1",
+              "document_id": "doc_484b5931ab090875",
+              "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_ee94f0cb2d5a_484b5931ab090875_c1",
+          "text": "Der AfD-Landesverband will langfristig den Einfluss von Studierendenräten an Universitäten und Hochschulen zurückdrängen."
+        }
+      ],
+      "description": "Der AfD-Landesverband will langfristig den Einfluss von Studierendenräten an Universitäten und Hochschulen zurückdrängen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer langfristigen Einschränkung des Einflusses",
+      "evidence": [
+        {
+          "claim_id": "pol_ee94f0cb2d5a_484b5931ab090875_c1",
+          "document_id": "doc_484b5931ab090875",
+          "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_3ff4ad86c3eeb63d",
+      "origin": "ai_validated",
+      "policy_id": "pol_ee94f0cb2d5a",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9af7979a76ee_484b5931ab090875_c1",
+              "document_id": "doc_484b5931ab090875",
+              "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9af7979a76ee_484b5931ab090875_c1",
+          "text": "Die AfD will in den ersten 100 Tagen ihrer Regierung Regenbogenflaggen von Schulgebäuden entfernen und durch Deutschlandfahnen ersetzen lassen."
+        }
+      ],
+      "description": "Die AfD will in den ersten 100 Tagen ihrer Regierung Regenbogenflaggen von Schulgebäuden entfernen und durch Deutschlandfahnen ersetzen lassen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung eines Flaggenwechsels an Schulgebäuden im 100-Ta",
+      "evidence": [
+        {
+          "claim_id": "pol_9af7979a76ee_484b5931ab090875_c1",
+          "document_id": "doc_484b5931ab090875",
+          "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_4288b0bd4264da7e",
+      "origin": "ai_validated",
+      "policy_id": "pol_9af7979a76ee",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+              "document_id": "doc_484b5931ab090875",
+              "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+          "text": "Die AfD plant, Kinder ukrainischer Geflüchteter in Sonderklassen statt gemeinsam mit anderen Kindern in Willkommensklassen zu unterrichten."
+        }
+      ],
+      "description": "Die AfD plant, Kinder ukrainischer Geflüchteter in Sonderklassen statt gemeinsam mit anderen Kindern in Willkommensklassen zu unterrichten.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung getrennter Klassen für Kinder ukrainischer Geflü",
+      "evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+          "document_id": "doc_484b5931ab090875",
+          "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_51f86e80990f4515",
+      "origin": "ai_validated",
+      "policy_id": "pol_af8ea9e266f6",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+              "document_id": "doc_484b5931ab090875",
+              "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+          "text": "Die AfD Sachsen-Anhalt kündigt in ihrem Regierungsprogramm an, die schulische Inklusion unverzüglich zu beenden."
+        }
+      ],
+      "description": "Die AfD Sachsen-Anhalt kündigt in ihrem Regierungsprogramm an, die schulische Inklusion unverzüglich zu beenden.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung eines Endes der schulischen Inklusion im Regieru",
+      "evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_484b5931ab090875_c1",
+          "document_id": "doc_484b5931ab090875",
+          "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_7962b3e4ec4d7b84",
+      "origin": "ai_validated",
+      "policy_id": "pol_af8ea9e266f6",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T22:56:30Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -1492,6 +1768,52 @@
       "policy_id": "pol_e36eb968810d",
       "previous_status": "planned",
       "recorded_at": "2026-12-10T22:51:44Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6.2-sol",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_ee26065fbb78_484b5931ab090875_c1",
+              "document_id": "doc_484b5931ab090875",
+              "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_ee26065fbb78_484b5931ab090875_c1",
+          "text": "Das Sofortprogramm der AfD sieht Wachdienste an Schulen mit Gewaltproblemen vor."
+        }
+      ],
+      "description": "Das Sofortprogramm der AfD sieht Wachdienste an Schulen mit Gewaltproblemen vor.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung von Wachdiensten im Sofortprogramm für Schulen",
+      "evidence": [
+        {
+          "claim_id": "pol_ee26065fbb78_484b5931ab090875_c1",
+          "document_id": "doc_484b5931ab090875",
+          "document_revision": "e2a6be2a5c97ae10e0737e2b7fc08762696e151be701b174e60071ac513d36f3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_daa1edaaf3800751",
+      "origin": "ai_validated",
+      "policy_id": "pol_ee26065fbb78",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T22:56:30Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
