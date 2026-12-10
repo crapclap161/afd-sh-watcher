@@ -30,13 +30,19 @@ export function fmtTime(d) {
   const x = new Date(d);
   return isNaN(x) ? d : x.toLocaleString('de-DE', { timeZone: 'Europe/Berlin', dateStyle: 'medium', timeStyle: 'short' }) + ' Uhr';
 }
+// Bei Livetickern/Sammelseiten ist der Abschnittstitel (Locator) aussagekräftiger als der Seitentitel.
+const GENERIC = /^(artikelanfang|zwischenüberschrift|absatz\b.*|seite\b.*|s\. ?\d.*|überschrift|titel|teaser|anreißer)$/i;
+export function sectionLabel(loc) { return loc && loc.length > 12 && !GENERIC.test(loc.trim()) ? loc.trim() : null; }
 export function sourceList(evidence, docs) {
   const seen = new Set(), ul = el('ul', { class: 'sources', 'aria-label': 'Originalquellen' });
   for (const r of evidence) {
     if (seen.has(r.document_id)) continue; seen.add(r.document_id);
     const d = docs[r.document_id];
     if (!d) continue;
-    const li = el('li', {}, extLink(d.url, d.title || d.source_id), ' ', el('span', { class: 'muted' }, '(' + (KIND[d.source_kind] || d.source_kind) + (r.locator ? ', ' + r.locator : '') + (d.link_status !== 'ok' ? ', Link eingeschränkt/nicht erreichbar' : '') + ')'));
+    const sec = sectionLabel(r.locator);
+    const li = sec
+      ? el('li', {}, extLink(d.url, sec), ' ', el('span', { class: 'muted' }, 'in: ' + (d.title || d.source_id) + ' (' + (KIND[d.source_kind] || d.source_kind) + (d.link_status !== 'ok' ? ', Link eingeschränkt/nicht erreichbar' : '') + ')'))
+      : el('li', {}, extLink(d.url, d.title || d.source_id), ' ', el('span', { class: 'muted' }, '(' + (KIND[d.source_kind] || d.source_kind) + (r.locator ? ', ' + r.locator : '') + (d.link_status !== 'ok' ? ', Link eingeschränkt/nicht erreichbar' : '') + ')'));
     ul.append(li);
   }
   return ul;
