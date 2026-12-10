@@ -136,13 +136,6 @@
           "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
           "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
-          "document_id": "doc_298c8c4aebb3ae17",
-          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
-          "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
-          "support": "attributed"
         }
       ],
       "procedure_ids": [],
@@ -355,20 +348,6 @@
       "latest_evidence": [
         {
           "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c1",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c2",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c3",
           "document_id": "doc_4c3c43939ac6bd7f",
           "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
           "locator": null,
@@ -640,13 +619,6 @@
           "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
           "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_20a103b98032d617_c2",
-          "document_id": "doc_20a103b98032d617",
-          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
-          "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
-          "support": "attributed"
         }
       ],
       "procedure_ids": [],
@@ -792,20 +764,6 @@
       "latest_evidence": [
         {
           "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c1",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c2",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c3",
           "document_id": "doc_4c3c43939ac6bd7f",
           "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
           "locator": null,

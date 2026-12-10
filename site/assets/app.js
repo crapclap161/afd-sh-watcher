@@ -3,23 +3,26 @@ import { el, badge, extLink, sectionLabel, fmtDate, fmtTime, sourceList, paginat
 
 const KEY = 'afd-monitor-theme';
 const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-function applyTheme(mode) {
-  const dark = mode === 'dark' || (mode === 'system' && mq && mq.matches);
-  document.documentElement.setAttribute('data-theme-mode', mode);
+// Standard: Systemeinstellung. Nur wer den Schalter benutzt, speichert eine feste Wahl (hell/dunkel).
+function stored() { try { const v = localStorage.getItem(KEY); if (v === 'light' || v === 'dark') return v; } catch (e) {} return null; }
+function isDark() { const s = stored(); return s ? s === 'dark' : !!(mq && mq.matches); }
+function applyTheme() {
+  const dark = isDark();
   document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-  document.querySelectorAll('.theme button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+  document.querySelectorAll('.theme button').forEach(b => {
+    b.textContent = dark ? '\u2600\uFE0F' : '\uD83C\uDF19';
+    b.setAttribute('aria-label', dark ? 'Zum hellen Design wechseln' : 'Zum dunklen Design wechseln');
+    b.title = dark ? 'Helles Design' : 'Dunkles Design';
+  });
 }
-function currentMode() { try { const v = localStorage.getItem(KEY); if (v === 'light' || v === 'dark' || v === 'system') return v; } catch (e) {} return 'system'; }
 function setupTheme() {
   const box = document.querySelector('.theme');
-  for (const [m, t] of [['light', 'Hell'], ['dark', 'Dunkel'], ['system', 'System']]) {
-    const b = el('button', { type: 'button', 'data-mode': m, 'aria-pressed': 'false' }, t);
-    b.onclick = () => { try { localStorage.setItem(KEY, m); } catch (e) {} applyTheme(m); };
-    box.append(b);
-  }
-  applyTheme(currentMode());
-  if (mq) mq.addEventListener('change', () => { if (currentMode() === 'system') applyTheme('system'); });
-  window.addEventListener('storage', e => { if (e.key === KEY) applyTheme(currentMode()); });
+  const b = el('button', { type: 'button' });
+  b.onclick = () => { try { localStorage.setItem(KEY, isDark() ? 'light' : 'dark'); } catch (e) {} applyTheme(); };
+  box.append(b);
+  applyTheme();
+  if (mq) mq.addEventListener('change', () => { if (!stored()) applyTheme(); });
+  window.addEventListener('storage', e => { if (e.key === KEY) applyTheme(); });
 }
 
 function status(live, msg) { live.textContent = msg; }

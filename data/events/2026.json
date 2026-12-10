@@ -454,13 +454,6 @@
           "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
           "locator": "Zwischenüberschrift",
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_fa363449ae92_07c5d5100c8ee5a7_c1",
-          "document_id": "doc_07c5d5100c8ee5a7",
-          "document_revision": "6710ef5ccc73c57276543abf33885247942c1515596d1a724d3eef9926a4623d",
-          "locator": "Einleitung",
-          "support": "attributed"
         }
       ],
       "id": "ev_cb27ff80b700afbc",
@@ -704,13 +697,6 @@
           "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
           "locator": null,
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_db053aaa99ec_1e767657d756275e_c2",
-          "document_id": "doc_1e767657d756275e",
-          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
-          "locator": null,
-          "support": "attributed"
         }
       ],
       "id": "ev_0ac0db63b81e57a1",
@@ -779,20 +765,6 @@
       "evidence": [
         {
           "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c1",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c2",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c3",
           "document_id": "doc_4c3c43939ac6bd7f",
           "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
           "locator": null,
@@ -901,13 +873,6 @@
           "document_id": "doc_20a103b98032d617",
           "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
           "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e460534459af_20a103b98032d617_c2",
-          "document_id": "doc_20a103b98032d617",
-          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
-          "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
           "support": "attributed"
         }
       ],
@@ -1027,20 +992,6 @@
           "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
           "locator": null,
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_1e767657d756275e_c2",
-          "document_id": "doc_1e767657d756275e",
-          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_1e767657d756275e_c3",
-          "document_id": "doc_1e767657d756275e",
-          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
-          "locator": null,
-          "support": "attributed"
         }
       ],
       "id": "ev_230570fb994a8438",
@@ -1106,13 +1057,6 @@
           "document_id": "doc_20a103b98032d617",
           "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
           "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_20a103b98032d617_c2",
-          "document_id": "doc_20a103b98032d617",
-          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
-          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
           "support": "attributed"
         }
       ],
@@ -1502,20 +1446,6 @@
           "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
           "locator": "Artikelanfang",
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_0490e446514e_20a103b98032d617_c1",
-          "document_id": "doc_20a103b98032d617",
-          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
-          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_0490e446514e_20a103b98032d617_c2",
-          "document_id": "doc_20a103b98032d617",
-          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
-          "locator": "Gibt es Übergangsfristen nach einer Kündigung?",
-          "support": "attributed"
         }
       ],
       "id": "ev_9a7aaa414b1675d3",
@@ -1660,34 +1590,6 @@
           "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
           "locator": null,
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_3fbda0fcd3cae289_c2",
-          "document_id": "doc_3fbda0fcd3cae289",
-          "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_3fbda0fcd3cae289_c3",
-          "document_id": "doc_3fbda0fcd3cae289",
-          "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_3fbda0fcd3cae289_c4",
-          "document_id": "doc_3fbda0fcd3cae289",
-          "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_3fbda0fcd3cae289_c5",
-          "document_id": "doc_3fbda0fcd3cae289",
-          "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
-          "locator": null,
-          "support": "attributed"
         }
       ],
       "id": "ev_a9a8cf8ea63568c2",
@@ -1760,20 +1662,6 @@
           "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
           "locator": null,
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c2",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c3",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
-          "locator": null,
-          "support": "attributed"
         }
       ],
       "id": "ev_ab8a8aad0801a3fe",
@@ -1833,13 +1721,6 @@
           "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
           "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
           "support": "attributed"
-        },
-        {
-          "claim_id": "pol_2a250c34c361_298c8c4aebb3ae17_c2",
-          "document_id": "doc_298c8c4aebb3ae17",
-          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
-          "locator": "Siegmund baut Stabsstelle für Großansiedlungen auf",
-          "support": "attributed"
         }
       ],
       "id": "ev_b70649410b930f31",
@@ -1895,13 +1776,6 @@
       "evidence": [
         {
           "claim_id": "pol_339c9fd18a97_1e767657d756275e_c1",
-          "document_id": "doc_1e767657d756275e",
-          "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
-          "locator": null,
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_339c9fd18a97_1e767657d756275e_c2",
           "document_id": "doc_1e767657d756275e",
           "document_revision": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
           "locator": null,
@@ -2017,13 +1891,6 @@
           "document_id": "doc_20a103b98032d617",
           "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
           "locator": "Was würde eine \"Grundversorgung\" bedeuten?",
-          "support": "attributed"
-        },
-        {
-          "claim_id": "pol_e36eb968810d_20a103b98032d617_c2",
-          "document_id": "doc_20a103b98032d617",
-          "document_revision": "467f05243c1c2924359985a5adfc91369df4ab54f92ac02b1d5ff0c69ad7ba8d",
-          "locator": "Was wäre bei der Finanzierung und Organisation wichtig?",
           "support": "attributed"
         }
       ],
