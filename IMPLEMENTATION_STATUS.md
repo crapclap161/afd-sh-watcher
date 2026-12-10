@@ -14,6 +14,7 @@ Spezifikation: CLAUDE_CODE_PROJEKTSPEZIFIKATION_V1_1.md. Stand: 2026-12-10.
 |---|---|---|
 | Landtag Pressemitteilungen (HTML-Liste + PDF) | **aktiv, live getestet** | robots.txt erlaubt, PDFs mit Text |
 | MDR Sachsen-Anhalt RSS (`index~rss2.xml`) | **aktiv, live getestet** | öffentlicher Feed, robots.txt erlaubt |
+| tagesschau.de Innenpolitik RSS | **aktiv, live getestet** | robots.txt erlaubt; ARD-Vorbehalt gilt für KI-Training, Betreiber prüft |
 | PADOKA | deaktiviert | robots.txt: `Disallow: /` für alle |
 | Volksstimme, MZ | deaktiviert | robots.txt/Vorbehalt untersagt automatisierten Abruf (§ 44b UrhG); kein RSS verifiziert |
 | AfD-Fraktion (afdfraktion-lsa.de) | deaktiviert, unverifiziert | Host in Entwicklungsumgebung nicht erreichbar |
@@ -29,3 +30,10 @@ Spezifikation: CLAUDE_CODE_PROJEKTSPEZIFIKATION_V1_1.md. Stand: 2026-12-10.
 - Backfill: nur Datumsfilter + Resume über bekannte Dokumente; kein historisches Archiv-Crawling.
 - Kontrast nicht mit Messwerkzeug geprüft (Paletten nach WCAG-AA-Zielen gewählt).
 - Impressum/Datenschutz nicht erstellt (Betreiberpflicht).
+
+## Fokus auf Vorhaben (Folgeauftrag 2026-12-10)
+- Prompt auf Vorhaben der AfD in Sachsen-Anhalt ausgerichtet; allgemeine Meldungen werden nicht mehr veröffentlicht (Meldungen dienen als Belege unter Vorhaben).
+- Nur Medien-/Parteibelege: Vorhaben erscheint als „Geplant“ mit Hinweis „unbestätigt“; „In Arbeit/Umgesetzt/Gescheitert“ weiter nur mit amtlichem Beleg.
+- Fehlendes Ereignisdatum: Berichtsdatum der Quelle. Volltext der Artikel wird (nur im Speicher) für die Analyse nachgeladen.
+- Prompt-Änderung reiht bereits analysierte Dokumente automatisch neu ein.
+- Nicht gelöst: amtliche Belege (Drucksachen) automatisch zuordnen; PADOKA ist per robots.txt gesperrt.

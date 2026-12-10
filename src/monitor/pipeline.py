@@ -43,7 +43,8 @@ def _dedupe_refs(refs: list[EvidenceRef]) -> list[EvidenceRef]:
 class Pipeline:
     def __init__(self, store: Store, settings: Settings, sources: list[SourceCfg], collect: Callable,
                  provider=None, ai_cfg: AIConfig | None = None, today: str | None = None,
-                 now: str | None = None, no_ai: bool = False, limit_per_source: int = 15):
+                 now: str | None = None, no_ai: bool = False, limit_per_source: int = 15, enrich: Callable | None = None,
+                 publish_news: bool = False):
         self.store, self.settings, self.sources = store, settings, {s.id: s for s in sources}
         self.collect, self.provider = collect, provider
         self.ai_cfg = ai_cfg or AIConfig()
@@ -51,6 +52,7 @@ class Pipeline:
         self.now = now or now_utc()
         self.no_ai = no_ai
         self.limit = limit_per_source
+        self.enrich, self.publish_news = enrich, publish_news
         self.budget = Budget(self.ai_cfg, store.ledger, self.today)
         self.texts: dict[str, str] = {}
         self.stats = {"fetched": 0, "new_docs": 0, "changed_docs": 0, "candidates": 0, "published_news": 0,
@@ -129,6 +131,13 @@ class Pipeline:
             if did not in self.texts:
                 continue  # Text derzeit nicht verfügbar; bleibt in der Queue
             rec = self.store.documents[did]
+            if self.enrich and len(self.texts[did]) < 1500:
+                try:
+                    full = self.enrich(self.sources[rec["doc"]["source_id"]], rec["doc"]["url"])
+                    if full and len(full) > len(self.texts[did]):
+                        self.texts[did] = full
+                except Exception:  # Volltext nicht abrufbar: mit Anreißer weiterarbeiten
+                    pass
             key = sha256("|".join([self.provider.name, self.provider.model, prompt_hash(), str(SCHEMA_VERSION),
                                    rec["doc"]["content_hash"], ctx_hash]))
             if rec["cache_key"] == key:
@@ -141,6 +150,7 @@ class Pipeline:
             if result is None:
                 continue  # Providerfehler: Queue bleibt
             rec["cache_key"] = key
+            rec["prompt_hash"] = prompt_hash()
             if isinstance(result, str):  # "invalid"
                 self._to_review(did, ["invalid_ai_output"])
                 continue
@@ -196,7 +206,7 @@ class Pipeline:
                 "schema_version": str(SCHEMA_VERSION)}
         reasons: list[str] = list(res.review_reasons) if res.needs_review else []
         published = False
-        if res.news:
+        if res.news and self.publish_news:
             try:
                 published |= self._publish_news(doc, docs, res)
             except EvidenceError as e:
@@ -253,8 +263,10 @@ class Pipeline:
     def _apply_candidate(self, doc, docs, cand: AIPolicyCandidate, res, meta, idx: int) -> bool:
         if cand.event_date is not None and not ISO_DAY.match(cand.event_date):
             raise _Review("invalid_event_date")
-        if cand.ambiguity_reason:
+        if cand.ambiguity_reason and cand.existing_policy_id:
             raise _Review("ambiguous:" + cand.ambiguity_reason[:60])
+        # Fehlt ein Ereignisdatum, gilt das Veröffentlichungsdatum der Quelle (Berichtsdatum, nicht geraten).
+        event_date = cand.event_date or doc.published_date
         if res.government_level is None:
             raise _Review("government_level_missing")
         kind, pol, why = match_policy(cand, self.store.policies)
@@ -265,18 +277,18 @@ class Pipeline:
         refs = _dedupe_refs([r for c in claims for r in c.evidence])
         kinds = {docs[r.document_id][0].source_kind for r in refs if r.support in ("direct", "attributed")}
         # "amtlich" zählt nur, wenn die Quelle amtlich ist; Parteiquelle belegt nur planned
-        dec = evaluate(cand.proposed_stage, cand.proposed_status, cand.instrument, cand.event_date, kinds,
+        dec = evaluate(cand.proposed_stage, cand.proposed_status, cand.instrument, event_date, kinds,
                        pol.current_status if pol else None, pol.current_stage if pol else None, self.today)
         if not dec.accepted:
             raise _Review(dec.reason or "status")
-        if pol and cand.event_date and pol.last_event_date and cand.event_date < pol.last_event_date \
+        if pol and event_date and pol.last_event_date and event_date < pol.last_event_date \
                 and dec.status != pol.current_status:
             raise _Review("out_of_order_event")
-        eid = "ev_" + sha256(f"{pid}|{cand.proposed_event_type}|{doc.id}|{cand.event_date}")[:16]
+        eid = "ev_" + sha256(f"{pid}|{cand.proposed_event_type}|{doc.id}|{event_date}")[:16]
         if eid in self.store.events:
             return False
         prev = pol.current_status if pol else None
-        ev = PolicyEvent(id=eid, policy_id=pid, event_type=cand.proposed_event_type[:60], event_date=cand.event_date,
+        ev = PolicyEvent(id=eid, policy_id=pid, event_type=cand.proposed_event_type[:60], event_date=event_date,
                          recorded_at=self.now, description=claims[0].text[:700], claims=claims, evidence=refs,
                          previous_status=prev, resulting_status=dec.status, stage=dec.stage, origin="ai_validated",
                          analysis_metadata=meta)
@@ -285,7 +297,7 @@ class Pipeline:
             pol = Policy(id=pid, title=norm_ws(cand.title)[:200], short_description=claims[0].text[:300],
                          geography=cand.geography, government_level=res.government_level,
                          instrument=cand.instrument, procedure_ids=sorted(set(cand.procedure_ids)), actors=actors,
-                         first_event_date=cand.event_date, current_status=dec.status, current_stage=dec.stage,
+                         first_event_date=event_date, current_status=dec.status, current_stage=dec.stage,
                          created_at=self.now, updated_at=self.now, event_ids=[])
             self.store.policies[pid] = pol
         else:
@@ -303,7 +315,18 @@ class Pipeline:
         self.stats["accepted_events"] += 1
         return True
 
+    def requeue_stale(self) -> int:
+        """Dokumente, die mit einem anderen Prompt analysiert wurden, werden neu eingereiht (Prompt-Änderung)."""
+        cur, n = prompt_hash(), 0
+        for rec in self.store.documents.values():
+            if rec["status"] in ("analyzed", "irrelevant", "review", "published") and rec.get("prompt_hash") != cur:
+                rec["status"], rec["cache_key"] = "queued", None
+                n += 1
+        return n
+
     def run(self) -> str:
+        if self.provider is not None and not self.no_ai:
+            self.stats["requeued"] = self.requeue_stale()
         status = self.fetch_all()
         self.analyze_queue()
         self.store.queue = sorted(d for d, v in self.store.documents.items() if v["status"] == "queued")
