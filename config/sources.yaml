@@ -1,0 +1,39 @@
+# Alle Quellen sind bewusst deaktiviert, bis sie im Live-Test verifiziert wurden
+# (Endpunkt, robots.txt, Nutzungsbedingungen). Siehe README, Abschnitt "Quellen aktivieren".
+sources:
+  - id: landtag_padoka
+    name: Landtag Sachsen-Anhalt – PADOKA
+    kind: official
+    discovery_url: https://www.landtag.sachsen-anhalt.de/dokumente/neue-doku
+    endpoint: null
+    adapter: padoka
+    enabled: false
+    allowed_hosts: [www.landtag.sachsen-anhalt.de, padoka.landtag.sachsen-anhalt.de]
+    note: "Kein verifizierter Abrufendpunkt. Adapter noch nicht implementiert."
+  - id: mdr_sachsen_anhalt
+    name: MDR Sachsen-Anhalt
+    kind: media
+    discovery_url: https://www.mdr.de/nachrichten/sachsen-anhalt/
+    endpoint: null
+    adapter: rss
+    enabled: false
+    allowed_hosts: [www.mdr.de]
+    note: "RSS-Endpunkt noch nicht verifiziert."
+  - id: volksstimme
+    name: Volksstimme
+    kind: media
+    discovery_url: https://www.volksstimme.de/
+    endpoint: null
+    adapter: rss
+    enabled: false
+    allowed_hosts: [www.volksstimme.de]
+    note: "RSS-Endpunkt und Nutzungsbedingungen noch nicht verifiziert."
+  - id: mz
+    name: Mitteldeutsche Zeitung
+    kind: media
+    discovery_url: https://www.mz.de/
+    endpoint: null
+    adapter: rss
+    enabled: false
+    allowed_hosts: [www.mz.de]
+    note: "RSS-Endpunkt und Nutzungsbedingungen noch nicht verifiziert."

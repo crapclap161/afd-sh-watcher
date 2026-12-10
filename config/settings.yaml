@@ -1,0 +1,10 @@
+title: AfD Monitor Sachsen-Anhalt
+timezone: Europe/Berlin
+scheduled_times: ["09:00", "15:00", "21:00"]
+stale_after_hours: 16
+backfill_from: "2016-01-01"
+user_agent: "afd-monitor-sachsen-anhalt/0.1 (+https://github.com/crapclap161/afd-sh-watcher)"
+rate_limit_seconds: 3
+max_html_bytes: 2000000
+geo_terms: ["Sachsen-Anhalt", "Magdeburg", "Halle (Saale)", "Dessau", "Landtag von Sachsen-Anhalt", "Landtag Sachsen-Anhalt", "Harz", "Altmark", "Burgenland", "Salzlandkreis", "Anhalt-Bitterfeld", "Stendal", "Wittenberg", "Mansfeld-Südharz", "Saalekreis", "Jerichower Land", "Börde"]
+party_terms: ["AfD", "Alternative für Deutschland"]
