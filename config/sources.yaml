@@ -25,6 +25,18 @@ sources:
     archive_supported: "nein (RSS enthält nur aktuelle Beiträge)"
     verification_date: "2026-12-10"
     terms_note: "Öffentlicher RSS-Feed, robots.txt erlaubt Abruf (Standard-Agenten). Nur Titel/Anreißer/Link werden verarbeitet; keine Volltexte gespeichert."
+  - id: tagesschau_innenpolitik
+    name: tagesschau.de Innenpolitik (RSS)
+    kind: media
+    discovery_url: https://www.tagesschau.de/inland/innenpolitik
+    endpoint: https://www.tagesschau.de/inland/innenpolitik/index~rss2.xml
+    adapter: rss
+    enabled: true
+    regional: false
+    allowed_hosts: [www.tagesschau.de]
+    archive_supported: "nein (RSS enthält nur aktuelle Beiträge)"
+    verification_date: "2026-12-10"
+    terms_note: "Öffentlicher RSS-Feed, robots.txt erlaubt Abruf für Standard-Agenten. ARD-Nutzungsvorbehalt gilt ausdrücklich für KI-Training (nicht für diese Auswertung), bitte als Betreiber prüfen. Nur Kandidaten mit AfD- und Sachsen-Anhalt-Bezug werden weiterverarbeitet."
   - id: landtag_padoka
     name: Landtag Sachsen-Anhalt – PADOKA
     kind: official

@@ -39,11 +39,11 @@ def result(did, stage="submitted", status="in_progress", span=SPAN, news=True, c
     return r
 
 
-def run(root, items, provider, kind="official", cfg=None, now="2026-01-11T10:00:00Z", no_ai=False):
+def run(root, items, provider, kind="official", cfg=None, now="2026-01-11T10:00:00Z", no_ai=False, publish_news=True):
     store = Store(root)
     s = src(kind=kind)
     pipe = Pipeline(store, __import__("monitor.config", fromlist=["x"]).load_settings(), [s], lambda c, k: items, provider,
-                    cfg or ai(), today="2026-02-01", now=now, no_ai=no_ai)
+                    cfg or ai(), today="2026-02-01", now=now, no_ai=no_ai, publish_news=publish_news)
     status = pipe.run()
     store.save()
     return store, pipe, status
@@ -99,10 +99,30 @@ def test_unknown_doc_id_blocked(root):
     assert not store.news and not store.policies and len(store.review) == 1
 
 
-def test_media_cannot_set_in_progress(root):
+def test_media_only_is_planned_never_in_progress(root):
     store, _, _ = run(root, [item()], FakeProvider({DID: result(DID)}), kind="media")
-    assert store.news and not store.policies  # News ok, Statusereignis -> Review
-    assert any("status_needs_official_evidence" in r for rv in store.review for r in rv["reasons"])
+    p = next(iter(store.policies.values()))
+    assert (p.current_status, p.current_stage) == ("planned", "announced")  # Medienbericht: unbestätigte Ankündigung
+
+
+def test_media_done_needs_review(root):
+    store, _, _ = run(root, [item()], FakeProvider({DID: result(DID, stage="implemented", status="done")}), kind="media")
+    assert not store.policies and any("status_needs_official_evidence" in r for rv in store.review for r in rv["reasons"])
+
+
+def test_default_no_standalone_news_and_date_fallback(root):
+    r = result(DID)
+    r["policy_candidates"][0]["event_date"] = None
+    store, _, _ = run(root, [item(date="2026-01-09")], FakeProvider({DID: r}), kind="media", publish_news=False)
+    assert not store.news and len(store.policies) == 1
+    assert next(iter(store.events.values())).event_date == "2026-01-09"  # Berichtsdatum der Quelle
+
+
+def test_ambiguity_only_blocks_existing_match(root):
+    r = result(DID)
+    r["policy_candidates"][0]["ambiguity_reason"] = "unklar ob Abschaffung dazugehört"
+    store, _, _ = run(root, [item()], FakeProvider({DID: r}))
+    assert len(store.policies) == 1
 
 
 def test_prompt_injection_ignored(root):
@@ -250,3 +270,27 @@ def test_override_hides_record(root, settings, tmp_path):
     store.overrides = [{"record_id": nid, "action": "redact", "reason": "Test", "evidence_refs": [], "operator": "t", "timestamp": "2026-01-01T00:00:00Z"}]
     build(store, settings, [src()], tmp_path / "d", "https://x.github.io/r/")
     assert json.loads((tmp_path / "d/data/manifest.json").read_text())["counts"]["news"] == 0
+
+
+def test_prompt_change_requeues_and_old_review_is_replaced(root):
+    store, _, _ = run(root, [item()], FakeProvider({DID: result(DID, span="nirgends im Text vorhanden")}))
+    assert store.documents[DID]["status"] == "review"
+    store.documents[DID]["prompt_hash"] = "alter-prompt"
+    store.save()
+    store2, _, _ = run(root, [item()], FakeProvider({DID: result(DID)}), now="2026-01-12T10:00:00Z")
+    assert store2.documents[DID]["status"] == "published" and len(store2.policies) == 1
+
+
+def test_enrich_gives_fulltext_to_analysis(root):
+    seen = {}
+
+    class P(FakeProvider):
+        def analyze(self, doc, c, m):
+            seen["len"] = len(doc["text"])
+            return super().analyze(doc, c, m)
+    store = Store(root)
+    from monitor.config import load_settings
+    pipe = Pipeline(store, load_settings(), [src()], lambda c, k: [item()], P({DID: result(DID)}), ai(), today="2026-02-01",
+                    enrich=lambda cfg, url: TEXT + " " + "Weiterer Volltext. " * 20)
+    pipe.run()
+    assert seen["len"] > len(TEXT)

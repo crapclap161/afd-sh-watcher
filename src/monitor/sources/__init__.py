@@ -12,3 +12,17 @@ def collect(fetcher, cfg, known_urls: set[str], limit: int = 15) -> list[RawItem
     if cfg.adapter == "landtag_pm":
         return landtag_pm.collect(fetcher, cfg, known_urls, limit)
     raise ValueError(f"unbekannter Adapter {cfg.adapter}")
+
+
+def article_text(fetcher, cfg, url: str, max_chars: int = 12_000) -> str:
+    """Artikeltext einer Redaktionsseite (nur Absätze im Artikelbereich). Wird nie veröffentlicht."""
+    from bs4 import BeautifulSoup
+
+    from ..util import norm_ws
+    r = fetcher.get(url, cfg.allowed_hosts)
+    soup = BeautifulSoup(r.text, "html.parser")
+    for t in soup(["script", "style", "nav", "header", "footer", "aside", "form"]):
+        t.decompose()
+    root = soup.find("article") or soup.find("main") or soup
+    paras = [norm_ws(p.get_text(" ")) for p in root.find_all(["p", "h2", "h3", "li"])]
+    return norm_ws(" ".join(x for x in paras if len(x) > 25))[:max_chars]

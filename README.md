@@ -40,7 +40,7 @@ Ohne Schritte 4 bis 6 läuft alles trotzdem: Quellen werden abgerufen, aber es w
 - Wiederherstellung: alle Daten liegen als JSON in `data/` und sind per Git-Historie wiederherstellbar.
 
 ## Quellen
-Aktiv und live geprüft (10.12.2026): Landtag Sachsen-Anhalt Pressemitteilungen (HTML-Liste/PDF) und MDR Sachsen-Anhalt RSS. Bewusst deaktiviert: PADOKA (robots.txt verbietet Abruf), Volksstimme und Mitteldeutsche Zeitung (Abruf/Data-Mining ausdrücklich untersagt), AfD-Fraktion (nicht verifiziert). Details und Gründe: `config/sources.yaml`. Eine Quelle darf erst aktiviert werden, wenn Endpunkt, robots.txt und Nutzungsbedingungen geprüft sind (`python -m monitor.cli verify-sources`). Als Betreiber sind Sie selbst für die Einhaltung von Urheber- und Nutzungsrechten verantwortlich. Gespeichert werden nur Metadaten, eigene Kurzfassungen und Links.
+Aktiv und live geprüft (10.12.2026): Landtag-Pressemitteilungen (HTML-Liste/PDF), MDR Sachsen-Anhalt RSS und tagesschau.de Innenpolitik RSS. Bewusst deaktiviert: PADOKA (robots.txt verbietet Abruf), Volksstimme und Mitteldeutsche Zeitung (Abruf/Data-Mining ausdrücklich untersagt), AfD-Fraktion (nicht verifiziert). Details und Gründe: `config/sources.yaml`. Eine Quelle darf erst aktiviert werden, wenn Endpunkt, robots.txt und Nutzungsbedingungen geprüft sind (`python -m monitor.cli verify-sources`). Als Betreiber sind Sie selbst für die Einhaltung von Urheber- und Nutzungsrechten verantwortlich. Gespeichert werden nur Metadaten, eigene Kurzfassungen und Links.
 
 ## Lokal arbeiten
 ```bash

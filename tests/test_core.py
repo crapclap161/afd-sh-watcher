@@ -37,10 +37,12 @@ def ev(stage, status, kinds, instrument="motion", date=D, cur=None, curst=None, 
 def test_status_matrix():
     assert ev("submitted", "in_progress", OFF).status == "in_progress"          # Landtagsantrag mit amtlichem Beleg
     assert ev("announced", "planned", PAR).status == "planned"                  # Parteiforderung
-    assert not ev("announced", "planned", MED).accepted                        # Medien allein
+    assert ev("announced", "planned", MED).status == "planned"                  # Medien: nur als unbestätigte Ankündigung
     assert ev("adopted", "in_progress", OFF).status == "in_progress"           # Beschluss != done
     assert not ev("adopted", "done", OFF).accepted                             # Mismatch -> Review
-    assert not ev("submitted", "in_progress", PAR).accepted                    # Partei belegt kein in_progress
+    d = ev("submitted", "in_progress", PAR)                                    # Partei/Medien belegen kein in_progress
+    assert (d.status, d.stage) == ("planned", "announced") and d.reason == "downgraded_no_official_evidence"
+    assert not ev("submitted", "in_progress", MED, cur="in_progress", curst="submitted").accepted
     d = ev("effective", "done", OFF, instrument="law")
     assert d.status == "done"
     d = ev("effective", "done", OFF, instrument="law", date="2026-12-01")      # Zukunft

@@ -50,36 +50,16 @@ async function banner(main) {
   if (bad.length) main.append(el('p', { class: 'notice' }, 'Quelle(n) mit Abruffehler: ' + bad.join(', ') + '. Vorhandene Daten bleiben erhalten.'));
 }
 
-async function pageNews(main, live) {
-  const man = await load('manifest.json');
-  const stats = el('ul', { class: 'stats' }, [['Meldungen', man.counts.news], ['Vorhaben', man.counts.policies], ...Object.entries(STATUS).map(([k, v]) => [v[0], man.counts.by_status[k] || 0])].map(([t, n]) => el('li', {}, el('strong', {}, String(n)), t)));
-  main.append(stats);
-  const [news, docs] = await Promise.all([loadYears('news', man.news_years), load('documents.json')]);
-  const dm = docs.items;
-  const list = el('div', { id: 'list' });
-  let page = 1;
-  const { bar, val } = filterBar([
-    { key: 'q', label: 'Textsuche' }, { key: 'from', label: 'Von', type: 'date' }, { key: 'to', label: 'Bis', type: 'date' },
-    { key: 'level', label: 'Ebene', options: Object.entries(LEVEL) },
-    { key: 'cat', label: 'Thema', options: [...new Set(news.map(n => n.category).filter(Boolean))].sort().map(c => [c, c]) },
-    { key: 'src', label: 'Quelle', options: [...new Set(Object.values(dm).map(d => d.source_id))].sort().map(c => [c, c]) },
-  ], () => { page = 1; draw(); });
-  function draw() {
-    const q = val('q').toLowerCase(), f = val('from'), t = val('to'), lv = val('level'), cat = val('cat'), src = val('src');
-    const items = news.filter(n => (!q || (n.title + ' ' + n.summary_de).toLowerCase().includes(q)) && (!f || (n.published_date || '') >= f) && (!t || (n.published_date || '9999') <= t)
-      && (!lv || n.government_level === lv) && (!cat || n.category === cat) && (!src || n.evidence.some(r => dm[r.document_id] && dm[r.document_id].source_id === src)));
-    status(live, items.length + ' Meldung(en) gefunden. Suche über ' + news.length + ' geladene Meldungen.');
-    if (!items.length) { list.replaceChildren(el('p', { class: 'notice' }, news.length ? 'Keine Meldung passt zu den Filtern.' : 'Noch keine veröffentlichten Meldungen. Meldungen erscheinen erst, wenn sie mit Originalbelegen geprüft wurden.')); return; }
-    paginate(items, page, 25, list, n => el('article', { class: 'card', id: n.id },
-      el('div', { class: 'meta' }, el('span', {}, fmtDate(n.published_date)), el('span', {}, LEVEL[n.government_level]), n.category ? el('span', {}, n.category) : null),
-      el('h3', {}, n.title), el('p', {}, n.summary_de), sourceList(n.evidence, dm)), p => { page = p; draw(); });
-  }
-  main.append(bar, list); draw();
+function unconfirmed(p, dm, events) {
+  const refs = [...(events || []).flatMap(e => e.evidence), ...p.latest_evidence];
+  return !refs.some(r => dm[r.document_id] && dm[r.document_id].source_kind === 'official');
 }
+const HINT = 'Unbestätigt: bisher nur Medien- oder Parteiquellen, kein amtlicher Beleg.';
 
 async function pagePolicies(main, live) {
   const [pols, docs, man] = await Promise.all([load('policies.json'), load('documents.json'), load('manifest.json')]);
   const dm = docs.items, id = new URLSearchParams(location.search).get('id');
+  if (!id) main.append(el('ul', { class: 'stats' }, [['Vorhaben', man.counts.policies], ...Object.entries(STATUS).map(([k, v]) => [v[0], man.counts.by_status[k] || 0])].map(([t, n]) => el('li', {}, el('strong', {}, String(n)), t))));
   if (id) {
     const p = pols.items.find(x => x.id === id);
     if (!p) { main.append(el('p', { class: 'notice' }, 'Vorhaben nicht gefunden.'), el('a', { href: 'policies.html' }, 'Zur Liste')); return; }
@@ -94,6 +74,7 @@ async function pagePolicies(main, live) {
     };
     sortBtn.onclick = () => { asc = !asc; draw(); };
     main.append(el('p', {}, el('a', { href: 'policies.html' }, '← Alle Vorhaben')), el('h2', {}, p.title), badge(p.current_status, p.current_stage),
+      unconfirmed(p, dm, events) ? el('p', { class: 'notice' }, HINT) : null,
       p.current_stage === 'repealed' ? el('p', { class: 'notice' }, 'Hinweis: Dieses Vorhaben wurde später aufgehoben; der Status „Umgesetzt“ bleibt als Historie sichtbar.') : null,
       el('p', {}, p.short_description), el('p', { class: 'meta' }, el('span', {}, LEVEL[p.government_level]), p.geography ? el('span', {}, p.geography) : null, el('span', {}, 'Instrument: ' + p.instrument)),
       p.actors.length ? el('ul', {}, p.actors.map(a => el('li', {}, a.name + ' – ' + a.role))) : null, el('h3', {}, 'Ereignisse'), sortBtn, tl);
@@ -107,7 +88,7 @@ async function pagePolicies(main, live) {
     status(live, items.length + ' Vorhaben gefunden.');
     if (!items.length) { list.replaceChildren(el('p', { class: 'notice' }, pols.items.length ? 'Kein Vorhaben passt zu den Filtern.' : 'Noch keine Vorhaben erfasst. Vorhaben erscheinen erst nach belegter Prüfung.')); return; }
     paginate(items, page, 25, list, p => el('article', { class: 'card' }, el('div', { class: 'meta' }, badge(p.current_status, p.current_stage), el('span', {}, 'Letztes Ereignis: ' + fmtDate(p.last_event_date)), el('span', {}, LEVEL[p.government_level])),
-      el('h3', {}, el('a', { href: 'policies.html?id=' + encodeURIComponent(p.id) }, p.title)), el('p', {}, p.short_description), sourceList(p.latest_evidence, dm)), n => { page = n; draw(); });
+      el('h3', {}, el('a', { href: 'policies.html?id=' + encodeURIComponent(p.id) }, p.title)), el('p', {}, p.short_description), unconfirmed(p, dm) ? el('p', { class: 'muted' }, HINT) : null, sourceList(p.latest_evidence, dm)), n => { page = n; draw(); });
   }
   main.append(bar, list); draw();
 }
@@ -115,15 +96,17 @@ async function pagePolicies(main, live) {
 async function pageArchive(main, live) {
   const man = await load('manifest.json');
   main.append(el('p', { class: 'notice' }, 'Das Archiv beginnt frühestens ' + fmtDate(man.backfill_from) + '. Abdeckung und Lücken stehen unter „Quellen“; ein vollständiger Bestand wird nicht versprochen.'));
-  const years = man.news_years;
-  if (!years.length) { main.append(el('p', { class: 'notice' }, 'Noch keine archivierten Meldungen.')); return; }
+  const years = man.event_years;
+  if (!years.length) { main.append(el('p', { class: 'notice' }, 'Noch keine archivierten Ereignisse.')); return; }
   const sel = el('select', {}, years.map(y => el('option', { value: y }, y)));
   const list = el('div'); main.append(el('label', {}, 'Jahr', sel), list);
-  const docs = (await load('documents.json')).items;
+  const [docs, pols] = await Promise.all([load('documents.json'), load('policies.json')]);
+  const titles = Object.fromEntries(pols.items.map(p => [p.id, p.title]));
   async function draw() {
-    const items = await loadYears('news', [sel.value]);
-    status(live, items.length + ' Meldungen im Jahr ' + sel.value);
-    list.replaceChildren(...items.map(n => el('article', { class: 'card' }, el('div', { class: 'meta' }, fmtDate(n.published_date)), el('h3', {}, n.title), el('p', {}, n.summary_de), sourceList(n.evidence, docs))));
+    const items = (await loadYears('events', [sel.value])).sort((a, b) => (b.event_date || '').localeCompare(a.event_date || ''));
+    status(live, items.length + ' Ereignisse im Jahr ' + sel.value);
+    list.replaceChildren(...items.map(e => el('article', { class: 'card' }, el('div', { class: 'meta' }, fmtDate(e.event_date), badge(e.resulting_status, e.stage)),
+      el('h3', {}, el('a', { href: 'policies.html?id=' + encodeURIComponent(e.policy_id) }, titles[e.policy_id] || e.policy_id)), el('p', {}, e.description), sourceList(e.evidence, docs.items))));
   }
   sel.onchange = draw; draw();
 }
@@ -145,8 +128,7 @@ async function init() {
   const page = document.body.dataset.page;
   try {
     if (page !== 'static') await banner(main);
-    if (page === 'news') await pageNews(main, live);
-    else if (page === 'policies') await pagePolicies(main, live);
+    if (page === 'policies') await pagePolicies(main, live);
     else if (page === 'archive') await pageArchive(main, live);
     else if (page === 'sources') await pageSources(main);
   } catch (e) { errorBox(main, e); }

@@ -113,9 +113,6 @@ def build(store: Store, settings: Settings, sources: list[SourceCfg], out: Path,
     write_atomic(out / "events.csv", to_csv(erow, ["id", "vorhaben", "datum", "typ", "stufe", "status", "beschreibung", "quellen"]))
     # RSS
     limit = 100
-    nf = [{"guid": n.id, "title": n.title, "link": base_url + "index.html#" + n.id, "description": n.summary_de,
-           "date": n.published_date, "fallback": n.first_seen_at, "sources": _srcs(store, n.evidence)} for n in news[:limit]]
-    write_atomic(out / "feed.xml", build_feed(settings.title + " – Meldungen", base_url, "Meldungen mit direktem AfD-Bezug in Sachsen-Anhalt, jeweils mit Originalquelle.", nf, base_url + "feed.xml").decode())
     pf = [{"guid": p.id, "title": p.title, "link": base_url + "policies.html?id=" + p.id,
            "description": f"Neues Vorhaben. Status: {STATUS_DE[p.current_status]}. {p.short_description}",
            "date": p.first_event_date, "fallback": p.created_at, "sources": _srcs(store, p.latest_evidence)} for p in pols[:limit]]
@@ -124,6 +121,7 @@ def build(store: Store, settings: Settings, sources: list[SourceCfg], out: Path,
            "link": base_url + "policies.html?id=" + e.policy_id, "description": e.description,
            "date": e.event_date, "fallback": e.recorded_at, "sources": _srcs(store, e.evidence)} for e in reversed(events[-limit:])]
     write_atomic(out / "updates.xml", build_feed(settings.title + " – Statusänderungen", base_url, "Statusereignisse zu Vorhaben.", uf, base_url + "updates.xml").decode())
+    write_atomic(out / "feed.xml", build_feed(settings.title + " – Alle Ereignisse", base_url, "Alle Ereignisse zu Vorhaben der AfD in Sachsen-Anhalt, jeweils mit Originalquelle.", uf, base_url + "feed.xml").decode())
     write_atomic(out / ".nojekyll", "")
     # Basis-URL für Autodiscovery/Footer: nur in Feeds; die Seiten bleiben relativ.
     write_atomic(out / "data" / "site.json", dumps({"base_url": base_url, "repo_url": "https://github.com/crapclap161/afd-sh-watcher"}))
