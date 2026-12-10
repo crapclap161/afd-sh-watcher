@@ -45,7 +45,7 @@ class Pipeline:
     def __init__(self, store: Store, settings: Settings, sources: list[SourceCfg], collect: Callable,
                  provider=None, ai_cfg: AIConfig | None = None, today: str | None = None,
                  now: str | None = None, no_ai: bool = False, limit_per_source: int = 15, enrich: Callable | None = None,
-                 publish_news: bool = False):
+                 publish_news: bool = False, refetch: Callable | None = None):
         self.store, self.settings, self.sources = store, settings, {s.id: s for s in sources}
         self.collect, self.provider = collect, provider
         self.ai_cfg = ai_cfg or AIConfig()
@@ -53,7 +53,7 @@ class Pipeline:
         self.now = now or now_utc()
         self.no_ai = no_ai
         self.limit = limit_per_source
-        self.enrich, self.publish_news = enrich, publish_news
+        self.enrich, self.publish_news, self.refetch = enrich, publish_news, refetch
         self.budget = Budget(self.ai_cfg, store.ledger, self.today)
         self.texts: dict[str, str] = {}
         self.stats = {"fetched": 0, "new_docs": 0, "changed_docs": 0, "candidates": 0, "published_news": 0,
@@ -129,6 +129,14 @@ class Pipeline:
         for did in pending:
             ctx = self._policy_ctx()  # pro Dokument neu: im selben Lauf angelegte Vorhaben sind sofort bekannt
             ctx_hash = sha256(str(ctx))[:12]
+            if did not in self.texts and self.refetch:
+                try:  # nicht mehr im Feed/in der Liste: Text direkt von der bekannten URL holen
+                    cfg = self.sources[self.store.documents[did]["doc"]["source_id"]]
+                    text = self.refetch(cfg, self.store.documents[did]["doc"]["url"])
+                    if text:
+                        self.texts[did] = text
+                except Exception:
+                    pass
             if did not in self.texts:
                 continue  # Text derzeit nicht verfügbar; bleibt in der Queue
             rec = self.store.documents[did]
@@ -332,11 +340,19 @@ class Pipeline:
         payload = [{"policy_id": p.id, "title": p.title, "beschreibung": p.short_description, "instrument": p.instrument,
                     "ebene": p.government_level, "status": p.current_status} for p in (pols[i] for i in ids)]
         try:
-            if self.provider.name != "fake":
-                self.budget.reserve(len(str(payload)) // 2 + 800, self.ai_cfg.max_output_tokens_per_call)
-            res, usage = self.provider.consolidate(payload, self.ai_cfg.max_output_tokens_per_call)
-            if self.provider.name != "fake":
-                self.budget.record(usage.input_tokens, usage.output_tokens)
+            c = self.ai_cfg
+            if getattr(self.provider, "consolidation_model", None):
+                if c.consolidation_input_price_per_mtok is None or c.consolidation_output_price_per_mtok is None:
+                    return  # anderes Modell ohne bekannte Preise: keine Kosten riskieren
+                self.budget.prices = (c.consolidation_input_price_per_mtok, c.consolidation_output_price_per_mtok)
+            try:
+                if self.provider.name != "fake":
+                    self.budget.reserve(len(str(payload)) // 2 + 800, c.max_output_tokens_per_call)
+                res, usage = self.provider.consolidate(payload, c.max_output_tokens_per_call)
+                if self.provider.name != "fake":
+                    self.budget.record(usage.input_tokens, usage.output_tokens)
+            finally:
+                self.budget.prices = None
             self.stats["ai_requests"] += 1
         except BudgetExceeded as e:
             self.stats["budget_stop"] = str(e)

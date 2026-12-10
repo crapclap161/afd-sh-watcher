@@ -31,8 +31,11 @@ class Budget:
             return "prices_unknown"
         return None
 
+    prices: tuple[float, float] | None = None  # Überschreibung für einen einzelnen Call (z. B. anderes Modell)
+
     def cost(self, i: int, o: int) -> float:
-        return (i * (self.cfg.input_price_per_mtok or 0) + o * (self.cfg.output_price_per_mtok or 0)) / 1_000_000
+        pin, pout = self.prices or (self.cfg.input_price_per_mtok or 0, self.cfg.output_price_per_mtok or 0)
+        return (i * pin + o * pout) / 1_000_000
 
     def reserve(self, est_input: int, max_output: int) -> None:
         c, d = self.cfg, self._day(self.today)

@@ -115,7 +115,8 @@ def cmd_update(root: Path, dry_run: bool, no_ai: bool, date_from: str | None = N
         except AIError as e:
             perr = str(e)
     pipe = Pipeline(store, settings, srcs, collect, provider, ai_cfg, no_ai=no_ai or dry_run, limit_per_source=limit,
-                    enrich=lambda cfg, url: source_mod.article_text(fetcher, cfg, url) if cfg.adapter == "rss" else None)
+                    enrich=lambda cfg, url: source_mod.article_text(fetcher, cfg, url) if cfg.adapter == "rss" else None,
+                    refetch=lambda cfg, url: source_mod.fetch_text(fetcher, cfg, url))
     status = pipe.run()
     st = pipe.stats
     if perr:

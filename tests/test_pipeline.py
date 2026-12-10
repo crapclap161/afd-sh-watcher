@@ -358,3 +358,51 @@ def test_overrides_persist_and_unverified_does_not_override(root):
     evs = list(store.events.values())
     evs[0] = evs[0].model_copy(update={"resulting_status": "unverified", "stage": "unclear", "event_date": "2026-12-31"})
     assert project(evs)[0] != "unverified"
+
+
+def test_queued_doc_not_in_feed_is_refetched(root):
+    run(root, [item()], None)  # ohne Provider: bleibt in der Queue
+    store = Store(root)
+    assert store.documents[DID]["status"] == "queued"
+    from monitor.config import load_settings
+    fp = FakeProvider({DID: result(DID)})
+    pipe = Pipeline(store, load_settings(), [src()], lambda c, k: [], fp, ai(), today="2026-02-01", refetch=lambda cfg, url: TEXT)
+    pipe.run()
+    assert fp.calls and len(store.policies) == 1
+
+
+def test_openai_reasoning_and_consolidation_model_options():
+    from types import SimpleNamespace
+
+    from monitor.ai.openai_provider import OpenAIProvider
+    from monitor.models import AnalysisResult, ConsolidationResult
+    calls = []
+
+    def parse(**kw):
+        calls.append(kw)
+        fmt = kw["text_format"]
+        obj = AnalysisResult(relevance="irrelevant", relevance_reason="x", region=None, government_level=None, news=None,
+                             policy_candidates=[], needs_review=False, review_reasons=[]) if fmt is AnalysisResult else ConsolidationResult(groups=[])
+        return SimpleNamespace(output_parsed=obj, status="completed", usage=SimpleNamespace(input_tokens=1, output_tokens=1))
+    p = OpenAIProvider("klein", "", client=SimpleNamespace(responses=SimpleNamespace(parse=parse)), reasoning_effort="high",
+                       consolidation_model="gross", consolidation_effort="medium")
+    p.analyze({"id": "d", "title": "t", "source_kind": "media", "text": "x"}, [], 100)
+    p.consolidate([], 100)
+    assert calls[0]["model"] == "klein" and calls[0]["reasoning"] == {"effort": "high"}
+    assert calls[1]["model"] == "gross" and calls[1]["reasoning"] == {"effort": "medium"}
+    p2 = OpenAIProvider("klein", "", client=SimpleNamespace(responses=SimpleNamespace(parse=parse)))
+    p2.analyze({"id": "d", "title": "t", "source_kind": "media", "text": "x"}, [], 100)
+    assert "reasoning" not in calls[2]
+    # unvollständige Antwort (Token-Limit) wird wie ungültige Ausgabe behandelt
+    inc = SimpleNamespace(responses=SimpleNamespace(parse=lambda **kw: SimpleNamespace(output_parsed=None, status="incomplete", usage=SimpleNamespace(input_tokens=1, output_tokens=8000))))
+    import pytest
+
+    from monitor.ai.base import AIError
+    with pytest.raises(AIError, match="invalid_output"):
+        OpenAIProvider("m", "", client=inc).analyze({"id": "d", "title": "t", "source_kind": "media", "text": "x"}, [], 100)
+
+
+def test_ai_config_env_options():
+    from monitor.config import AIConfig
+    c = AIConfig.from_env({"AI_REASONING_EFFORT": "High", "AI_CONSOLIDATION_MODEL": "gross", "AI_MAX_OUTPUT_TOKENS_PER_CALL": "5000"})
+    assert c.reasoning_effort == "high" and c.consolidation_model == "gross" and c.max_output_tokens_per_call == 5000
