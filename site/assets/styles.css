@@ -92,3 +92,4 @@ footer.site a { margin-right: 14px; display: inline-block; }
 @media (prefers-reduced-motion: no-preference) { .card, .stat { transition: border-color .15s, box-shadow .15s; } }
 
 #live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.origin { font-size: .92rem; margin: 4px 0 2px !important; }

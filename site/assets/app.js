@@ -111,7 +111,13 @@ function policyCard({ p, ev, ids }, dm) {
     el('ul', { class: 'chips' }, el('li', { class: 'chip' }, LEVEL[p.government_level]), el('li', { class: 'chip' }, ids.length + (ids.length === 1 ? ' Quelle' : ' Quellen')),
       el('li', { class: 'chip' }, ev.length + (ev.length === 1 ? ' Ereignis' : ' Ereignisse')),
       unconf ? el('li', { class: 'chip warn', title: HINT }, 'Unbestätigt: kein amtlicher Beleg') : el('li', { class: 'chip official' }, 'Amtlicher Beleg')),
-    sourceDetails(refs, dm));
+    originLink(refs, dm),
+    sourceDetails(refs, dm, 'Alle Quellen'));
+}
+
+function originLink(refs, dm) {
+  const d = refs.map(r => dm[r.document_id]).find(Boolean);
+  return d ? el('p', { class: 'origin' }, 'Ursprungsmeldung: ', extLink(d.url, d.title || d.source_id), ' ', el('span', { class: 'muted' }, '(' + (KIND[d.source_kind] || d.source_kind) + ')')) : null;
 }
 
 function detail(main, live, p, events, dm) {
@@ -134,6 +140,7 @@ function detail(main, live, p, events, dm) {
     el('div', { class: 'facts' }, fact('Ebene', LEVEL[p.government_level]), fact('Gebiet', p.geography || 'Sachsen-Anhalt'), fact('Instrument', p.instrument),
       fact('Erstes Ereignis', fmtDate(p.first_event_date)), fact('Letztes Ereignis', fmtDate(p.last_event_date)), fact('Quellen', String(ids.length))),
     p.actors.length ? el('div', {}, el('h3', {}, 'Beteiligte'), el('ul', {}, p.actors.map(a => el('li', {}, a.name + ' – ' + ROLE[a.role])))) : null,
+    el('h3', {}, 'Quellen / Ursprungsmeldungen'), sourceList([...events.flatMap(e => e.evidence), ...p.latest_evidence], dm),
     el('h3', {}, 'Ereignisse und Belege'), sortBtn, tl].filter(Boolean));
   draw(); status(live, 'Vorhaben geladen.');
 }
