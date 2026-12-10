@@ -1,10 +1,10 @@
 {
   "days": {
     "2026-12-10": {
-      "cost_usd": 0.46852,
-      "input_tokens": 114865,
-      "output_tokens": 23879,
-      "requests": 46
+      "cost_usd": 0.478457,
+      "input_tokens": 152420,
+      "output_tokens": 36247,
+      "requests": 58
     }
   },
   "schema_version": 1

@@ -476,6 +476,98 @@
     },
     {
       "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_48559c5d93f71234_c1",
+              "document_id": "doc_48559c5d93f71234",
+              "document_revision": "ec06525adb191c37fe42ddb34df37237b6302686df1411197b61d9abe1aa4406",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_48559c5d93f71234_c1",
+          "text": "Ulrich Siegmund berichtete, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden."
+        }
+      ],
+      "description": "Ulrich Siegmund berichtete, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden.",
+      "event_date": "2026-12-09",
+      "event_date_precision": "day",
+      "event_type": "Beschluss, ein Ministerium einzusparen und die Ressorts neu ",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_48559c5d93f71234_c1",
+          "document_id": "doc_48559c5d93f71234",
+          "document_revision": "ec06525adb191c37fe42ddb34df37237b6302686df1411197b61d9abe1aa4406",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_2be9916149efa495",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T23:48:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_48559c5d93f71234_c1",
+              "document_id": "doc_48559c5d93f71234",
+              "document_revision": "ec06525adb191c37fe42ddb34df37237b6302686df1411197b61d9abe1aa4406",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_48559c5d93f71234_c1",
+          "text": "Ulrich Siegmund kündigte an, den MDR-Staatsvertrag noch im laufenden Jahr kündigen zu wollen."
+        }
+      ],
+      "description": "Ulrich Siegmund kündigte an, den MDR-Staatsvertrag noch im laufenden Jahr kündigen zu wollen.",
+      "event_date": "2026-12-09",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, den MDR-Staatsvertrag noch 2026 zu kündigen",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_48559c5d93f71234_c1",
+          "document_id": "doc_48559c5d93f71234",
+          "document_revision": "ec06525adb191c37fe42ddb34df37237b6302686df1411197b61d9abe1aa4406",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_6570e0d28418955a",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-10T23:48:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
         "model": "gpt-6.2-sol",
         "prompt_hash": "12b25410cae3eb0b",
         "provider": "openai",
@@ -626,6 +718,92 @@
       "policy_id": "pol_e36eb968810d",
       "previous_status": null,
       "recorded_at": "2026-12-10T22:17:18Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c1",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c1",
+          "text": "Die neue Landesregierung fordert einen Kurswechsel in der Energiepolitik."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c2",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c2",
+          "text": "Die Landesregierung fordert einen Energiemix mit fossilen Energieträgern, heimischer Braunkohle, Gas und perspektivisch Kernenergie."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c3",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c3",
+          "text": "Die Forderung ist laut Bericht in einer Protokollerklärung des Landes zum MPK-Beschluss enthalten."
+        }
+      ],
+      "description": "Die neue Landesregierung fordert einen Kurswechsel in der Energiepolitik.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Abgabe einer Protokollerklärung mit der Forderung nach einem",
+      "evidence": [
+        {
+          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c1",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c2",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c3",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0e4c992eb456ed2f",
+      "origin": "ai_validated",
+      "policy_id": "pol_f7fc57ca79c7",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T23:48:56Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -1525,6 +1703,92 @@
     },
     {
       "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c1",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c1",
+          "text": "Der Bericht stellt dar, dass Sachsen-Anhalt offenbar doch nicht auf die Infrastrukturmittel des Bundes verzichten will."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c2",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c2",
+          "text": "Laut dem Bericht sagte Manuela Schwesig, Siegmund habe dies auf Nachfrage bei der Ministerpräsidentenkonferenz klargestellt."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c3",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c3",
+          "text": "Der Bericht zufolge hatte die AfD zuvor angekündigt, die Mittel nicht anzurühren."
+        }
+      ],
+      "description": "Der Bericht stellt dar, dass Sachsen-Anhalt offenbar doch nicht auf die Infrastrukturmittel des Bundes verzichten will.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Klarstellung bei der Ministerpräsidentenkonferenz, dass Sach",
+      "evidence": [
+        {
+          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c1",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c2",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        },
+        {
+          "claim_id": "pol_c26aa079d34e_4c3c43939ac6bd7f_c3",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_ab8a8aad0801a3fe",
+      "origin": "ai_validated",
+      "policy_id": "pol_c26aa079d34e",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T23:48:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
         "model": "gpt-6.2-sol",
         "prompt_hash": "e2716749f3cc7f1d",
         "provider": "openai",
@@ -1814,6 +2078,52 @@
       "policy_id": "pol_ee26065fbb78",
       "previous_status": null,
       "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "12b25410cae3eb0b",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0b436302b77d_4c3c43939ac6bd7f_c1",
+              "document_id": "doc_4c3c43939ac6bd7f",
+              "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_0b436302b77d_4c3c43939ac6bd7f_c1",
+          "text": "Der Bericht schreibt Ulrich Siegmund bei der Ministerpräsidentenkonferenz Pläne für mehr Abschiebungen zu."
+        }
+      ],
+      "description": "Der Bericht schreibt Ulrich Siegmund bei der Ministerpräsidentenkonferenz Pläne für mehr Abschiebungen zu.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung von Plänen für mehr Abschiebungen",
+      "evidence": [
+        {
+          "claim_id": "pol_0b436302b77d_4c3c43939ac6bd7f_c1",
+          "document_id": "doc_4c3c43939ac6bd7f",
+          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_ffdecdf8726edf7f",
+      "origin": "ai_validated",
+      "policy_id": "pol_0b436302b77d",
+      "previous_status": null,
+      "recorded_at": "2026-12-10T23:48:56Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",

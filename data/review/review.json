@@ -89,6 +89,18 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-analyse-regierung-afd-cdu,siegmund-akt-104.html"
+    },
+    {
+      "created_at": "2026-12-10T23:48:56Z",
+      "document_id": "doc_4c3c43939ac6bd7f",
+      "id": "rev_ffea3923cf61",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "Die Klarstellung zum Sondervermögen wird nur mittelbar über Manuela Schwesig wiedergegeben; eine konkrete Verwendung der Mittel ist im Dokument nicht genannt.",
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-zwei-nach-der-wahl,liveticker-wahl-ministerpraesident-100.html"
     }
   ],
   "schema_version": 1
