@@ -116,8 +116,7 @@ class Store:
         write_atomic(d / "state" / "ledger.json", dumps({"schema_version": SCHEMA_VERSION, "days": self.ledger}))
         write_atomic(d / "state" / "sources.json", dumps({"schema_version": SCHEMA_VERSION, "items": self.sources_state}))
         write_atomic(d / "state" / "coverage.json", dumps({"schema_version": SCHEMA_VERSION, "items": self.coverage}))
-        if not (d / "overrides.json").exists():
-            write_atomic(d / "overrides.json", dumps({"schema_version": SCHEMA_VERSION, "items": []}))
+        write_atomic(d / "overrides.json", dumps({"schema_version": SCHEMA_VERSION, "items": self.overrides}))
 
     @staticmethod
     def _clear(directory: Path) -> None:

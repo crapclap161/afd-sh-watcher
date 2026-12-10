@@ -82,5 +82,6 @@ def project(events: list[PolicyEvent]) -> tuple[str, str, str | None]:
     if not events:
         return "unverified", "unclear", None
     ev = sorted(events, key=sort_key)
-    last = ev[-1]
+    known = [e for e in ev if e.resulting_status != "unverified"]
+    last = (known or ev)[-1]  # "Unklar" überstimmt nie einen belegten Status desselben Themas
     return last.resulting_status, last.stage, last.event_date
