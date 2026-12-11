@@ -1,40 +1,40 @@
 {
   "items": {
     "afd_fraktion_lsa": {
-      "last_attempt_at": "2026-12-11T08:05:31Z",
+      "last_attempt_at": "2026-12-11T18:18:25Z",
       "status": "disabled"
     },
     "landtag_padoka": {
-      "last_attempt_at": "2026-12-11T08:05:31Z",
+      "last_attempt_at": "2026-12-11T18:18:25Z",
       "status": "disabled"
     },
     "landtag_pm": {
       "error": null,
       "item_count": 15,
-      "last_attempt_at": "2026-12-11T08:05:31Z",
-      "last_success_at": "2026-12-11T08:05:31Z",
+      "last_attempt_at": "2026-12-11T18:18:25Z",
+      "last_success_at": "2026-12-11T18:18:25Z",
       "status": "ok"
     },
     "mdr_sachsen_anhalt": {
       "error": null,
-      "item_count": 125,
-      "last_attempt_at": "2026-12-11T08:05:31Z",
-      "last_success_at": "2026-12-11T08:05:31Z",
+      "item_count": 119,
+      "last_attempt_at": "2026-12-11T18:18:25Z",
+      "last_success_at": "2026-12-11T18:18:25Z",
       "status": "ok"
     },
     "mz": {
-      "last_attempt_at": "2026-12-11T08:05:31Z",
+      "last_attempt_at": "2026-12-11T18:18:25Z",
       "status": "disabled"
     },
     "tagesschau_innenpolitik": {
       "error": null,
       "item_count": 26,
-      "last_attempt_at": "2026-12-11T08:05:31Z",
-      "last_success_at": "2026-12-11T08:05:31Z",
+      "last_attempt_at": "2026-12-11T18:18:25Z",
+      "last_success_at": "2026-12-11T18:18:25Z",
       "status": "ok"
     },
     "volksstimme": {
-      "last_attempt_at": "2026-12-11T08:05:31Z",
+      "last_attempt_at": "2026-12-11T18:18:25Z",
       "status": "disabled"
     }
   },

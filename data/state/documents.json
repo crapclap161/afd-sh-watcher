@@ -113,7 +113,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_04b5e9998d652437",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -190,6 +190,27 @@
       },
       "status": "filtered"
     },
+    "doc_061a5c0dac0ef0e1": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "62e19816ffe809494c65f16c6eac4258c8719be470059a6c1804bb0d63a50f6e",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_061a5c0dac0ef0e1",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "tagesschau_innenpolitik",
+        "source_kind": "media",
+        "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html"
+      },
+      "status": "queued"
+    },
     "doc_0655f97fe8514cd9": {
       "cache_key": null,
       "doc": {
@@ -240,7 +261,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_07c5d5100c8ee5a7",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -262,7 +283,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_07ce31e0074b4257",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -283,7 +304,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_07dd2afad9208b7e",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -296,6 +317,27 @@
       },
       "prompt_hash": "92721cc5d333b3f7",
       "status": "irrelevant"
+    },
+    "doc_08e2315d898d8ca1": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "468f7731e01b6adfd317b0473ba83571af72816b5ce8a3f9f1fa977f9c3a58eb",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_08e2315d898d8ca1",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2023-02-23",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Landtag von Sachsen-Anhalt gedenkt des Jahrestags des Angriffs Russlands auf die Ukraine",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230223_PM_Jahrestag_Krieg_in_Ukraine.pdf"
+      },
+      "status": "filtered"
     },
     "doc_08f84388764c6f79": {
       "cache_key": null,
@@ -368,7 +410,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_0df5ec91af3bf2b1",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -431,7 +473,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_0fdeeac1fb13e110",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -445,6 +487,27 @@
       "prompt_hash": "92721cc5d333b3f7",
       "status": "published"
     },
+    "doc_105da7da888da333": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "74368c2482357c076de4422fc8c0c6b2ba784928f963fe163b8af4ee09644406",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_105da7da888da333",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Sorge um Leben in Sachsen-Anhalt bei Migranten",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1699152.html"
+      },
+      "status": "filtered"
+    },
     "doc_11a38c439492a8a1": {
       "cache_key": "eb2f94ef3379ddd69da4f1673794a2e445d6aea285a087fd7c2e1b84f875f9f3",
       "doc": {
@@ -453,7 +516,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_11a38c439492a8a1",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -496,7 +559,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_125610262cd3f55d",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -666,7 +729,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_1912953caa675941",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -771,7 +834,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_1a4bbc81c7175d98",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -834,7 +897,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_1c59e8587efd8479",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -918,7 +981,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_1d505bf42f0e11cd",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -982,7 +1045,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_1ed81079f2a8239c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1003,7 +1066,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_1ef6ef210dca714e",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1068,7 +1131,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_209cfb4fa29aa19b",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1089,7 +1152,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_20a103b98032d617",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1167,6 +1230,27 @@
       "prompt_hash": "92721cc5d333b3f7",
       "status": "irrelevant"
     },
+    "doc_23e292cba39c033e": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_23e292cba39c033e",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "AfD-Regierung in Sachsen-Anhalt stellt erste Maßnahmen vor",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettnerhaushaltssperre-verfassungsschutz,pressekonferenz-regierung-100.html"
+      },
+      "status": "queued"
+    },
     "doc_253fcfeff1367b2b": {
       "cache_key": null,
       "doc": {
@@ -1217,7 +1301,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_2565190cfb47853e",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1251,6 +1335,27 @@
       },
       "status": "filtered"
     },
+    "doc_273b1ae46e3e6b25": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "0668898c66fac9fdf6839c9903efa2d33602da8614a250720cb8e3a52f0ac778",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_273b1ae46e3e6b25",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Sachsen-Anhalt: AfD beantragt Kündigung der Rundfunkverträge",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-will-rundfunkstaatsvertraege-kuendigen,mdr-staatsvertrag-antrag-kuendigung-100.html"
+      },
+      "status": "queued"
+    },
     "doc_27aff4d9e1d2476e": {
       "cache_key": null,
       "doc": {
@@ -1269,6 +1374,27 @@
         "source_kind": "official",
         "title": "Ukrainischer Botschafter zum Antrittsbesuch im Landtag",
         "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230927_Antrittsbesuch_ukrainischer_Botschafter.pdf"
+      },
+      "status": "filtered"
+    },
+    "doc_281d9147065d8221": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "31c40382e68f44f3646688027214491508fbc19660a397c19e40bd4ed7722c0f",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_281d9147065d8221",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Mäc-Geiz-Insolvenz: Sanierungsplan ist beschlossen",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/saalekreis/filialen-schliessung,maec-geiz-insolvenz-102.html"
       },
       "status": "filtered"
     },
@@ -1324,7 +1450,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_298c8c4aebb3ae17",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1346,7 +1472,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_2a26fdb147cf18a6",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1380,6 +1506,27 @@
       },
       "status": "filtered"
     },
+    "doc_2d05e1bf65db65dd": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "32802270e5a020ad569013145412b49e6d213d33a0c31efd6d51f218bd574fe0",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_2d05e1bf65db65dd",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-09",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Ärger um Industrieansiedlung in Quedlinburg Morgenroth",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698522.html"
+      },
+      "status": "filtered"
+    },
     "doc_2d06dbdea476ea36": {
       "cache_key": "eb97174eb629bb12e88729ba27c83dc6732a56b78464afa7db25fb16de5966f5",
       "doc": {
@@ -1401,6 +1548,27 @@
       },
       "prompt_hash": "92721cc5d333b3f7",
       "status": "irrelevant"
+    },
+    "doc_2d7b7393ad15b596": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "2dd240e906e740c391f672242cfece48584519f234e1942f9e6a31065b79baae",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_2d7b7393ad15b596",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-09",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Urteil in versuchtem Mordprozess gegen Hooligan",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698514.html"
+      },
+      "status": "filtered"
     },
     "doc_2dd2275715ca83ba": {
       "cache_key": null,
@@ -1431,7 +1599,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_302ec44959fd146c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1441,6 +1609,27 @@
         "source_kind": "media",
         "title": "Der Prozess zum Anschlag",
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/prozess-anschlag-weihnachtsmarkt-100.html"
+      },
+      "status": "filtered"
+    },
+    "doc_30cd0dea7f434f23": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "c1b4975a09737370d2e516f2277e2166940bba30b0088657e04d1f82cab0cd17",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_30cd0dea7f434f23",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-08",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Verein Kinderträne: 30 Jahre Hilfe für kleine Patienten und deren Eltern",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1697856.html"
       },
       "status": "filtered"
     },
@@ -1515,7 +1704,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_32c19fb2d0f0c739",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1536,7 +1725,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_33b40c01d4123871",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1557,7 +1746,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_33ec784bedd608c6",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1578,7 +1767,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_354da66216dc68f9",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1600,7 +1789,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_35a01c5e75eab94c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1613,6 +1802,27 @@
       },
       "prompt_hash": "92721cc5d333b3f7",
       "status": "review"
+    },
+    "doc_36e5bd0d462e7e40": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "3a93ca518bc143bb46fb2b61ecec8d585de0026aba8949d7a6e6305b5394fad6",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_36e5bd0d462e7e40",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2022-12-14",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Pfadfinder bringen Friedenslicht aus Bethlehem in den Landtag",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2022/20221214_PM__Uebergabe_Friedenslicht.pdf"
+      },
+      "status": "filtered"
     },
     "doc_37537d0a5021e74a": {
       "cache_key": null,
@@ -1664,7 +1874,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_37a3a815501d9d81",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1685,7 +1895,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_38bae9e77a578400",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1741,6 +1951,27 @@
       },
       "status": "filtered"
     },
+    "doc_398a9e06add9bfbd": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "9777decb6deeb782aeb1a711ee9d6b140f4e8162f0d0df62961fcc8d0fc456d0",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_398a9e06add9bfbd",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": null,
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "01.03.2023 – Enquete-Kommission des Landtages zum öffentlich-rechtlichen Rundfunk nimmt Arbeit auf",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230301_PM_Enquete-Kommission_%C3%96ffentlich-rechtlicher_Rundf.pdf"
+      },
+      "status": "queued"
+    },
     "doc_399dfbc243618767": {
       "cache_key": null,
       "doc": {
@@ -1749,7 +1980,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_399dfbc243618767",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1761,6 +1992,27 @@
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-nach-der-wahl,liveticker-ministerpraesident-wahl-126.html"
       },
       "status": "filtered"
+    },
+    "doc_39a7c04720765cf2": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "8efa671494a027a465aad92fc8a605576cb12ab19d25f671cf1f96d6abf1a6b0",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_39a7c04720765cf2",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-08",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Viel Zuspruch in Siegmunds Heimat",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1697830.html"
+      },
+      "status": "queued"
     },
     "doc_39be13a6ce7f0c05": {
       "cache_key": null,
@@ -1791,7 +2043,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_39e21b582c8c4d9d",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1875,7 +2127,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_3b05d9784cec440f",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1933,12 +2185,12 @@
     "doc_3c047ba682702cb5": {
       "cache_key": null,
       "doc": {
-        "content_hash": "7e10efb0d0868de6b548688f33659f95dfbc9098d1b9f94ddecf2e8870e24ead",
+        "content_hash": "23039056d9156afe97c8aebf9529d4958ac66767110fcb3cf684035e8d125a24",
         "date_precision": "day",
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_3c047ba682702cb5",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -1993,15 +2245,36 @@
       },
       "status": "filtered"
     },
+    "doc_3d338a33f41a4bd2": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "5b946d0667cfcf7e18d37e158a032ed35b9c39a06ce70dbc8805e6bb5d7da1fa",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_3d338a33f41a4bd2",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "tagesschau_innenpolitik",
+        "source_kind": "media",
+        "title": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_3da5463a634c392c": {
       "cache_key": null,
       "doc": {
-        "content_hash": "700f68c92313ff21f256f20cb5875bc40abf1a666afa7282239fb588cc33d670",
+        "content_hash": "1a6f3ec1ecc1147fd49c87bf2881d56f80a5cb8948ed5526d5716beb1f656ce5",
         "date_precision": "day",
         "document_number": null,
         "first_seen_at": "2026-12-11T08:05:31Z",
         "id": "doc_3da5463a634c392c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2009,7 +2282,7 @@
         "schema_version": 1,
         "source_id": "mdr_sachsen_anhalt",
         "source_kind": "media",
-        "title": "Wahl Sachsen-Anhalt im Liveticker: Landkreistag fordert Soforthilfe für Kommunen",
+        "title": "Wahl Sachsen-Anhalt im Liveticker: Lehrer aus Gardelegen darf Stelle nun doch antreten",
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-drei-nach-der-wahl,liveticker-wahl-ministerpraesident-100.html"
       },
       "status": "filtered"
@@ -2043,7 +2316,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_3f7658b991294a8a",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2064,7 +2337,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_3fbda0fcd3cae289",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2077,6 +2350,48 @@
       },
       "prompt_hash": "92721cc5d333b3f7",
       "status": "review"
+    },
+    "doc_4244b28ad788727e": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "c8b3476d2bce5dbf7bab4187d3caa5e1a9caf0a3a141a1a974e86641598369d5",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_4244b28ad788727e",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "tagesschau_innenpolitik",
+        "source_kind": "media",
+        "title": "Erste MPK mit AfD-Beteiligung: Bemühen um \"professionellen Umgang\" - und ein Disput",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/kanzleramt-treffe-mit-siegmund-100.html"
+      },
+      "status": "filtered"
+    },
+    "doc_429623f13d1ce605": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "ffa2cd5203baa629fe6a1d4ee9db6abffea9d156622ed49876cb5501a3852421",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_429623f13d1ce605",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "AfD regiert – wie wird Ulrich Siegmund Sachsen-Anhalt verändern?",
+        "url": "https://www.mdr.de/video/mdr-videos/g/video-afd-regiert-wie-wird-ulrich-siegmund-sachsen-anhalt-veraendern-100.html"
+      },
+      "status": "queued"
     },
     "doc_42d6f473a57d7ba7": {
       "cache_key": null,
@@ -2107,7 +2422,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_42e9516473cbc734",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2129,7 +2444,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_42f22187aaa7b356",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2247,6 +2562,27 @@
       },
       "status": "filtered"
     },
+    "doc_470db3eaefe12c86": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "c9e44488a9edaa7b887ee869d4d31dc729f9a4a86c7d785c101b08142d419336",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_470db3eaefe12c86",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-09",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Elbingerode begeistert mit lebendigem Adventskalendar",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698526.html"
+      },
+      "status": "filtered"
+    },
     "doc_478e293e7a683631": {
       "cache_key": null,
       "doc": {
@@ -2255,7 +2591,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_478e293e7a683631",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2298,7 +2634,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_48559c5d93f71234",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2312,6 +2648,48 @@
       "prompt_hash": "92721cc5d333b3f7",
       "status": "review"
     },
+    "doc_4886a2a0c83becbf": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "b3ff4d2c19ec347613f44806ed517fd37900b8c9df897256ae9b8d523ba52a0d",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_4886a2a0c83becbf",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Wachdienste an Schulen, Ende der Inklusion: Diese AfD-Vorhaben sorgen für Kritik",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/kultur-wissenschaft-sonderklassen-vorhaben-afd,bildung-akt-102.html"
+      },
+      "status": "queued"
+    },
+    "doc_491ba353939d2226": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "2315aa99ad99e46282ee802758f665b0558d5fb1bd7c019265a36b335eb24a10",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_491ba353939d2226",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-09",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Überraschungstalent begeistert internationale Kart-Szene",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698532.html"
+      },
+      "status": "filtered"
+    },
     "doc_49ab20d8c51d4b82": {
       "cache_key": null,
       "doc": {
@@ -2320,7 +2698,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_49ab20d8c51d4b82",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2333,6 +2711,48 @@
       },
       "status": "filtered"
     },
+    "doc_49c72ae2a1bd5998": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "5f5bd33874816aa0fac8b3c214c393e4fb4df2d10bb7bca818b79fab071488a5",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_49c72ae2a1bd5998",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Haldensleben: Museum bleibt – Zukunft weiter unklar",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/boerde/museum-haldensleben-rettung-zukunft,museum-kultur-news-100.html"
+      },
+      "status": "filtered"
+    },
+    "doc_4aca04c885b9ab64": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "efba9147f356cc295eed277c4efd34148544c67b2f1a695f0ffc096374bc3cdd",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_4aca04c885b9ab64",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-08",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Tod einer Sechsjährigen: Expartner der Mutter vor Gericht",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1697848.html"
+      },
+      "status": "filtered"
+    },
     "doc_4afbe122e136ae39": {
       "cache_key": null,
       "doc": {
@@ -2341,7 +2761,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_4afbe122e136ae39",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2353,6 +2773,27 @@
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/ministerpraesident-interview-migration-haushalt,siegmund-akt-102.html"
       },
       "status": "filtered"
+    },
+    "doc_4b3978cdf3ed7723": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "72a5b3da8236c88a4c7b27aa058ac580496d121366eae9223f13955019b68f74",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_4b3978cdf3ed7723",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Wirtschaft blickt auf neue AfD-Regierung: \"Handlungsfähigkeit ist das Wichtigste\"",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/erwartungen-afd-regierung-handwerk-industrie,unternehmen-124.html"
+      },
+      "status": "queued"
     },
     "doc_4b399535792bc9cd": {
       "cache_key": null,
@@ -2532,7 +2973,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_517a17e5286b90b8",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2575,7 +3016,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_524a2baf7f88284c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2596,7 +3037,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_53b15bcb2465a5a7",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2681,7 +3122,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_5684f597a68ca3f1",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2725,7 +3166,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_56b1b70b78c69343",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2767,7 +3208,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_57feb212f9709260",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2780,6 +3221,27 @@
       },
       "status": "filtered"
     },
+    "doc_58d46a15ec08ffd3": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "bcad84bb0050127511eb91c61af3827d96c966189cd393e317d7e598db338a1a",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_58d46a15ec08ffd3",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Handball: SCM entzaubert ungeschlagene Katalanen",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1699170.html"
+      },
+      "status": "filtered"
+    },
     "doc_5aa9768c4018bf7d": {
       "cache_key": "4d2b1329a89c8b72e4e27bc76a775fa8a2812b825b9605c9f85c685fceff8e7e",
       "doc": {
@@ -2788,7 +3250,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_5aa9768c4018bf7d",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2810,7 +3272,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_5accf8cb62f7d929",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2895,7 +3357,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_5ddffdefaa9afcd6",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2905,6 +3367,27 @@
         "source_kind": "media",
         "title": "Intel",
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/intel-chipfabrik-jobs-102.html"
+      },
+      "status": "filtered"
+    },
+    "doc_5e488f93f64855b6": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "641b156ce54a748ac9aef2819d700c422ae0b9739573bf3d27072c220b413a9d",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_5e488f93f64855b6",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Mobile Opferberatung Halle steht vor ungewisser Zukunft",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1699158.html"
       },
       "status": "filtered"
     },
@@ -2929,6 +3412,27 @@
       },
       "prompt_hash": "92721cc5d333b3f7",
       "status": "irrelevant"
+    },
+    "doc_60706d059ded3842": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "3287b881a5c948a6f073826166653655f792b1e4e81d457fe85da036eca244e7",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_60706d059ded3842",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "20 Jahre Adventszauber in Wernigerode",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1699168.html"
+      },
+      "status": "filtered"
     },
     "doc_6250a55249899883": {
       "cache_key": null,
@@ -2959,7 +3463,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_6317151dd50abfbd",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -2993,6 +3497,27 @@
       },
       "status": "filtered"
     },
+    "doc_64b8acb96d2930c7": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "fed455e4be15d89336b5f265c40382c9db011b61354318511f0305748138c865",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_64b8acb96d2930c7",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Brand in Recyclinganlage in Alt-Tröglitz gelöscht",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/burgenland/feuer-deponie-warnmeldung,feuer-elsteraue-recycling-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_65ebeeab7b4ea7c7": {
       "cache_key": null,
       "doc": {
@@ -3001,7 +3526,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_65ebeeab7b4ea7c7",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3022,7 +3547,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_6661d7719e7d4ca2",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3044,7 +3569,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_669d2dd1844c18b9",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3065,7 +3590,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_676c5b6d834b3788",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3077,6 +3602,27 @@
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/news-feed-nachrichten-themen-112.html"
       },
       "status": "filtered"
+    },
+    "doc_682c2a26467bfafc": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "f68126a0739b8bd7923a22cf39fd5d98edb5f0da23766315c0218facff30cd2c",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_682c2a26467bfafc",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-09",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Universität Magdeburg sorgt sich nach Siegmund-Wahl",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698502.html"
+      },
+      "status": "queued"
     },
     "doc_68cb1853c5a5737a": {
       "cache_key": null,
@@ -3096,6 +3642,27 @@
         "source_kind": "media",
         "title": "Die Baumpaten von Heteborn",
         "url": "https://www.mdr.de/video/mdr-videos/c/video-1695344.html"
+      },
+      "status": "filtered"
+    },
+    "doc_69a6d1e799d72a01": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "4109488f9658c896815c97afced1b629e02c46f37660e64b759cce04b28aefd2",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_69a6d1e799d72a01",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2023-03-06",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Landtag von Sachsen-Anhalt zeigt Kunst aus der Städtischen Kunstgalerie Sofia",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230306_PM_Ausstellung_Kunstgalerie_Sofia.pdf"
       },
       "status": "filtered"
     },
@@ -3128,7 +3695,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_69de2f6499e61a0a",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3162,6 +3729,27 @@
       },
       "status": "filtered"
     },
+    "doc_6c6847bc8096e7ca": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "bf838fc01388e654452c7f295457d59d11b751fb6f2dd31e7c28055df4646223",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_6c6847bc8096e7ca",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Von der Altmark bis Halle: Wie Sachsen-Anhalt auf Ministerpräsident Siegmund blickt",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/zwischen-feiern-und-sorgen-umfrage,reaktionen-buergerinnen-auf-ministerpraesidentenwahl-100.html"
+      },
+      "status": "queued"
+    },
     "doc_6cc922d10597f914": {
       "cache_key": null,
       "doc": {
@@ -3170,7 +3758,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_6cc922d10597f914",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3180,6 +3768,27 @@
         "source_kind": "media",
         "title": "A14-Nordverlängerung",
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/a-vierzehn-nordverlaengerung-verlauf-karte-fertigstellung-102.html"
+      },
+      "status": "filtered"
+    },
+    "doc_6d611d8cae023e60": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "3d739fa93d48c635f6ec708ebdd16a354a45924ed441f7cd47b314d90c189ebc",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_6d611d8cae023e60",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2022-11-25",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Wanderausstellung „Politische Strafjustiz“ macht Station im Landtag",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2022/20221125_PM_Ausstellung_Politische_Strafjustiz.pdf"
       },
       "status": "filtered"
     },
@@ -3225,6 +3834,27 @@
       },
       "status": "filtered"
     },
+    "doc_6edd80d333f98b38": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "b0cc55a0234482e46934e7581a188eb7436db4e286317fdf15b671e2b3bac2c1",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_6edd80d333f98b38",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Kritik an Haushaltssperre: Parteien fürchten verschärften Fachkräftemangel",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-regierung-finanzminister-kurth-haushalt,landeshaushalt-haushaltssperre-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_6ff11718d98b4857": {
       "cache_key": null,
       "doc": {
@@ -3233,7 +3863,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-11T08:05:31Z",
         "id": "doc_6ff11718d98b4857",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3288,6 +3918,27 @@
       },
       "status": "filtered"
     },
+    "doc_73837bcb9b5bce16": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "be0dff4972860a48db81a2d21ca587564327175ca89f16a6af531f95de595dd7",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_73837bcb9b5bce16",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "tagesschau_innenpolitik",
+        "source_kind": "media",
+        "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_73f638afef4037a5": {
       "cache_key": null,
       "doc": {
@@ -3339,7 +3990,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_74ef20f063a7184a",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3381,7 +4032,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_7580c7080c5cd988",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3445,7 +4096,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_78a50e0f5b4a33bc",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3571,7 +4222,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_79cb1e0692cfad4c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3698,7 +4349,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_7f6c47e1077b51f2",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3793,6 +4444,48 @@
         "source_kind": "official",
         "title": "Feierliche Aufstellung des Weihnachtsbaums im Landtag",
         "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20231124_PM_Weihnachtsbaum_Landtag.pdf"
+      },
+      "status": "filtered"
+    },
+    "doc_810f270f524abe15": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "bee3d425439282ae36678534094e6dc97d81b846326e6f1504c27ee203814450",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_810f270f524abe15",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2022-12-13",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Landtag von Sachsen-Anhalt gedenkt Jens Bullerjahns",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2022/20221213_PM_Gedenken_Jens_Bullerjahn.pdf"
+      },
+      "status": "filtered"
+    },
+    "doc_81322fbb033b3972": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "909d2790ef86fe98588446a8937dd439a54e15c8f05e0ae3b0804a7dd9114d86",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_81322fbb033b3972",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "tagesschau_innenpolitik",
+        "source_kind": "media",
+        "title": "Bundestag beschließt schwarz-rote Pflegereform",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
       },
       "status": "filtered"
     },
@@ -3911,7 +4604,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_85cd557a9fc2d043",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3933,7 +4626,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_867de8024a2086ca",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -3946,6 +4639,27 @@
       },
       "status": "filtered"
     },
+    "doc_8927ee0bb5aed2de": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "b8facddd366bbe3bf70e5771dfa44d912e6c5ad5b449219fb887f4fc520231d4",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_8927ee0bb5aed2de",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "(Video) Was der Einstellungsstopp für Lehrer und Co. für Sachsen-Anhalt bedeutet",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-einstellungsstopp-lehrer-sachsen-anhalt,video-klartext-haushaltssperre-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_8a42b22c01d38042": {
       "cache_key": "f2d441d81f249e78fe950a98516c948cd8f2a15996b739156061c677cd44bfc8",
       "doc": {
@@ -3954,7 +4668,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_8a42b22c01d38042",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4036,12 +4750,12 @@
     "doc_8cb8c9293f8c2e81": {
       "cache_key": null,
       "doc": {
-        "content_hash": "363e1449505622fca0335f593e5dde756622c1f26a597783ee7715796e91ba04",
+        "content_hash": "08903afbef799a37269ae4785b95c2b9d6c352ef9e9a2965fc85e633981b69f9",
         "date_precision": "day",
         "document_number": null,
         "first_seen_at": "2026-12-11T08:05:31Z",
         "id": "doc_8cb8c9293f8c2e81",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4062,7 +4776,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_8ccd6ecfa2eeb52f",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4105,7 +4819,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_8f33ab79f132040e",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4184,6 +4898,27 @@
       "prompt_hash": "92721cc5d333b3f7",
       "status": "irrelevant"
     },
+    "doc_92c83b3a9126f383": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "217a2dae22232720103d4ff3fcfae8b9e2673d9dbd5680d48024cb3d6f7e7c91",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_92c83b3a9126f383",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "tagesschau_innenpolitik",
+        "source_kind": "media",
+        "title": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_951da7da70836c75": {
       "cache_key": null,
       "doc": {
@@ -4234,7 +4969,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_96073926a37b9fcd",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4361,7 +5096,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_9b3a525d9bb43b31",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4403,7 +5138,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_9d04927883acdf82",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4480,6 +5215,69 @@
       },
       "status": "filtered"
     },
+    "doc_a03911c196e83f28": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "b8b02b29f304b5136085b47d049e56f1b5166435b07c352819366b01235bb6ed",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_a03911c196e83f28",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Hinweise zum Zugang für Medienvertreter und Einzelbesucher zur 5. Sitzungsperiode des Landtages",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2026/20261211_PM_Zutritt_Landtag_5._Sitzungsperiode.pdf"
+      },
+      "status": "filtered"
+    },
+    "doc_a066f0a21ae20031": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "c684d91b3e1d4897b2db9f353e58bc44d139d298ae1c938997d68a12d802b387",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_a066f0a21ae20031",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "AfD regiert in Sachsen-Anhalt: Was sie ohne Mehrheit im Landtag umsetzen kann",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/parlament-mehrheit,afd-regierung-was-geht-allein-100.html"
+      },
+      "status": "queued"
+    },
+    "doc_a0d82a5ffd687f1a": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "7091328a8053c797ad2dc3adf54cfe384ee2213473d8ebd8dcc330d2b70bf4bf",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_a0d82a5ffd687f1a",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Frau auf offener Straße in Magdeburg erstochen: 58-Jähriger muss lebenslang in Haft",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/urteil-lebenslange-haft-mord,prozess-frau-erstochen-ex-mann-102.html"
+      },
+      "status": "filtered"
+    },
     "doc_a2919a8d971c1fbc": {
       "cache_key": null,
       "doc": {
@@ -4488,7 +5286,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_a2919a8d971c1fbc",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4530,7 +5328,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_a5a476f43aa4158c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4615,7 +5413,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_a6c17ab76a8a2321",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4652,12 +5450,12 @@
     "doc_a75dc629efe58f55": {
       "cache_key": null,
       "doc": {
-        "content_hash": "a624b8b48cb0d82df698826426c6af1a5337dd1ba1b8f539cf30a39f5069bbcc",
+        "content_hash": "ecc1cf1b54b4c8250f59a1db4a2a7a997ecbe5157948cb2a6cdddeea08397468",
         "date_precision": "day",
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_a75dc629efe58f55",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4700,7 +5498,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_a8d186ad54d73792",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4732,6 +5530,27 @@
         "source_kind": "official",
         "title": "Landtagspräsident beteiligt sich an bundesweitem Vorlesetag",
         "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2025/20251113_PM_Vorlesetag.pdf"
+      },
+      "status": "filtered"
+    },
+    "doc_aa5619b7944aa2b4": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "5a4431e5988a5a875fc27fd3737d98340770bd61e5b3ff53367eb34aea7a5bfd",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_aa5619b7944aa2b4",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": null,
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "03.03.2023 – Schlösser und Gärten – Nachhaltiger Tourismus in Sachsen-Anhalt",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230303_PM_Schl%C3%B6sser_und_G%C3%A4rten.pdf"
       },
       "status": "filtered"
     },
@@ -4806,7 +5625,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_abdafe7cf319cc43",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -4954,7 +5773,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_b4075c7a7f924197",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5017,7 +5836,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_b609d5e887686351",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5059,7 +5878,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_b69e83d05ff30dba",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5080,7 +5899,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_b6fa4902dc06e366",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5165,7 +5984,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_bc5aa7b21710b60c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5186,7 +6005,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_be2344342828db86",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5293,7 +6112,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:17:18Z",
         "id": "doc_c409228a2615cec9",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5348,6 +6167,27 @@
       },
       "prompt_hash": "92721cc5d333b3f7",
       "status": "published"
+    },
+    "doc_c747d7c5687c9098": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "7d5db28226d94baa32ebe199aaaec27351f04b5c547d9d126d11406641ddd712",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_c747d7c5687c9098",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Kühler Empfang bei Siegmunds erstem Auftritt bei der Ministerpräsidenten-Konferenz",
+        "url": "https://www.mdr.de/nachrichten/deutschland/politik/bundesrat-mpk-ministerpraesidenten-konferenz-kanzleramt-merz,sachsen-anhalt-siegmund-100.html"
+      },
+      "status": "filtered"
     },
     "doc_c7cc1f50d8739f27": {
       "cache_key": null,
@@ -5412,6 +6252,27 @@
       },
       "status": "filtered"
     },
+    "doc_c968ac2d9a525e22": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "7573721741c934b72f2a418f62ead58dbe61c13b8c3b6e7ccaaec318f611e67a",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_c968ac2d9a525e22",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2022-12-16",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Landtagspräsident überreicht Spenden an Tafeln",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2022/20221216_PM_Spende_Tafeln.pdf"
+      },
+      "status": "filtered"
+    },
     "doc_caa71e13e7639b00": {
       "cache_key": null,
       "doc": {
@@ -5441,7 +6302,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_cb19939280543a74",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5462,7 +6323,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_cb463023d856a93c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5542,20 +6403,20 @@
     "doc_ce1e49dfe4a03663": {
       "cache_key": null,
       "doc": {
-        "content_hash": "eae3349bf479fcc4195a1dbbcb7c61aecf8b18fccdf15dbb45e7c348a8f52e2e",
+        "content_hash": "cf7ece2c46917bd2a352dbfbf9ce78dadada69193b4f658f26540652ba53d019",
         "date_precision": "day",
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_ce1e49dfe4a03663",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
-        "published_date": "2026-12-10",
+        "published_date": "2026-12-11",
         "schema_version": 1,
         "source_id": "mdr_sachsen_anhalt",
         "source_kind": "media",
-        "title": "Wahl Sachsen-Anhalt 2026: Ministerpräsidentenwahl und Regierungsbildung",
+        "title": "Landtagswahl Sachsen-Anhalt 2026: Ergebnis, Regierungsbildung und aktuelle Entwicklungen",
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl"
       },
       "status": "filtered"
@@ -5589,7 +6450,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_d039e2535869a0f5",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5602,6 +6463,27 @@
       },
       "status": "filtered"
     },
+    "doc_d13f0776802d8429": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "22aaa077d3ce1b30a7c25e90519a5fe02722a5bb968489c2575cf8c61ff01a2c",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_d13f0776802d8429",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Organspende: warum eine Entscheidung so wichtig ist",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1699160.html"
+      },
+      "status": "filtered"
+    },
     "doc_d17d52c294bf8694": {
       "cache_key": null,
       "doc": {
@@ -5610,7 +6492,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_d17d52c294bf8694",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5631,7 +6513,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_d2d7d57944c6859a",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5673,7 +6555,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-11T00:31:41Z",
         "id": "doc_d47d6bac712ee365",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5715,7 +6597,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_d5671599b7ce2773",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5856,6 +6738,48 @@
       },
       "status": "filtered"
     },
+    "doc_da6a5f32c4684eff": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "df086f1d4b5af90381ce8db42135719a2f055e78c77d3575a8f98201a9b183a4",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_da6a5f32c4684eff",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Weihnachtsbaum auf Zeit von der Plantage",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698524.html"
+      },
+      "status": "filtered"
+    },
+    "doc_dade9e26cb6d4e37": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "af85e8be389e88440b11ab05dc0cd11b4184206003abc313f0b2303496ea3d36",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_dade9e26cb6d4e37",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2023-01-04",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Kuratorenführung durch Sonderausstellung im Landtag",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230104_PM_Kuratorenfuehrung_Sonderausstellung_Politische_Strafjustiz.pdf"
+      },
+      "status": "filtered"
+    },
     "doc_db69421895a535ed": {
       "cache_key": null,
       "doc": {
@@ -5885,7 +6809,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_db8a7d5a163d1028",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5898,6 +6822,27 @@
       },
       "status": "filtered"
     },
+    "doc_dc4ddfe5e0775bd2": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "9e49772d3c7653b272e2727989c09991aa48ab1955d7df88654a343649032e2b",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_dc4ddfe5e0775bd2",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-10",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Wintergarten-Tipps aus historischem Gartenbetrieb",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1699164.html"
+      },
+      "status": "filtered"
+    },
     "doc_dd85da12565c7c0c": {
       "cache_key": null,
       "doc": {
@@ -5906,7 +6851,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-11T08:05:31Z",
         "id": "doc_dd85da12565c7c0c",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5927,7 +6872,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:46:53Z",
         "id": "doc_de0cfd774851c72b",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5949,7 +6894,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_de7f4a84da0ee226",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -5962,6 +6907,27 @@
       },
       "prompt_hash": "12b25410cae3eb0b",
       "status": "queued"
+    },
+    "doc_de922a69e3e04588": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "dd1823daf23a0d64b9dbddf7cd1cf29ea8f29933559651ca7d90a9e8af521ae8",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_de922a69e3e04588",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2023-03-30",
+        "schema_version": 1,
+        "source_id": "landtag_pm",
+        "source_kind": "official",
+        "title": "Preisverleihung des Landeswettbewerbs Sachsen-Anhalt 2023 „Jugend forscht“ und „Schüler experimentieren“",
+        "url": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2023/20230329_Pressemitteilung_Landeswettbewerb_Jugend_forscht.pdf"
+      },
+      "status": "filtered"
     },
     "doc_decd2bfffc9574c6": {
       "cache_key": null,
@@ -6014,7 +6980,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e0ecb78f64de7857",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6035,7 +7001,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e2e95b1445d67112",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6057,7 +7023,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e32d28a2e2114d25",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6070,6 +7036,27 @@
       },
       "status": "filtered"
     },
+    "doc_e4749aa31019a134": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "4362bbe8902bbfdc951d0eb16d3d2d98f2830ff4ff29a92d1a4d2c04d16e1ee0",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_e4749aa31019a134",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Leuna Polyamid: Beschäftigte bekommen Sozialplan-Geld",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/halle/saalekreis/polyamid-insolvenz-geld-beschaeftigte-,polyamid-insolvenz-pleite-geld-beschaeftigte-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_e53309e08a0c82d2": {
       "cache_key": null,
       "doc": {
@@ -6078,7 +7065,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e53309e08a0c82d2",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6100,7 +7087,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-11T08:05:31Z",
         "id": "doc_e5aa695b1d352dab",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6163,7 +7150,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e6a8342d36a23a23",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6185,7 +7172,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e8553ba29bf5adac",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6228,7 +7215,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_e9c0afae06252c56",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6292,7 +7279,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_ed7787f8b68221ed",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6314,7 +7301,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_ef706a4ab656a352",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6399,7 +7386,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_f6dab24a90db0780",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6412,6 +7399,27 @@
       },
       "status": "filtered"
     },
+    "doc_f8f666afcae1bd10": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "88f06848f39178cd13d8d51c87167257241c9486b2430acc640285dbc7525fdc",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_f8f666afcae1bd10",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-11",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Auswirkungen der Haushaltssperre in Sachsen-Anhalt: Keine Übernahme von Azubis, Polizei-Anwärtern und Referendaren",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-finanzministerium-haushaltssperre-einstellungsstop,auszubildende-polizei-schule-100.html"
+      },
+      "status": "filtered"
+    },
     "doc_f9155320f2ca9aa9": {
       "cache_key": null,
       "doc": {
@@ -6420,7 +7428,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_f9155320f2ca9aa9",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6432,6 +7440,27 @@
         "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/zerbst-cdu-landesparteitag-vorsitz-ministerpreasidentenwahl-schulze-mueller,entscheidungen-zukunft-partei-100.html"
       },
       "prompt_hash": "12b25410cae3eb0b",
+      "status": "queued"
+    },
+    "doc_f9a19592bbee67f6": {
+      "cache_key": null,
+      "doc": {
+        "content_hash": "392b74c3606da4dbde86c667718220d85b8c785e09a94201129ecb043991997e",
+        "date_precision": "day",
+        "document_number": null,
+        "first_seen_at": "2026-12-11T18:18:25Z",
+        "id": "doc_f9a19592bbee67f6",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
+        "link_status": "ok",
+        "procedure_id": null,
+        "published_at": null,
+        "published_date": "2026-12-09",
+        "schema_version": 1,
+        "source_id": "mdr_sachsen_anhalt",
+        "source_kind": "media",
+        "title": "Wie reagiert das Land auf den AfD-Ministerpräsidenten?",
+        "url": "https://www.mdr.de/video/mdr-videos/c/video-1698500.html"
+      },
       "status": "queued"
     },
     "doc_fb70757e62dc7fc4": {
@@ -6506,7 +7535,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:01:48Z",
         "id": "doc_fce25d7e20255bd9",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
@@ -6527,7 +7556,7 @@
         "document_number": null,
         "first_seen_at": "2026-12-10T22:51:44Z",
         "id": "doc_fd43cf1a5778ec43",
-        "last_fetched_at": "2026-12-11T08:05:31Z",
+        "last_fetched_at": "2026-12-11T18:18:25Z",
         "link_status": "ok",
         "procedure_id": null,
         "published_at": null,
