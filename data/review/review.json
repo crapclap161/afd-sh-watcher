@@ -171,6 +171,51 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/mehrheit-parlament,afd-regierung-was-geht-allein-100.html"
+    },
+    {
+      "created_at": "2026-12-11T00:20:40Z",
+      "document_id": "doc_20a103b98032d617",
+      "id": "rev_a9abcf793b1f",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "Die Vorhaben und ihr Stand werden in einem Medienbericht wiedergegeben und sind damit nicht unabhängig bestätigt."
+      ],
+      "source_id": "tagesschau_innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html"
+    },
+    {
+      "created_at": "2026-12-11T00:20:40Z",
+      "document_id": "doc_484b5931ab090875",
+      "id": "rev_426ffc697a8a",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/kultur-wissenschaft-vorhaben-afd-sonderklassen,bildung-akt-102.html"
+    },
+    {
+      "created_at": "2026-12-11T00:20:40Z",
+      "document_id": "doc_48559c5d93f71234",
+      "id": "rev_8513e80f7a79",
+      "published_date": "2026-12-09",
+      "reasons": [
+        "policy:out_of_order_event"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-ministerpraesident-nacht-ausblick,liveticker-ministerpraesident-wahl-120.html"
+    },
+    {
+      "created_at": "2026-12-11T00:20:40Z",
+      "document_id": "doc_85cd557a9fc2d043",
+      "id": "rev_92e495669e9c",
+      "published_date": "2026-12-08",
+      "reasons": [
+        "Die Vorhaben werden in einem Medienbericht wiedergegeben; ihre Umsetzung ist durch das Dokument nicht belegt.",
+        "policy:status_stage_mismatch"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-ministerpraesident-reaktionen-berlin,liveticker-ministerpraesident-wahl-118.html"
     }
   ],
   "schema_version": 1

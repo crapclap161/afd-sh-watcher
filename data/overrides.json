@@ -35,6 +35,24 @@
       "record_id": "pol_24eb8c1d4773",
       "target_id": "pol_1daa6a261810",
       "timestamp": "2026-12-11T00:07:44Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen die organisatorische Struktur der Landesverwaltung und ihrer Staatskanzlei.",
+      "record_id": "pol_2a250c34c361",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-11T00:20:40Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Die Zurückdrängung kritisierter Bildungsinhalte und die stärkere Ausrichtung des Geschichtsunterrichts betreffen die inhaltliche Gestaltung des Unterrichts.",
+      "record_id": "pol_b03ba160213e",
+      "target_id": "pol_1daa6a261810",
+      "timestamp": "2026-12-11T00:20:40Z"
     }
   ],
   "schema_version": 1

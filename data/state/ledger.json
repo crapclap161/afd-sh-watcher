@@ -7,10 +7,10 @@
       "requests": 58
     },
     "2026-12-11": {
-      "cost_usd": 0.039809,
-      "input_tokens": 142900,
-      "output_tokens": 51038,
-      "requests": 40
+      "cost_usd": 0.083322,
+      "input_tokens": 294237,
+      "output_tokens": 107805,
+      "requests": 80
     }
   },
   "schema_version": 1
