@@ -21,6 +21,11 @@ tatsächliche Umsetzung (implemented), Ablehnung, Rückzug und Aufhebung. propos
 (announced=planned; submitted/referred/debated/amended/adopted/promulgated/implementing=in_progress; effective/implemented=done;
 rejected/withdrawn/lapsed=rejected).
 Beschluss allein bedeutet nicht umgesetzt. Medienberichte allein beweisen keinen Endstatus.
+Die AfD regiert in Sachsen-Anhalt: Berichtet ein Dokument klar, dass ein Vorhaben bereits vollzogen oder angelaufen ist (z. B. verhängt, eingerichtet,
+umgesetzt, Antrag eingebracht), gib die passende Stufe an (implementing bzw. implemented bzw. submitted) statt announced. Die Statuslogik begrenzt
+Medienberichte automatisch auf „In Arbeit“ und kennzeichnet sie als unbestätigt.
+Ein Vorhaben ist nur dann ein AfD-Vorhaben, wenn das Dokument es der AfD, ihrer Fraktion oder AfD-geführten Regierungsmitgliedern zuschreibt.
+Handlungen parteiloser oder anderer Amtsträger ohne erkennbaren AfD-Bezug sind keine Vorhaben (policy_candidates leer).
 Prüfe zuerst bekannte_vorhaben: Gehört das Vorhaben zum selben politischen THEMA wie ein bekanntes Vorhaben (z. B. weiterer Schritt, neuer Bericht, Teilmaßnahme zum selben Thema), setze existing_policy_id und beschreibe den neuen Schritt in proposed_event_type. Lege nur dann ein neues Vorhaben an, wenn kein bekanntes zum Thema passt. Setze ambiguity_reason nur, wenn unklar ist,
 ob ein bestehendes Vorhaben gemeint ist; sonst null. Mehrere Vorhaben in einem Dokument getrennt ausgeben.
 Bei Widerspruch oder fehlendem Beleg setze needs_review=true.

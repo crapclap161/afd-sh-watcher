@@ -53,11 +53,14 @@ def evaluate(stage: str, proposed_status: str, instrument: str, event_date: str 
         elif instrument not in LAW_LIKE:
             return review("effective_not_applicable_to_instrument")
     # Belegregeln
-    if "official" not in kinds and status == "in_progress":
-        # Nur Medien-/Parteibeleg: als unbestätigte Ankündigung ("Geplant") erfassen, nie als "In Arbeit".
-        if current_status not in (None, "planned", "unverified"):
+    if "official" not in kinds and status in ("in_progress", "done"):
+        # Nur Medien-/Parteibeleg: höchstens "In Arbeit" (in der Oberfläche als unbestätigt gekennzeichnet).
+        # "Umgesetzt" und "Gescheitert" brauchen einen amtlichen Beleg.
+        if current_status not in (None, "planned", "unverified", "in_progress"):
             return review("media_only_after_official_status")
-        return Decision(True, "planned", "announced", reason="downgraded_no_official_evidence")
+        if status == "done":
+            return Decision(True, "in_progress", "implementing", reason="media_done_capped_in_progress")
+        return Decision(True, "in_progress", stage, reason="media_only_in_progress")
     if status == "planned" and not kinds:
         return review("planned_needs_evidence")
     if status in ("in_progress", "done", "rejected") and "official" not in kinds:
