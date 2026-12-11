@@ -1,14 +1,14 @@
 {
   "items": {
-    "_consolidated": "faaf09356dca4378ec52bc997382b9d4b2276848238e34cf80e51f374f2340cd",
+    "_consolidated": "f5d2983f5ed052fc66a997b1a020e04f178f6a85048b9318c0e690124cf814dc",
     "_run": {
       "ai_blocked": null,
       "ai_requests": 12,
-      "at": "2026-12-10T23:51:31Z",
+      "at": "2026-12-11T00:04:39Z",
       "changed_docs": 2,
       "fetched": 166,
-      "last_success_at": "2026-12-10T23:51:31Z",
-      "new_docs": 4,
+      "last_success_at": "2026-12-11T00:04:39Z",
+      "new_docs": 8,
       "run_status": "ok"
     },
     "sources": {
@@ -30,10 +30,10 @@
       },
       "landtag_pm": {
         "archive": "ja (Jahreslisten auf derselben Seite, derzeit nur aktuelles Jahr ausgewertet)",
-        "checked_from": "2023-12-09",
+        "checked_from": "2023-11-16",
         "checked_to": "2026-12-03",
         "desired_from": "2016-01-01",
-        "documents": 100,
+        "documents": 108,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mdr_sachsen_anhalt": {

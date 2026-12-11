@@ -101,6 +101,40 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-zwei-nach-der-wahl,liveticker-wahl-ministerpraesident-100.html"
+    },
+    {
+      "created_at": "2026-12-11T00:01:06Z",
+      "document_id": "doc_803199f605502ffc",
+      "id": "rev_0e6095f549f3",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "policy:status_needs_official_evidence"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/zwischen-feiern-und-sorgen,reaktionen-buergerinnen-auf-ministerpraesidentenwahl-100.html"
+    },
+    {
+      "created_at": "2026-12-11T00:01:06Z",
+      "document_id": "doc_8a91f2196714210d",
+      "id": "rev_633a6392b6a1",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-regierung-finanzminister-kurth,landeshaushalt-haushaltssperre-100.html"
+    },
+    {
+      "created_at": "2026-12-11T00:01:06Z",
+      "document_id": "doc_908e8c1c260d662b",
+      "id": "rev_ddca0c1c7828",
+      "published_date": "2026-12-10",
+      "reasons": [
+        "Der Bericht konkretisiert nicht, welche Ausgaben bei Geflüchteten gekürzt werden sollen; die Zuordnung zum bekannten Vorhaben zur Neuordnung der Sozialleistungen für Migranten ist deshalb nicht eindeutig.",
+        "policy:ambiguous:Der Bericht nennt nicht, welche Ausgaben gekürzt werden soll"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/handwerk-industrie-erwartungen-afd-regierung,unternehmen-124.html"
     }
   ],
   "schema_version": 1
