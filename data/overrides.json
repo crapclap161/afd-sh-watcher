@@ -89,6 +89,15 @@
       "record_id": "pol_66f2f8a08464",
       "target_id": "pol_9845e849cfc9",
       "timestamp": "2026-12-11T00:31:41Z"
+    },
+    {
+      "action": "reject",
+      "evidence_refs": [],
+      "operator": "piet",
+      "reason": "Kein erkennbares AfD-Vorhaben: Die Haushaltssperre ging vom parteilosen Finanzminister aus.",
+      "record_id": "pol_fe2d89d9313c",
+      "target_id": null,
+      "timestamp": "2026-12-11T00:25:00Z"
     }
   ],
   "schema_version": 1

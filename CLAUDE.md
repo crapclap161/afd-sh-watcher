@@ -1,5 +1,5 @@
 # CLAUDE.md – dauerhafte Invarianten
-- Spezifikation: CLAUDE_CODE_PROJEKTSPEZIFIKATION_V1_1.md (Projektdateien). Sprache: Deutsch (UI, Doku).
+- Sprache: Deutsch (UI).
 - Veröffentlicht wird nur, was die deterministische Belegprüfung besteht (src/monitor/evidence.py). Fail closed. Keine erfundenen Quellen, URLs, Daten.
 - Statusregeln stehen in src/monitor/status.py (Python-Code), nicht im Prompt. Medien allein setzen höchstens in_progress (in der Oberfläche als unbestätigt gekennzeichnet); done/rejected nur mit amtlichem Beleg.
 - KI: nur OpenAI (oder Fake in Tests), nur in Actions/CLI, nie im Browser, nie URLs ins Modell. Default AI_PROVIDER=none; bezahlte Calls nur mit AI_ALLOW_PAID=true, bekannten Preisen und Budgets.

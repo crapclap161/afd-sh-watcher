@@ -1,5 +1,5 @@
 # Quellen. "enabled: true" nur nach Live-Prüfung (Endpunkt, robots.txt, Nutzungsbedingungen).
-# Prüfstand: 2026-12-10. Nutzungsbedingungen/Urheberrecht sind vom Betreiber zusätzlich zu prüfen (siehe README).
+# Prüfstand: 2026-12-10. Nutzungsbedingungen/Urheberrecht sind vom Betreiber zusätzlich zu prüfen.
 sources:
   - id: landtag_pm
     name: Landtag Sachsen-Anhalt – Pressemitteilungen
