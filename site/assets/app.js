@@ -114,7 +114,7 @@ function policyCard({ p, ev, ids }, dm) {
     latestUpdate(p, ev),
     el('ul', { class: 'chips' }, el('li', { class: 'chip' }, LEVEL[p.government_level]), el('li', { class: 'chip' }, ids.length + (ids.length === 1 ? ' Quelle' : ' Quellen')),
       el('li', { class: 'chip' }, ev.length + (ev.length === 1 ? ' Ereignis' : ' Ereignisse')),
-      unconf ? el('li', { class: 'chip warn', title: HINT }, 'Unbestätigt: kein amtlicher Beleg') : el('li', { class: 'chip official' }, 'Amtlicher Beleg')),
+      unconf ? el('li', { class: 'chip warn', title: HINT }, p.current_status === 'in_progress' ? 'Laut Medienbericht, unbestätigt' : 'Unbestätigt: kein amtlicher Beleg') : el('li', { class: 'chip official' }, 'Amtlicher Beleg')),
     originLink(refs, dm),
     sourceDetails(refs, dm, 'Alle Quellen'));
 }

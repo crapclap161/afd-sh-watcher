@@ -100,15 +100,16 @@ def test_unknown_doc_id_blocked(root):
     assert not store.news and not store.policies and len(store.review) == 1
 
 
-def test_media_only_is_planned_never_in_progress(root):
+def test_media_only_is_in_progress_but_flagged_unconfirmed(root):
     store, _, _ = run(root, [item()], FakeProvider({DID: result(DID)}), kind="media")
     p = next(iter(store.policies.values()))
-    assert (p.current_status, p.current_stage) == ("planned", "announced")  # Medienbericht: unbestätigte Ankündigung
+    assert (p.current_status, p.current_stage) == ("in_progress", "submitted")  # Medien: höchstens In Arbeit
 
 
-def test_media_done_needs_review(root):
+def test_media_done_is_capped_at_in_progress(root):
     store, _, _ = run(root, [item()], FakeProvider({DID: result(DID, stage="implemented", status="done")}), kind="media")
-    assert not store.policies and any("status_needs_official_evidence" in r for rv in store.review for r in rv["reasons"])
+    p = next(iter(store.policies.values()))
+    assert (p.current_status, p.current_stage) == ("in_progress", "implementing")
 
 
 def test_default_no_standalone_news_and_date_fallback(root):

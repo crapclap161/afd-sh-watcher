@@ -40,16 +40,18 @@ def test_status_matrix():
     assert ev("announced", "planned", MED).status == "planned"                  # Medien: nur als unbestätigte Ankündigung
     assert ev("adopted", "in_progress", OFF).status == "in_progress"           # Beschluss != done
     assert not ev("adopted", "done", OFF).accepted                             # Mismatch -> Review
-    d = ev("submitted", "in_progress", PAR)                                    # Partei/Medien belegen kein in_progress
-    assert (d.status, d.stage) == ("planned", "announced") and d.reason == "downgraded_no_official_evidence"
-    assert not ev("submitted", "in_progress", MED, cur="in_progress", curst="submitted").accepted
+    d = ev("submitted", "in_progress", PAR)                                    # Medien/Partei: höchstens "In Arbeit", gekennzeichnet
+    assert (d.status, d.stage) == ("in_progress", "submitted") and d.reason == "media_only_in_progress"
+    d = ev("implemented", "done", MED)                                         # Medien setzen nie "Umgesetzt"
+    assert (d.status, d.stage) == ("in_progress", "implementing") and d.reason == "media_done_capped_in_progress"
+    assert not ev("rejected", "rejected", MED).accepted                        # Gescheitert braucht amtlichen Beleg
+    assert not ev("submitted", "in_progress", MED, cur="done", curst="implemented").accepted
     d = ev("effective", "done", OFF, instrument="law")
     assert d.status == "done"
     d = ev("effective", "done", OFF, instrument="law", date="2026-12-01")      # Zukunft
     assert (d.status, d.stage) == ("in_progress", "promulgated")
     assert not ev("effective", "done", OFF, instrument="motion").accepted      # Antrag: nur implemented
     assert ev("implemented", "done", OFF, instrument="motion").status == "done"
-    assert not ev("implemented", "done", MED).accepted                         # Presse allein: kein done
     assert ev("rejected", "rejected", OFF).status == "rejected"
     assert not ev("rejected", "rejected", MED).accepted
     assert not ev("submitted", "in_progress", OFF, date=None).accepted         # Datum fehlt
