@@ -216,6 +216,17 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-ministerpraesident-reaktionen-berlin,liveticker-ministerpraesident-wahl-118.html"
+    },
+    {
+      "created_at": "2026-12-11T00:31:41Z",
+      "document_id": "doc_8ccd6ecfa2eeb52f",
+      "id": "rev_749d50e1421a",
+      "published_date": "2026-12-09",
+      "reasons": [
+        "policy:status_stage_mismatch"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-nach-der-wahl,liveticker-ministerpraesident-wahl-122.html"
     }
   ],
   "schema_version": 1

@@ -381,6 +381,147 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_73d615c88468_8a42b22c01d38042_c1",
+              "document_id": "doc_8a42b22c01d38042",
+              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fe2d89d9313c_3fbda0fcd3cae289_c1",
+              "document_id": "doc_3fbda0fcd3cae289",
+              "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Finanzminister Kurth",
+          "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c1",
+              "document_id": "doc_79cb1e0692cfad4c",
+              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c2",
+              "document_id": "doc_79cb1e0692cfad4c",
+              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Peter Kurth, Finanz- und Wirtschaftsminister (parteilos)",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fe2d89d9313c_3fbda0fcd3cae289_c1",
+              "document_id": "doc_3fbda0fcd3cae289",
+              "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Finanzminister Kurth",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c1",
+              "document_id": "doc_79cb1e0692cfad4c",
+              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c2",
+              "document_id": "doc_79cb1e0692cfad4c",
+              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Peter Kurth (parteilos), Finanzminister der neuen AfD-Regierung",
+          "role": "implementer"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-11T00:20:40Z",
+      "current_stage": "implementing",
+      "current_status": "in_progress",
+      "event_ids": [
+        "ev_3c2cac2936b317e6",
+        "ev_5545ba8ce2208b09",
+        "ev_806db8aac54ee13f",
+        "ev_ef93a59287b1d4c3",
+        "ev_f4922196d276ba6a"
+      ],
+      "first_event_date": "2026-12-09",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_73d615c88468",
+      "instrument": "budget",
+      "last_event_date": "2026-12-10",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c1",
+          "document_id": "doc_79cb1e0692cfad4c",
+          "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Der Bericht schreibt dem AfD-Programm die Forderung zu, die Ausgaben in allen Ministerien um mindestens zehn Prozent zu kürzen.",
+      "title": "Landeshaushalt: Kürzungen und Ausgabensperren",
+      "updated_at": "2026-12-11T00:31:41Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_8a42b22c01d38042_c1",
+              "document_id": "doc_8a42b22c01d38042",
+              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_8a42b22c01d38042_c1",
+              "document_id": "doc_8a42b22c01d38042",
+              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
               "claim_id": "pol_66f2f8a08464_8a42b22c01d38042_c1",
               "document_id": "doc_8a42b22c01d38042",
               "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
@@ -411,161 +552,7 @@
       "current_status": "in_progress",
       "event_ids": [
         "ev_194f67aedef196c7",
-        "ev_1e1d224dcabb6003"
-      ],
-      "first_event_date": "2026-12-09",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_66f2f8a08464",
-      "instrument": "motion",
-      "last_event_date": "2026-12-09",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_66f2f8a08464_8a42b22c01d38042_c1",
-          "document_id": "doc_8a42b22c01d38042",
-          "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Büttner warb für einen Antrag der AfD-Fraktion, gewaltbereite linksextreme Gruppen nachrichtendienstlich aufzuklären.",
-      "title": "Gewaltbereite linksextreme Gruppen nachrichtendienstlich aufklären",
-      "updated_at": "2026-12-11T00:20:40Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_73d615c88468_8a42b22c01d38042_c1",
-              "document_id": "doc_8a42b22c01d38042",
-              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "AfD",
-          "role": "initiator"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-11T00:20:40Z",
-      "current_stage": "announced",
-      "current_status": "planned",
-      "event_ids": [
-        "ev_3c2cac2936b317e6"
-      ],
-      "first_event_date": "2026-12-09",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_73d615c88468",
-      "instrument": "budget",
-      "last_event_date": "2026-12-09",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_73d615c88468_8a42b22c01d38042_c1",
-          "document_id": "doc_8a42b22c01d38042",
-          "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Der Bericht schreibt dem AfD-Programm die Forderung zu, die Ausgaben in allen Ministerien um mindestens zehn Prozent zu kürzen.",
-      "title": "Ausgaben der Ministerien um mindestens zehn Prozent kürzen",
-      "updated_at": "2026-12-11T00:20:40Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_91a4f0b98ce3_298c8c4aebb3ae17_c1",
-              "document_id": "doc_298c8c4aebb3ae17",
-              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
-              "locator": null,
-              "support": "attributed"
-            },
-            {
-              "claim_id": "pol_91a4f0b98ce3_298c8c4aebb3ae17_c2",
-              "document_id": "doc_298c8c4aebb3ae17",
-              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "Ulrich Siegmund (AfD)",
-          "role": "implementer"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-11T00:20:40Z",
-      "current_stage": "implementing",
-      "current_status": "in_progress",
-      "event_ids": [
-        "ev_b56703a8729c8300"
-      ],
-      "first_event_date": "2026-12-10",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_91a4f0b98ce3",
-      "instrument": "administrative_measure",
-      "last_event_date": "2026-12-10",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_91a4f0b98ce3_298c8c4aebb3ae17_c1",
-          "document_id": "doc_298c8c4aebb3ae17",
-          "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Siegmund hat nach eigenen Angaben begonnen, in der Staatskanzlei eine Stabsstelle für Großansiedlungen aufzubauen.",
-      "title": "Stabsstelle für Großansiedlungen in der Staatskanzlei aufbauen",
-      "updated_at": "2026-12-11T00:20:40Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_9845e849cfc9_8a42b22c01d38042_c1",
-              "document_id": "doc_8a42b22c01d38042",
-              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "AfD Sachsen-Anhalt",
-          "role": "initiator"
-        },
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_9845e849cfc9_8a42b22c01d38042_c1",
-              "document_id": "doc_8a42b22c01d38042",
-              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "AfD",
-          "role": "initiator"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-11T00:01:06Z",
-      "current_stage": "announced",
-      "current_status": "planned",
-      "event_ids": [
+        "ev_1e1d224dcabb6003",
         "ev_9c1db585b21d5a06",
         "ev_aeb88e95ba867fc8"
       ],
@@ -588,8 +575,8 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Das AfD-Programm fordert, Verfassungsschutzberichte, die missliebige Parteien an den Pranger der Demokratie stellten, abzuschaffen.",
-      "title": "Verfassungsschutzberichte abschaffen",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "title": "Verfassungsschutz und Extremismusbeobachtung",
+      "updated_at": "2026-12-11T00:31:41Z"
     },
     {
       "actors": [
@@ -648,51 +635,6 @@
       "schema_version": 1,
       "short_description": "Die AfD will in den ersten 100 Tagen ihrer Regierung Regenbogenflaggen von Schulgebäuden entfernen und durch Deutschlandfahnen ersetzen lassen.",
       "title": "Regenbogenflaggen an Schulgebäuden durch Deutschlandfahnen ersetzen",
-      "updated_at": "2026-12-11T00:20:40Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_9c26e72c3b0b_8a42b22c01d38042_c1",
-              "document_id": "doc_8a42b22c01d38042",
-              "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "AfD",
-          "role": "initiator"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-11T00:20:40Z",
-      "current_stage": "announced",
-      "current_status": "planned",
-      "event_ids": [
-        "ev_15681ff37c08b4ad"
-      ],
-      "first_event_date": "2026-12-09",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_9c26e72c3b0b",
-      "instrument": "administrative_measure",
-      "last_event_date": "2026-12-09",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_9c26e72c3b0b_8a42b22c01d38042_c1",
-          "document_id": "doc_8a42b22c01d38042",
-          "document_revision": "e3d9f8249a1e372438d751d14a893de09a6389a52be6a319a50cbf1cd62c5030",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Der Bericht schreibt dem AfD-Programm vor, frei werdende Stellen nur ausnahmsweise nachzubesetzen.",
-      "title": "Frei werdende Stellen nur ausnahmsweise nachbesetzen",
       "updated_at": "2026-12-11T00:20:40Z"
     },
     {
@@ -847,18 +789,40 @@
           ],
           "name": "Oliver Kirchner",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_91a4f0b98ce3_298c8c4aebb3ae17_c1",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_91a4f0b98ce3_298c8c4aebb3ae17_c2",
+              "document_id": "doc_298c8c4aebb3ae17",
+              "document_revision": "a809bfdc51116716a0a01584f2db86f5562047f90def3645392c62327f8eefcf",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund (AfD)",
+          "role": "implementer"
         }
       ],
       "category": null,
       "created_at": "2026-12-10T23:48:56Z",
-      "current_stage": "announced",
-      "current_status": "planned",
+      "current_stage": "implementing",
+      "current_status": "in_progress",
       "event_ids": [
+        "ev_15681ff37c08b4ad",
         "ev_17fb38ccda48ba4b",
         "ev_2be9916149efa495",
         "ev_52c586b5d95af893",
         "ev_82d1f6142a5ac0e3",
         "ev_834b6e727ad992f5",
+        "ev_b56703a8729c8300",
         "ev_b70649410b930f31",
         "ev_c5e50ce6e3de7da2",
         "ev_cee54bfa3e05d9dc",
@@ -884,7 +848,7 @@
       "schema_version": 1,
       "short_description": "Ulrich Siegmund berichtete, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden.",
       "title": "Verwaltung und Ressortzuschnitt",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "updated_at": "2026-12-11T00:31:41Z"
     },
     {
       "actors": [
@@ -1755,107 +1719,6 @@
       "short_description": "Die AfD will Kitagebühren streichen.",
       "title": "Streichung von Kitagebühren",
       "updated_at": "2026-12-11T00:01:06Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_fe2d89d9313c_3fbda0fcd3cae289_c1",
-              "document_id": "doc_3fbda0fcd3cae289",
-              "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "Finanzminister Kurth",
-          "role": "decision_maker"
-        },
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c1",
-              "document_id": "doc_79cb1e0692cfad4c",
-              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
-              "locator": null,
-              "support": "attributed"
-            },
-            {
-              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c2",
-              "document_id": "doc_79cb1e0692cfad4c",
-              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "Peter Kurth, Finanz- und Wirtschaftsminister (parteilos)",
-          "role": "implementer"
-        },
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_fe2d89d9313c_3fbda0fcd3cae289_c1",
-              "document_id": "doc_3fbda0fcd3cae289",
-              "document_revision": "f224bd93238423d6033744ea16ae6fda8d7d609115b5b43abb22545f62b542d6",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "Finanzminister Kurth",
-          "role": "implementer"
-        },
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c1",
-              "document_id": "doc_79cb1e0692cfad4c",
-              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
-              "locator": null,
-              "support": "attributed"
-            },
-            {
-              "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c2",
-              "document_id": "doc_79cb1e0692cfad4c",
-              "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "Peter Kurth (parteilos), Finanzminister der neuen AfD-Regierung",
-          "role": "implementer"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-10T22:51:44Z",
-      "current_stage": "implementing",
-      "current_status": "in_progress",
-      "event_ids": [
-        "ev_806db8aac54ee13f",
-        "ev_f4922196d276ba6a",
-        "ev_5545ba8ce2208b09",
-        "ev_ef93a59287b1d4c3"
-      ],
-      "first_event_date": "2026-12-10",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_fe2d89d9313c",
-      "instrument": "budget",
-      "last_event_date": "2026-12-10",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_fe2d89d9313c_79cb1e0692cfad4c_c1",
-          "document_id": "doc_79cb1e0692cfad4c",
-          "document_revision": "d17916a962bec5a0e2258d0fbfc31acb3e015da9e157199e9c124a3b553e8bdd",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Laut einem Kurzverweis im Dokument hat der Finanzminister von Sachsen-Anhalt, Kurth, eine Haushaltssperre verhängt.",
-      "title": "Haushaltssperre für Sachsen-Anhalt",
-      "updated_at": "2026-12-11T00:20:40Z"
     }
   ],
   "schema_version": 1

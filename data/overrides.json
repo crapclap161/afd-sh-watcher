@@ -53,6 +53,42 @@
       "record_id": "pol_b03ba160213e",
       "target_id": "pol_1daa6a261810",
       "timestamp": "2026-12-11T00:20:40Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Die Kürzung der Ministeriumsausgaben und die Haushaltssperre sind Maßnahmen zur Begrenzung öffentlicher Ausgaben.",
+      "record_id": "pol_fe2d89d9313c",
+      "target_id": "pol_73d615c88468",
+      "timestamp": "2026-12-11T00:31:41Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Ministeriumszuschnitt, zurückhaltende Stellenbesetzung und der Aufbau einer Stabsstelle betreffen die Organisation und personelle Ausgestaltung der Landesverwaltung.",
+      "record_id": "pol_9c26e72c3b0b",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-11T00:31:41Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Ministeriumszuschnitt, zurückhaltende Stellenbesetzung und der Aufbau einer Stabsstelle betreffen die Organisation und personelle Ausgestaltung der Landesverwaltung.",
+      "record_id": "pol_91a4f0b98ce3",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-11T00:31:41Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen den Verfassungsschutz: seine Berichterstattung beziehungsweise die nachrichtendienstliche Aufklärung extremistischer Gruppen.",
+      "record_id": "pol_66f2f8a08464",
+      "target_id": "pol_9845e849cfc9",
+      "timestamp": "2026-12-11T00:31:41Z"
     }
   ],
   "schema_version": 1
