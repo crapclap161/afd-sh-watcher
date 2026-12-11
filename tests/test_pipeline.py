@@ -439,3 +439,18 @@ def test_dedupe_autofix_and_hard_check(root):
     store.save()
     # Quellenliste: doppelte ID wird erkannt
     assert any("doppelte ID" in p for p in problems(store, [src(), src()]))
+
+
+def test_rejected_policy_is_hidden_in_export(root, settings, tmp_path):
+    from monitor.export import hidden_ids
+    store, _, _ = run(root, [item()], FakeProvider({DID: result(DID)}))
+    pid = next(iter(store.policies))
+    store.overrides.append({"action": "reject", "record_id": pid, "reason": "x", "operator": "t", "evidence_refs": [], "timestamp": "2026-01-01T00:00:00Z"})
+    assert pid in hidden_ids(store)
+    from datetime import datetime, timezone
+
+    from monitor.export import build
+    out = tmp_path / "dist"
+    build(store, settings, [src()], out, "https://example.test/", site_dir=root / "site", now=datetime(2026, 1, 2, tzinfo=timezone.utc))
+    import json as _j
+    assert _j.loads((out / "data" / "policies.json").read_text())["items"] == []

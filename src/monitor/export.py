@@ -65,8 +65,8 @@ def build(store: Store, settings: Settings, sources: list[SourceCfg], out: Path,
     data = out / "data"
     news = sorted((n for n in store.news.values() if n.id not in hide),
                   key=lambda n: (n.published_date or n.first_seen_at[:10], n.id), reverse=True)
-    events = sorted((e for e in store.events.values() if e.id not in hide), key=lambda e: (e.event_date or "", e.id))
-    pols = sorted(store.policies.values(), key=lambda p: (p.last_event_date or "", p.id), reverse=True)
+    events = sorted((e for e in store.events.values() if e.id not in hide and e.policy_id not in hide), key=lambda e: (e.event_date or "", e.id))
+    pols = sorted((p for p in store.policies.values() if p.id not in hide), key=lambda p: (p.last_event_date or "", p.id), reverse=True)
     used_docs = {r.document_id for n in news for r in n.evidence} | {r.document_id for e in events for r in e.evidence}
     docs = {k: {f: v["doc"][f] for f in ("id", "url", "title", "source_id", "source_kind", "published_date", "link_status")}
             for k, v in store.documents.items() if k in used_docs}
