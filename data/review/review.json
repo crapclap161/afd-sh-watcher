@@ -227,6 +227,28 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-nach-der-wahl,liveticker-ministerpraesident-wahl-122.html"
+    },
+    {
+      "created_at": "2026-12-11T00:45:29Z",
+      "document_id": "doc_96073926a37b9fcd",
+      "id": "rev_c0e30e564063",
+      "published_date": "2026-12-09",
+      "reasons": [
+        "Das Vorhaben ist im Dokument nur durch eine Überschrift belegt; Einzelheiten und ein weiterer Verfahrensstand fehlen."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/ulrich-siegmund-ministerpraesident,portrait-afd-100.html"
+    },
+    {
+      "created_at": "2026-12-11T00:45:29Z",
+      "document_id": "doc_a8d186ad54d73792",
+      "id": "rev_afbb30cef586",
+      "published_date": "2026-12-09",
+      "reasons": [
+        "Die Angabe zur Einbringung steht als verlinkte Überschrift im Artikel; ein Antragstext oder weitere Verfahrensdetails sind nicht enthalten."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/siegmund-afd-cdu-mdr-chefredakteurin-bohmann,kommentar-ministerpraesident-wahl-100.html"
     }
   ],
   "schema_version": 1

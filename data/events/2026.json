@@ -2,6 +2,236 @@
   "items": [
     {
       "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f4303343f9a7_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f4303343f9a7_9e0b72fa42625191_c1",
+          "text": "Der Artikel nennt Aufnahmeverweigerungen für Asylsuchende als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt."
+        }
+      ],
+      "description": "Der Artikel nennt Aufnahmeverweigerungen für Asylsuchende als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "event_date": "2026-12-06",
+      "event_date_precision": "day",
+      "event_type": "Forderung im AfD-Regierungsprogramm genannt",
+      "evidence": [
+        {
+          "claim_id": "pol_f4303343f9a7_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_013845fc9064a3d0",
+      "origin": "ai_validated",
+      "policy_id": "pol_f4303343f9a7",
+      "previous_status": null,
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_d2f2548c9867_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_d2f2548c9867_9e0b72fa42625191_c1",
+          "text": "Der Artikel nennt Einschränkungen bestehender Leistungsansprüche als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt."
+        }
+      ],
+      "description": "Der Artikel nennt Einschränkungen bestehender Leistungsansprüche als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "event_date": "2026-12-06",
+      "event_date_precision": "day",
+      "event_type": "Forderung nach Einschränkungen bestehender Leistungsansprüch",
+      "evidence": [
+        {
+          "claim_id": "pol_d2f2548c9867_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_12b39950867f6f60",
+      "origin": "ai_validated",
+      "policy_id": "pol_d2f2548c9867",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_af8ea9e266f6_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_af8ea9e266f6_9e0b72fa42625191_c1",
+          "text": "Der Artikel nennt Sonderklassen für Flüchtlingskinder als Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt."
+        }
+      ],
+      "description": "Der Artikel nennt Sonderklassen für Flüchtlingskinder als Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "event_date": "2026-12-06",
+      "event_date_precision": "day",
+      "event_type": "Forderung nach Sonderklassen im AfD-Regierungsprogramm genan",
+      "evidence": [
+        {
+          "claim_id": "pol_af8ea9e266f6_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_1d0fd4aabe0d6583",
+      "origin": "ai_validated",
+      "policy_id": "pol_af8ea9e266f6",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0b436302b77d_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_0b436302b77d_9e0b72fa42625191_c1",
+          "text": "Der Artikel nennt eigenständige Rückführungsabkommen mit Drittstaaten als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt."
+        }
+      ],
+      "description": "Der Artikel nennt eigenständige Rückführungsabkommen mit Drittstaaten als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "event_date": "2026-12-06",
+      "event_date_precision": "day",
+      "event_type": "Forderung nach eigenständigen Rückführungsabkommen im AfD-Re",
+      "evidence": [
+        {
+          "claim_id": "pol_0b436302b77d_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_8e362abcf1a28b95",
+      "origin": "ai_validated",
+      "policy_id": "pol_0b436302b77d",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_9e0b72fa42625191_c1",
+          "text": "Der Artikel nennt generelle Aufnahmestopps als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt."
+        }
+      ],
+      "description": "Der Artikel nennt generelle Aufnahmestopps als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "event_date": "2026-12-06",
+      "event_date_precision": "day",
+      "event_type": "Forderung im AfD-Regierungsprogramm genannt",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_d62b87a4b726182a",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": null,
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
         "model": "gpt-6.2-sol",
         "prompt_hash": "e2716749f3cc7f1d",
         "provider": "openai",
@@ -1305,6 +1535,52 @@
     {
       "analysis_metadata": {
         "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0b436302b77d_be2344342828db86_c1",
+              "document_id": "doc_be2344342828db86",
+              "document_revision": "462e6b9bf04251f776015014abf8f1c522a5faf1687de0421cb8b46dac76fcd9",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_0b436302b77d_be2344342828db86_c1",
+          "text": "Der interviewte Politologe Höhne stellt schnellere Abschiebungen als von der AfD geplante Maßnahme dar."
+        }
+      ],
+      "description": "Der interviewte Politologe Höhne stellt schnellere Abschiebungen als von der AfD geplante Maßnahme dar.",
+      "event_date": "2026-12-09",
+      "event_date_precision": "day",
+      "event_type": "Im Interview als geplant dargestellte Beschleunigung von Abs",
+      "evidence": [
+        {
+          "claim_id": "pol_0b436302b77d_be2344342828db86_c1",
+          "document_id": "doc_be2344342828db86",
+          "document_revision": "462e6b9bf04251f776015014abf8f1c522a5faf1687de0421cb8b46dac76fcd9",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_1aecdd9594f7c522",
+      "origin": "ai_validated",
+      "policy_id": "pol_0b436302b77d",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
         "prompt_hash": "12b25410cae3eb0b",
         "provider": "openai",
         "schema_version": "1"
@@ -1634,6 +1910,52 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_a8d186ad54d73792_c1",
+              "document_id": "doc_a8d186ad54d73792",
+              "document_revision": "2834215a10376920e23ba9ff8a7c028a32155542b44795207c53ef60dcebdb5d",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_a8d186ad54d73792_c1",
+          "text": "Der Artikel berichtet, dass die AfD die Kündigung der Rundfunkverträge in den Landtag einbringt."
+        }
+      ],
+      "description": "Der Artikel berichtet, dass die AfD die Kündigung der Rundfunkverträge in den Landtag einbringt.",
+      "event_date": "2026-12-09",
+      "event_date_precision": "day",
+      "event_type": "Einbringung der Kündigung der Rundfunkverträge in den Landta",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_a8d186ad54d73792_c1",
+          "document_id": "doc_a8d186ad54d73792",
+          "document_revision": "2834215a10376920e23ba9ff8a7c028a32155542b44795207c53ef60dcebdb5d",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_6cb31a35e1cbcd55",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -2053,6 +2375,52 @@
     },
     {
       "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_96073926a37b9fcd_c1",
+              "document_id": "doc_96073926a37b9fcd",
+              "document_revision": "a877aa2d47e13d7c60b3b3494a17f0ae44b5bfb3e89d15c0103b7ccf35535a41",
+              "locator": "Überschrift im Artikeltext",
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_96073926a37b9fcd_c1",
+          "text": "Die AfD kündigt an, Rundfunkverträge kündigen zu wollen."
+        }
+      ],
+      "description": "Die AfD kündigt an, Rundfunkverträge kündigen zu wollen.",
+      "event_date": "2026-12-09",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, Rundfunkverträge kündigen zu wollen",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_96073926a37b9fcd_c1",
+          "document_id": "doc_96073926a37b9fcd",
+          "document_revision": "a877aa2d47e13d7c60b3b3494a17f0ae44b5bfb3e89d15c0103b7ccf35535a41",
+          "locator": "Überschrift im Artikeltext",
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_fa615a6149c47fd7",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
         "model": "gpt-6.2-sol",
         "prompt_hash": "12b25410cae3eb0b",
         "provider": "openai",
@@ -2137,6 +2505,52 @@
       "policy_id": "pol_e36eb968810d",
       "previous_status": "planned",
       "recorded_at": "2026-12-11T00:07:44Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fd0c920470dd_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_fd0c920470dd_908e8c1c260d662b_c1",
+          "text": "Der Bericht schreibt der AfD die Ankündigung zu, Kitagebühren zu streichen."
+        }
+      ],
+      "description": "Der Bericht schreibt der AfD die Ankündigung zu, Kitagebühren zu streichen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, Kitagebühren zu streichen",
+      "evidence": [
+        {
+          "claim_id": "pol_fd0c920470dd_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_07730eec8435b06e",
+      "origin": "ai_validated",
+      "policy_id": "pol_fd0c920470dd",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -2821,6 +3235,52 @@
     },
     {
       "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_d2f2548c9867_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_d2f2548c9867_908e8c1c260d662b_c1",
+          "text": "Der Bericht schreibt Ulrich Siegmund den Plan zu, durch Kürzungen bei Geflüchteten zu sparen."
+        }
+      ],
+      "description": "Der Bericht schreibt Ulrich Siegmund den Plan zu, durch Kürzungen bei Geflüchteten zu sparen.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, bei Geflüchteten zu kürzen",
+      "evidence": [
+        {
+          "claim_id": "pol_d2f2548c9867_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_268122b5c21db361",
+      "origin": "ai_validated",
+      "policy_id": "pol_d2f2548c9867",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
         "model": "gpt-6.2-sol",
         "prompt_hash": "12b25410cae3eb0b",
         "provider": "openai",
@@ -2974,6 +3434,52 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_8f33ab79f132040e_c1",
+              "document_id": "doc_8f33ab79f132040e",
+              "document_revision": "25d4d56c50fe7ddd5feb2eb24ad4899bbb9295737118c21ef522d399a1a7c666",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_8f33ab79f132040e_c1",
+          "text": "Das AfD-Regierungsprogramm sieht die Abschaffung des Landesverwaltungsamts und eine Verringerung der Ministerienzahl vor."
+        }
+      ],
+      "description": "Das AfD-Regierungsprogramm sieht die Abschaffung des Landesverwaltungsamts und eine Verringerung der Ministerienzahl vor.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Im Regierungsprogramm angekündigt: Landesverwaltungsamt absc",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_8f33ab79f132040e_c1",
+          "document_id": "doc_8f33ab79f132040e",
+          "document_revision": "25d4d56c50fe7ddd5feb2eb24ad4899bbb9295737118c21ef522d399a1a7c666",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_4ced2893bcba138d",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -3464,6 +3970,52 @@
       "policy_id": "pol_af8ea9e266f6",
       "previous_status": "planned",
       "recorded_at": "2026-12-10T22:56:30Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_38194736c847_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_38194736c847_908e8c1c260d662b_c1",
+          "text": "Der Bericht schreibt der AfD die Ankündigung zu, den Führerscheinerwerb zu fördern."
+        }
+      ],
+      "description": "Der Bericht schreibt der AfD die Ankündigung zu, den Führerscheinerwerb zu fördern.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, den Führerscheinerwerb zu fördern",
+      "evidence": [
+        {
+          "claim_id": "pol_38194736c847_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_7e477427bf81fcff",
+      "origin": "ai_validated",
+      "policy_id": "pol_38194736c847",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -3986,6 +4538,65 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_c735208ff3cc31c0_c1",
+              "document_id": "doc_c735208ff3cc31c0",
+              "document_revision": "e6c3f8c93a2f85567501d48e40a22c012f02cf711d8b6afafded3aed61a1e833",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_c735208ff3cc31c0_c1",
+          "text": "Der Text berichtet, dass die neue AfD-Landesregierung in Sachsen-Anhalt die Kündigung sämtlicher Rundfunkstaatsverträge plant."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_c735208ff3cc31c0_c2",
+              "document_id": "doc_c735208ff3cc31c0",
+              "document_revision": "e6c3f8c93a2f85567501d48e40a22c012f02cf711d8b6afafded3aed61a1e833",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_c735208ff3cc31c0_c2",
+          "text": "Der Text berichtet, dass der Landtag bis Ende 2029 über die Kündigung der Rundfunkstaatsverträge beraten soll."
+        }
+      ],
+      "description": "Der Text berichtet, dass die neue AfD-Landesregierung in Sachsen-Anhalt die Kündigung sämtlicher Rundfunkstaatsverträge plant.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Berichtete Planung der Kündigung sämtlicher Rundfunkstaatsve",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_c735208ff3cc31c0_c1",
+          "document_id": "doc_c735208ff3cc31c0",
+          "document_revision": "e6c3f8c93a2f85567501d48e40a22c012f02cf711d8b6afafded3aed61a1e833",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_a8ed03c864e8366e",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -4654,6 +5265,52 @@
     {
       "analysis_metadata": {
         "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_908e8c1c260d662b_c1",
+          "text": "Der Bericht beschreibt die Zusammenführung des Wirtschafts- und Finanzministeriums als geplante Aufgabe von Peter Kurth."
+        }
+      ],
+      "description": "Der Bericht beschreibt die Zusammenführung des Wirtschafts- und Finanzministeriums als geplante Aufgabe von Peter Kurth.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, Wirtschafts- und Finanzministerium zusammenzufü",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b9c1b656805764dd",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
         "prompt_hash": "12b25410cae3eb0b",
         "provider": "openai",
         "schema_version": "1"
@@ -4793,6 +5450,52 @@
       "resulting_status": "unverified",
       "schema_version": 1,
       "stage": "unclear",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0b436302b77d_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_0b436302b77d_908e8c1c260d662b_c1",
+          "text": "Der Bericht führt die Forderung „Abschieben ab Minute eins“ als Bestandteil des AfD-Sofortprogramms an."
+        }
+      ],
+      "description": "Der Bericht führt die Forderung „Abschieben ab Minute eins“ als Bestandteil des AfD-Sofortprogramms an.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung von Abschiebungen ab Beginn der Amtszeit",
+      "evidence": [
+        {
+          "claim_id": "pol_0b436302b77d_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_bfe61035fd73a191",
+      "origin": "ai_validated",
+      "policy_id": "pol_0b436302b77d",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -5178,6 +5881,52 @@
       "policy_id": "pol_10a0f00dff23",
       "previous_status": "planned",
       "recorded_at": "2026-12-11T00:20:40Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_908e8c1c260d662b_c1",
+          "text": "Der Bericht nennt als geplante Maßnahme, Vereinen und Stiftungen weniger oder gar kein Geld mehr zu geben."
+        }
+      ],
+      "description": "Der Bericht nennt als geplante Maßnahme, Vereinen und Stiftungen weniger oder gar kein Geld mehr zu geben.",
+      "event_date": "2026-12-10",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, Vereinen und Stiftungen weniger oder keine Mitt",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e90772821ac443c8",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-11T00:45:29Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",

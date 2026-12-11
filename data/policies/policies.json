@@ -40,6 +40,19 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_0b436302b77d_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -50,9 +63,12 @@
         "ev_ffdecdf8726edf7f",
         "ev_6623860c437b8c48",
         "ev_0559b4c77e5ae7c7",
-        "ev_d327ce9af2f62f87"
+        "ev_d327ce9af2f62f87",
+        "ev_bfe61035fd73a191",
+        "ev_8e362abcf1a28b95",
+        "ev_1aecdd9594f7c522"
       ],
-      "first_event_date": "2026-12-09",
+      "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_0b436302b77d",
@@ -72,7 +88,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht schreibt Ulrich Siegmund bei der Ministerpräsidentenkonferenz Pläne für mehr Abschiebungen zu.",
       "title": "Mehr Abschiebungen aus Sachsen-Anhalt",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -248,7 +264,8 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_b4432e74007d90f4"
+        "ev_b4432e74007d90f4",
+        "ev_7e477427bf81fcff"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
@@ -270,7 +287,7 @@
       "schema_version": 1,
       "short_description": "Die AfD will den Führerschein fördern.",
       "title": "Förderung des Führerscheinerwerbs",
-      "updated_at": "2026-12-11T00:01:06Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -344,6 +361,19 @@
           ],
           "name": "AfD",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "decision_maker"
         }
       ],
       "category": null,
@@ -352,7 +382,8 @@
       "current_status": "planned",
       "event_ids": [
         "ev_779fca054748fc4b",
-        "ev_b2702442c4cc5ba0"
+        "ev_b2702442c4cc5ba0",
+        "ev_e90772821ac443c8"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
@@ -362,9 +393,9 @@
       "last_event_date": "2026-12-10",
       "latest_evidence": [
         {
-          "claim_id": "pol_5293ff44eca9_803199f605502ffc_c1",
-          "document_id": "doc_803199f605502ffc",
-          "document_revision": "ee9bd3566ecdbf80f76c1b31199cddbed93e23f650a786f7c51ad600a931d87c",
+          "claim_id": "pol_5293ff44eca9_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
           "locator": null,
           "support": "attributed"
         }
@@ -374,7 +405,7 @@
       "schema_version": 1,
       "short_description": "Laut Bericht sollen Vereine und Stiftungen weniger oder gar kein Geld mehr erhalten.",
       "title": "Kürzung oder Streichung von Fördermitteln für Vereine und Stiftungen",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -490,6 +521,51 @@
       "short_description": "Der Bericht schreibt dem AfD-Programm die Forderung zu, die Ausgaben in allen Ministerien um mindestens zehn Prozent zu kürzen.",
       "title": "Landeshaushalt: Kürzungen und Ausgabensperren",
       "updated_at": "2026-12-11T00:31:41Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-11T00:45:29Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_d62b87a4b726182a"
+      ],
+      "first_event_date": "2026-12-06",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_933a048f3562",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-06",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_933a048f3562_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Der Artikel nennt generelle Aufnahmestopps als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "title": "Generelle Aufnahmestopps",
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -809,6 +885,19 @@
           ],
           "name": "Ulrich Siegmund (AfD)",
           "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_8f33ab79f132040e_c1",
+              "document_id": "doc_8f33ab79f132040e",
+              "document_revision": "25d4d56c50fe7ddd5feb2eb24ad4899bbb9295737118c21ef522d399a1a7c666",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -826,7 +915,9 @@
         "ev_b70649410b930f31",
         "ev_c5e50ce6e3de7da2",
         "ev_cee54bfa3e05d9dc",
-        "ev_f83e1c506279d92d"
+        "ev_f83e1c506279d92d",
+        "ev_4ced2893bcba138d",
+        "ev_b9c1b656805764dd"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
@@ -848,7 +939,7 @@
       "schema_version": 1,
       "short_description": "Ulrich Siegmund berichtete, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden.",
       "title": "Verwaltung und Ressortzuschnitt",
-      "updated_at": "2026-12-11T00:31:41Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -899,9 +990,10 @@
         "ev_ea2ac317e56a2cda",
         "ev_97efa7e427e3bfe0",
         "ev_bda27f138e88f523",
-        "ev_12a8a9d39194bff7"
+        "ev_12a8a9d39194bff7",
+        "ev_1d0fd4aabe0d6583"
       ],
-      "first_event_date": "2026-12-08",
+      "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_af8ea9e266f6",
@@ -921,7 +1013,7 @@
       "schema_version": 1,
       "short_description": "Laut dem Ticker hat die AfD in ihrem Wahlprogramm angekündigt, die Inklusion an Schulen abzuschaffen.",
       "title": "Schulische Inklusion und getrennte Klassen",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -1017,6 +1109,32 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_d2f2548c9867_908e8c1c260d662b_c1",
+              "document_id": "doc_908e8c1c260d662b",
+              "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_d2f2548c9867_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -1024,19 +1142,21 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_6eb9a692360730dc"
+        "ev_6eb9a692360730dc",
+        "ev_268122b5c21db361",
+        "ev_12b39950867f6f60"
       ],
-      "first_event_date": "2026-12-08",
+      "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_d2f2548c9867",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-08",
+      "last_event_date": "2026-12-10",
       "latest_evidence": [
         {
-          "claim_id": "pol_d2f2548c9867_85cd557a9fc2d043_c1",
-          "document_id": "doc_85cd557a9fc2d043",
-          "document_revision": "ed302324b02892fecebabe7ccf145bded5f868cca71d421fdabf11de9e91f299",
+          "claim_id": "pol_d2f2548c9867_908e8c1c260d662b_c1",
+          "document_id": "doc_908e8c1c260d662b",
+          "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
           "locator": null,
           "support": "attributed"
         }
@@ -1046,7 +1166,7 @@
       "schema_version": 1,
       "short_description": "Siegmund kündigte eine Neuordnung der Sozialleistungen für Migranten an.",
       "title": "Neuordnung der Sozialleistungen für Migranten",
-      "updated_at": "2026-12-11T00:01:06Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -1383,6 +1503,26 @@
           ],
           "name": "AfD-Landtagsfraktion",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_c735208ff3cc31c0_c1",
+              "document_id": "doc_c735208ff3cc31c0",
+              "document_revision": "e6c3f8c93a2f85567501d48e40a22c012f02cf711d8b6afafded3aed61a1e833",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_c735208ff3cc31c0_c2",
+              "document_id": "doc_c735208ff3cc31c0",
+              "document_revision": "e6c3f8c93a2f85567501d48e40a22c012f02cf711d8b6afafded3aed61a1e833",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-geführte Landesregierung Sachsen-Anhalt",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -1429,7 +1569,10 @@
         "ev_ab2211830eaa8c24",
         "ev_197db621da88a054",
         "ev_e359513688d7bfe5",
-        "ev_1b4e6e6dfdf7f343"
+        "ev_1b4e6e6dfdf7f343",
+        "ev_fa615a6149c47fd7",
+        "ev_6cb31a35e1cbcd55",
+        "ev_a8ed03c864e8366e"
       ],
       "first_event_date": "2026-12-07",
       "geography": "Sachsen-Anhalt",
@@ -1451,7 +1594,7 @@
       "schema_version": 1,
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -1556,6 +1699,51 @@
       "short_description": "Der AfD-Landesverband will langfristig den Einfluss von Studierendenräten an Universitäten und Hochschulen zurückdrängen.",
       "title": "Einfluss von Studierendenräten an Hochschulen verringern",
       "updated_at": "2026-12-10T22:56:30Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f4303343f9a7_9e0b72fa42625191_c1",
+              "document_id": "doc_9e0b72fa42625191",
+              "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-11T00:45:29Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_013845fc9064a3d0"
+      ],
+      "first_event_date": "2026-12-06",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_f4303343f9a7",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-06",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_f4303343f9a7_9e0b72fa42625191_c1",
+          "document_id": "doc_9e0b72fa42625191",
+          "document_revision": "752e7a81a028be4d609277740373ec2805e5be128db287524e47abf5e2540638",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Der Artikel nennt Aufnahmeverweigerungen für Asylsuchende als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
+      "title": "Aufnahmeverweigerungen für Asylsuchende",
+      "updated_at": "2026-12-11T00:45:29Z"
     },
     {
       "actors": [
@@ -1696,7 +1884,8 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_b1351cefe90c24ec"
+        "ev_b1351cefe90c24ec",
+        "ev_07730eec8435b06e"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
@@ -1718,7 +1907,7 @@
       "schema_version": 1,
       "short_description": "Die AfD will Kitagebühren streichen.",
       "title": "Streichung von Kitagebühren",
-      "updated_at": "2026-12-11T00:01:06Z"
+      "updated_at": "2026-12-11T00:45:29Z"
     }
   ],
   "schema_version": 1
