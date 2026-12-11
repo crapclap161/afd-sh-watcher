@@ -1,4 +1,41 @@
 {
-  "items": [],
+  "items": [
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Die Vorhaben zielen auf eine Verkleinerung oder Neuordnung der Landesverwaltung, ihrer Ministerien und ihres Personal- beziehungsweise Ausgabenapparats.",
+      "record_id": "pol_6399b34e9046",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-11T00:07:44Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Die Vorhaben zielen auf eine Verkleinerung oder Neuordnung der Landesverwaltung, ihrer Ministerien und ihres Personal- beziehungsweise Ausgabenapparats.",
+      "record_id": "pol_92dc34398153",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-11T00:07:44Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Die Vorhaben zielen auf eine Verkleinerung oder Neuordnung der Landesverwaltung, ihrer Ministerien und ihres Personal- beziehungsweise Ausgabenapparats.",
+      "record_id": "pol_ce6ace5af86f",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-11T00:07:44Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Das Beenden als ideologisch bewerteter Bildungsinhalte und das Streichen der Förderung eines antirassistischen Schulprojekts betreffen den politischen Umgang mit solchen Bildungsangeboten.",
+      "record_id": "pol_24eb8c1d4773",
+      "target_id": "pol_1daa6a261810",
+      "timestamp": "2026-12-11T00:07:44Z"
+    }
+  ],
   "schema_version": 1
 }
