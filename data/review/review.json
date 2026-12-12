@@ -249,6 +249,95 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/siegmund-afd-cdu-mdr-chefredakteurin-bohmann,kommentar-ministerpraesident-wahl-100.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_23e292cba39c033e",
+      "id": "rev_2f6a4baca6bc",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "Die Maßnahmen und ihr Umsetzungsstand sind ausschließlich durch einen Medienbericht belegt und nicht unabhängig verifiziert."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettnerhaushaltssperre-verfassungsschutz,pressekonferenz-regierung-100.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_273b1ae46e3e6b25",
+      "id": "rev_c5963649a1aa",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "Die Einreichung wird in einem Medienbericht wiedergegeben und ist durch das vorliegende Dokument nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-will-rundfunkstaatsvertraege-kuendigen,mdr-staatsvertrag-antrag-kuendigung-100.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_4886a2a0c83becbf",
+      "id": "rev_488b1cec7e19",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/kultur-wissenschaft-sonderklassen-vorhaben-afd,bildung-akt-102.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_4b3978cdf3ed7723",
+      "id": "rev_c017bc4c8d81",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "Die angekündigten Kürzungen bei Geflüchteten sind nicht näher konkretisiert; die Zuordnung zum bestehenden Vorhaben ist daher unsicher.",
+        "policy:ambiguous:Die Kürzungen bei Geflüchteten werden nicht näher spezifizie"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/erwartungen-afd-regierung-handwerk-industrie,unternehmen-124.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_6c6847bc8096e7ca",
+      "id": "rev_6300bd8e715c",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "policy:status_needs_official_evidence"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/zwischen-feiern-und-sorgen-umfrage,reaktionen-buergerinnen-auf-ministerpraesidentenwahl-100.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_a066f0a21ae20031",
+      "id": "rev_49d619cdd7a0",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "Das Dokument berichtet von einer bereits vollzogenen Verkleinerung der Landesregierung auf acht Ministerien, nennt dafür aber nicht ausdrücklich den verantwortlichen Akteur; die AfD-Zuschreibung ist daher nicht hinreichend belegt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/parlament-mehrheit,afd-regierung-was-geht-allein-100.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_e5aa695b1d352dab",
+      "id": "rev_188ca2d0879d",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-afd-tag-zwei-nach-der-wahl,liveticker-wahl-ministerpraesident-102.html"
+    },
+    {
+      "created_at": "2026-12-12T14:06:23Z",
+      "document_id": "doc_e9c0afae06252c56",
+      "id": "rev_87450d74a429",
+      "published_date": "2026-12-08",
+      "reasons": [
+        "Der Bericht belegt eine Unterstützung für vorgezogene Wahlen, aber keinen förmlichen Antrag oder Beschluss zur Auflösung des Landtags."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html"
     }
   ],
   "schema_version": 1

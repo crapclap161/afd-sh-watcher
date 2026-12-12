@@ -11,6 +11,12 @@
       "input_tokens": 364868,
       "output_tokens": 131753,
       "requests": 100
+    },
+    "2026-12-12": {
+      "cost_usd": 0.041321,
+      "input_tokens": 141369,
+      "output_tokens": 54366,
+      "requests": 38
     }
   },
   "schema_version": 1

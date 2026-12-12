@@ -98,6 +98,51 @@
       "record_id": "pol_fe2d89d9313c",
       "target_id": null,
       "timestamp": "2026-12-11T00:25:00Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben schränken die Aufnahme von Schutzsuchenden beziehungsweise Zugewanderten ein.",
+      "record_id": "pol_f4303343f9a7",
+      "target_id": "pol_933a048f3562",
+      "timestamp": "2026-12-12T14:06:23Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen die Ausrichtung und Organisation des schulischen Unterrichts.",
+      "record_id": "pol_af8ea9e266f6",
+      "target_id": "pol_1daa6a261810",
+      "timestamp": "2026-12-12T14:06:23Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Alle vier Vorhaben betreffen staatliche Maßnahmen zur Aufnahme, Rückführung oder Behandlung von Asylsuchenden und Migranten.",
+      "record_id": "pol_0b436302b77d",
+      "target_id": "pol_933a048f3562",
+      "timestamp": "2026-12-12T14:06:23Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Alle vier Vorhaben betreffen staatliche Maßnahmen zur Aufnahme, Rückführung oder Behandlung von Asylsuchenden und Migranten.",
+      "record_id": "pol_d2f2548c9867",
+      "target_id": "pol_933a048f3562",
+      "timestamp": "2026-12-12T14:06:23Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Alle vier Vorhaben betreffen staatliche Maßnahmen zur Aufnahme, Rückführung oder Behandlung von Asylsuchenden und Migranten.",
+      "record_id": "pol_fc91682d3fe7",
+      "target_id": "pol_933a048f3562",
+      "timestamp": "2026-12-12T14:06:23Z"
     }
   ],
   "schema_version": 1

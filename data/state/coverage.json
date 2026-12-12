@@ -1,14 +1,14 @@
 {
   "items": {
-    "_consolidated": "60c4e95d4813aaece27b25e00cae6048687fd1d1a1860e24575f2e316a2eb643",
+    "_consolidated": "861efa3204ee9f4fe04548cc85d08b12796648ebbe788615901fff9cba19b4d2",
     "_run": {
       "ai_blocked": null,
-      "ai_requests": 0,
-      "at": "2026-12-11T18:19:26Z",
-      "changed_docs": 6,
-      "fetched": 160,
-      "last_success_at": "2026-12-11T18:19:26Z",
-      "new_docs": 49,
+      "ai_requests": 38,
+      "at": "2026-12-12T14:13:46Z",
+      "changed_docs": 4,
+      "fetched": 164,
+      "last_success_at": "2026-12-12T14:13:46Z",
+      "new_docs": 21,
       "run_status": "ok"
     },
     "sources": {
@@ -30,18 +30,18 @@
       },
       "landtag_pm": {
         "archive": "ja (Jahreslisten auf derselben Seite, derzeit nur aktuelles Jahr ausgewertet)",
-        "checked_from": "2022-11-25",
+        "checked_from": "2022-09-09",
         "checked_to": "2026-12-11",
         "desired_from": "2016-01-01",
-        "documents": 166,
+        "documents": 176,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mdr_sachsen_anhalt": {
         "archive": "nein (RSS enthält nur aktuelle Beiträge)",
         "checked_from": "2025-07-08",
-        "checked_to": "2026-12-11",
+        "checked_to": "2026-12-12",
         "desired_from": "2016-01-01",
-        "documents": 159,
+        "documents": 168,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mz": {
@@ -55,9 +55,9 @@
       "tagesschau_innenpolitik": {
         "archive": "nein (RSS enthält nur aktuelle Beiträge)",
         "checked_from": "2026-12-08",
-        "checked_to": "2026-12-11",
+        "checked_to": "2026-12-12",
         "desired_from": "2016-01-01",
-        "documents": 34,
+        "documents": 36,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "volksstimme": {
