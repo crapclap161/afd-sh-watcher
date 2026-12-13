@@ -7957,6 +7957,328 @@
       "stage": "announced",
       "supersedes_event_id": null,
       "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "text": "Der Beitrag berichtet, die AfD kündige eine Abschiebeoffensive für Ausreisepflichtige an."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD kündige eine Abschiebeoffensive für Ausreisepflichtige an.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer Abschiebeoffensive für Ausreisepflichtige",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_2714a07fe809315a",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "text": "Der Beitrag berichtet, die AfD kündige für einen akuten Notfall einen Aufnahmestopp für Sachsen-Anhalt an."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD kündige für einen akuten Notfall einen Aufnahmestopp für Sachsen-Anhalt an.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, im akuten Notfall einen Aufnahmestopp zu verhän",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_552406617528627f",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "text": "Der Beitrag berichtet, die AfD kündige an, bei Unterbringung und Integration von Geflüchteten den Geldhahn zuzudrehen."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD kündige an, bei Unterbringung und Integration von Geflüchteten den Geldhahn zuzudrehen.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, Mittel für Unterbringung und Integration von Ge",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_715ad1f9659b44a2",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "text": "Der Beitrag berichtet, die AfD kündige an, Rückführungsabkommen mit Drittstaaten abzuschließen."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD kündige an, Rückführungsabkommen mit Drittstaaten abzuschließen.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, Rückführungsabkommen mit Drittstaaten abzuschli",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_7759196b88b112a5",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "text": "Der Beitrag bezeichnet Sonderklassen für Flüchtlingskinder als von der AfD geplant."
+        }
+      ],
+      "description": "Der Beitrag bezeichnet Sonderklassen für Flüchtlingskinder als von der AfD geplant.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Planung von Sonderklassen für Flüchtlingskinder",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_c913b155fe8f823a",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e4bd947d825d_3d8094f21f3b8336_c1",
+              "document_id": "doc_3d8094f21f3b8336",
+              "document_revision": "078f6ef0dc82ce12cc81c3b2faffb3a1c0998667f7a353349a4e453a8686252f",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e4bd947d825d_3d8094f21f3b8336_c1",
+          "text": "Siegmund lud Sachsen und Thüringen ein, gemeinsam eine neue MPK-Mitteldeutschland einzuberufen."
+        }
+      ],
+      "description": "Siegmund lud Sachsen und Thüringen ein, gemeinsam eine neue MPK-Mitteldeutschland einzuberufen.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Siegmund lädt Sachsen und Thüringen ein, gemeinsam eine neue",
+      "evidence": [
+        {
+          "claim_id": "pol_e4bd947d825d_3d8094f21f3b8336_c1",
+          "document_id": "doc_3d8094f21f3b8336",
+          "document_revision": "078f6ef0dc82ce12cc81c3b2faffb3a1c0998667f7a353349a4e453a8686252f",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e382943350b40015",
+      "origin": "ai_validated",
+      "policy_id": "pol_e4bd947d825d",
+      "previous_status": null,
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "text": "Der Beitrag berichtet, die AfD kündige an, Schutzsuchenden aus sicheren Drittstaaten oder mit ungeklärter Identität die Aufnahme zu verweigern."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD kündige an, Schutzsuchenden aus sicheren Drittstaaten oder mit ungeklärter Identität die Aufnahme zu verweigern.",
+      "event_date": "2026-12-13",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, die Aufnahme bestimmter Schutzsuchender zu verw",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_fbbbdd54af412c8b",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
     }
   ],
   "schema_version": 1

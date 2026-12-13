@@ -669,6 +669,19 @@
           ],
           "name": "Innenministerium Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+              "document_id": "doc_00a6f8307706982e",
+              "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD in Sachsen-Anhalt",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -689,19 +702,25 @@
         "ev_bfe61035fd73a191",
         "ev_d327ce9af2f62f87",
         "ev_d62b87a4b726182a",
-        "ev_ffdecdf8726edf7f"
+        "ev_ffdecdf8726edf7f",
+        "ev_fbbbdd54af412c8b",
+        "ev_552406617528627f",
+        "ev_715ad1f9659b44a2",
+        "ev_c913b155fe8f823a",
+        "ev_7759196b88b112a5",
+        "ev_2714a07fe809315a"
       ],
       "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_933a048f3562",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-13",
       "latest_evidence": [
         {
-          "claim_id": "pol_fc91682d3fe7_23e292cba39c033e_c1",
-          "document_id": "doc_23e292cba39c033e",
-          "document_revision": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
+          "document_id": "doc_00a6f8307706982e",
+          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
           "locator": null,
           "support": "attributed"
         }
@@ -711,7 +730,7 @@
       "schema_version": 1,
       "short_description": "Der Artikel nennt generelle Aufnahmestopps als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
       "title": "Asyl- und Migrationspolitik: Aufnahme, Abschiebung und Leistungen",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-13T23:02:04Z"
     },
     {
       "actors": [
@@ -1735,6 +1754,51 @@
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
       "updated_at": "2026-12-12T14:06:23Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e4bd947d825d_3d8094f21f3b8336_c1",
+              "document_id": "doc_3d8094f21f3b8336",
+              "document_revision": "078f6ef0dc82ce12cc81c3b2faffb3a1c0998667f7a353349a4e453a8686252f",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-13T23:02:04Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_e382943350b40015"
+      ],
+      "first_event_date": "2026-12-13",
+      "geography": "Sachsen-Anhalt, Sachsen und Thüringen",
+      "government_level": "state",
+      "id": "pol_e4bd947d825d",
+      "instrument": "other",
+      "last_event_date": "2026-12-13",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_e4bd947d825d_3d8094f21f3b8336_c1",
+          "document_id": "doc_3d8094f21f3b8336",
+          "document_revision": "078f6ef0dc82ce12cc81c3b2faffb3a1c0998667f7a353349a4e453a8686252f",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Siegmund lud Sachsen und Thüringen ein, gemeinsam eine neue MPK-Mitteldeutschland einzuberufen.",
+      "title": "Einberufung einer MPK-Mitteldeutschland",
+      "updated_at": "2026-12-13T23:02:04Z"
     },
     {
       "actors": [
