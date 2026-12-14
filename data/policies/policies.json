@@ -5,63 +5,6 @@
         {
           "evidence": [
             {
-              "claim_id": "pol_10a0f00dff23_803199f605502ffc_c1",
-              "document_id": "doc_803199f605502ffc",
-              "document_revision": "ee9bd3566ecdbf80f76c1b31199cddbed93e23f650a786f7c51ad600a931d87c",
-              "locator": null,
-              "support": "attributed"
-            },
-            {
-              "claim_id": "pol_10a0f00dff23_803199f605502ffc_c2",
-              "document_id": "doc_803199f605502ffc",
-              "document_revision": "ee9bd3566ecdbf80f76c1b31199cddbed93e23f650a786f7c51ad600a931d87c",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "AfD",
-          "role": "initiator"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-11T00:01:06Z",
-      "current_stage": "announced",
-      "current_status": "planned",
-      "event_ids": [
-        "ev_9fdf13f10ebc8819",
-        "ev_b11fcd17d33f661a",
-        "ev_5c5b5caba9e34bae",
-        "ev_e6ff4cc5fdb1462c",
-        "ev_ac6f508e5b6d7558",
-        "ev_dc437b1707a6604c"
-      ],
-      "first_event_date": "2026-12-09",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_10a0f00dff23",
-      "instrument": "budget",
-      "last_event_date": "2026-12-11",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_10a0f00dff23_6c6847bc8096e7ca_c1",
-          "document_id": "doc_6c6847bc8096e7ca",
-          "document_revision": "bf838fc01388e654452c7f295457d59d11b751fb6f2dd31e7c28055df4646223",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Die AfD kündigt an, staatliche Kulturförderung vorwiegend Kunst zukommen zu lassen, die einen Beitrag zur deutschen Identitätsfindung leistet.",
-      "title": "Staatliche Kulturförderung auf patriotische Kunst ausrichten",
-      "updated_at": "2026-12-12T14:06:23Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
               "claim_id": "pol_16c3b8de54af_e9c0afae06252c56_c1",
               "document_id": "doc_e9c0afae06252c56",
               "document_revision": "879dad5fbab7a542fc9ee778ab4f3c3b3298129828b2f7af14a7f9553f4ec05a",
@@ -253,6 +196,64 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+              "document_id": "doc_e1d76c89b949bed8",
+              "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund, Ministerpräsident (AfD)",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+              "document_id": "doc_e1d76c89b949bed8",
+              "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Wirtschaftsministerium",
+          "role": "implementer"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-14T16:21:03Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_a26c8895e4f8104f"
+      ],
+      "first_event_date": "2026-12-14",
+      "geography": "Rogätz, Landkreis Börde, Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_346e5ea6b73b",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-14",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+          "document_id": "doc_e1d76c89b949bed8",
+          "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Siegmund erklärte, keinen Arbeitsplatz verlieren zu wollen; laut Bericht hatte sich die Unternehmensgruppe bereit erklärt, gemeinsam mit dem Wirtschaftsministerium einen Investor zu suchen.",
+      "title": "Investorensuche zur Sicherung der Arbeitsplätze am Standort Rogätz",
+      "updated_at": "2026-12-14T16:21:03Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_38194736c847_908e8c1c260d662b_c1",
               "document_id": "doc_908e8c1c260d662b",
               "document_revision": "0e3c8101445c545bd9240133f87e1585a1d6637ceaf3599eff7732e5f0dc2ad3",
@@ -380,6 +381,26 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_10a0f00dff23_e9613004abce0751_c1",
+              "document_id": "doc_e9613004abce0751",
+              "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_10a0f00dff23_e9613004abce0751_c2",
+              "document_id": "doc_e9613004abce0751",
+              "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD in Sachsen-Anhalt",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -387,23 +408,30 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
+        "ev_2b4c5ea8279fe6dc",
+        "ev_5c5b5caba9e34bae",
         "ev_779fca054748fc4b",
+        "ev_9fdf13f10ebc8819",
+        "ev_ac6f508e5b6d7558",
+        "ev_b11fcd17d33f661a",
         "ev_b2702442c4cc5ba0",
-        "ev_e90772821ac443c8",
         "ev_b5713a75922e9999",
-        "ev_2b4c5ea8279fe6dc"
+        "ev_b9f180eb5beef92a",
+        "ev_dc437b1707a6604c",
+        "ev_e6ff4cc5fdb1462c",
+        "ev_e90772821ac443c8"
       ],
-      "first_event_date": "2026-12-10",
+      "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_5293ff44eca9",
       "instrument": "budget",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-14",
       "latest_evidence": [
         {
-          "claim_id": "pol_5293ff44eca9_4b3978cdf3ed7723_c1",
-          "document_id": "doc_4b3978cdf3ed7723",
-          "document_revision": "72a5b3da8236c88a4c7b27aa058ac580496d121366eae9223f13955019b68f74",
+          "claim_id": "pol_10a0f00dff23_e9613004abce0751_c1",
+          "document_id": "doc_e9613004abce0751",
+          "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
           "locator": null,
           "support": "attributed"
         }
@@ -412,8 +440,8 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Laut Bericht sollen Vereine und Stiftungen weniger oder gar kein Geld mehr erhalten.",
-      "title": "Kürzung oder Streichung von Fördermitteln für Vereine und Stiftungen",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "title": "Förderpolitik: Kulturförderung und Mittel für Vereine",
+      "updated_at": "2026-12-14T16:21:03Z"
     },
     {
       "actors": [
@@ -1677,6 +1705,40 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c2",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c3",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c4",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "BSW-Landtagsfraktion",
+          "role": "supporter"
         }
       ],
       "category": null,
@@ -1731,19 +1793,20 @@
         "ev_e413d7526d58dae6",
         "ev_a391374c7c8ba125",
         "ev_a9f90ad65695f451",
-        "ev_aa2a8144628deb85"
+        "ev_aa2a8144628deb85",
+        "ev_5b29ef9768ee70c5"
       ],
       "first_event_date": "2026-12-07",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_e36eb968810d",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-12",
+      "last_event_date": "2026-12-14",
       "latest_evidence": [
         {
-          "claim_id": "pol_e36eb968810d_e0cedfe3f63946d0_c1",
-          "document_id": "doc_e0cedfe3f63946d0",
-          "document_revision": "c7b1e144d04ad0d7fd2f405392b4d655d0e3fc98b87df66cc2a58eb0d0035276",
+          "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+          "document_id": "doc_1a0a6f2aaed7a897",
+          "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
           "locator": null,
           "support": "attributed"
         }
@@ -1753,7 +1816,7 @@
       "schema_version": 1,
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-14T16:21:03Z"
     },
     {
       "actors": [

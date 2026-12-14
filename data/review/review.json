@@ -338,6 +338,18 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/faq-siegmund-afd-cdu-bsw-linke-landtag-ablauf-2026-protest,wahl-ministerpraesident-118.html"
+    },
+    {
+      "created_at": "2026-12-14T16:21:03Z",
+      "document_id": "doc_67c14745c95e92d8",
+      "id": "rev_da1f5b50fe47",
+      "published_date": "2026-12-11",
+      "reasons": [
+        "Die Angaben zu den angekündigten Vorhaben stammen aus einem Medienbericht und sind nicht unabhängig bestätigt.",
+        "policy:status_stage_mismatch"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/video/mdr-videos/c/video-1699744.html"
     }
   ],
   "schema_version": 1

@@ -143,6 +143,15 @@
       "record_id": "pol_fc91682d3fe7",
       "target_id": "pol_933a048f3562",
       "timestamp": "2026-12-12T14:06:23Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen die staatliche Vergabe von Fördermitteln, einmal durch Kürzungen und einmal durch eine inhaltliche Neuausrichtung der Kulturförderung.",
+      "record_id": "pol_10a0f00dff23",
+      "target_id": "pol_5293ff44eca9",
+      "timestamp": "2026-12-14T16:21:03Z"
     }
   ],
   "schema_version": 1

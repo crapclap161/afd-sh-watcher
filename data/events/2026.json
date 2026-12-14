@@ -1904,7 +1904,7 @@
       ],
       "id": "ev_5c5b5caba9e34bae",
       "origin": "ai_validated",
-      "policy_id": "pol_10a0f00dff23",
+      "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-11T00:07:44Z",
       "resulting_status": "planned",
@@ -2272,7 +2272,7 @@
       ],
       "id": "ev_b11fcd17d33f661a",
       "origin": "ai_validated",
-      "policy_id": "pol_10a0f00dff23",
+      "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-11T00:01:06Z",
       "resulting_status": "planned",
@@ -2410,7 +2410,7 @@
       ],
       "id": "ev_dc437b1707a6604c",
       "origin": "ai_validated",
-      "policy_id": "pol_10a0f00dff23",
+      "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-12T14:06:23Z",
       "resulting_status": "planned",
@@ -4716,7 +4716,7 @@
       ],
       "id": "ev_9fdf13f10ebc8819",
       "origin": "ai_validated",
-      "policy_id": "pol_10a0f00dff23",
+      "policy_id": "pol_5293ff44eca9",
       "previous_status": null,
       "recorded_at": "2026-12-11T00:01:06Z",
       "resulting_status": "planned",
@@ -6062,7 +6062,7 @@
       ],
       "id": "ev_e6ff4cc5fdb1462c",
       "origin": "ai_validated",
-      "policy_id": "pol_10a0f00dff23",
+      "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-11T00:20:40Z",
       "resulting_status": "planned",
@@ -7193,7 +7193,7 @@
       ],
       "id": "ev_ac6f508e5b6d7558",
       "origin": "ai_validated",
-      "policy_id": "pol_10a0f00dff23",
+      "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-12T14:06:23Z",
       "resulting_status": "planned",
@@ -8274,6 +8274,203 @@
       "policy_id": "pol_933a048f3562",
       "previous_status": "planned",
       "recorded_at": "2026-12-13T23:02:04Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+          "text": "Die AfD-Landtagsfraktion hat einen Antrag zur Kündigung der Medienstaatsverträge eingereicht."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c2",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c2",
+          "text": "Der Antrag sieht unter anderem die Kündigung der Rundfunkstaatsverträge zum 31. Dezember 2029 vor."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c3",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c3",
+          "text": "Der Antrag sieht außerdem eine Kommission zur Klärung offener Sach- und Rechtsfragen vor."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c4",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c4",
+          "text": "Die BSW-Landtagsfraktion kündigte an, dem AfD-Antrag zuzustimmen."
+        }
+      ],
+      "description": "Die AfD-Landtagsfraktion hat einen Antrag zur Kündigung der Medienstaatsverträge eingereicht.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "AfD-Landtagsfraktion reicht Antrag zur Kündigung der Mediens",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+          "document_id": "doc_1a0a6f2aaed7a897",
+          "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_5b29ef9768ee70c5",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-14T16:21:03Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+              "document_id": "doc_e1d76c89b949bed8",
+              "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+              "document_id": "doc_e1d76c89b949bed8",
+              "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+          "text": "Siegmund erklärte, keinen Arbeitsplatz verlieren zu wollen; laut Bericht hatte sich die Unternehmensgruppe bereit erklärt, gemeinsam mit dem Wirtschaftsministerium einen Investor zu suchen."
+        }
+      ],
+      "description": "Siegmund erklärte, keinen Arbeitsplatz verlieren zu wollen; laut Bericht hatte sich die Unternehmensgruppe bereit erklärt, gemeinsam mit dem Wirtschaftsministerium einen Investor zu suchen.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer gemeinsamen Investorensuche zur Sicherung ",
+      "evidence": [
+        {
+          "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
+          "document_id": "doc_e1d76c89b949bed8",
+          "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_a26c8895e4f8104f",
+      "origin": "ai_validated",
+      "policy_id": "pol_346e5ea6b73b",
+      "previous_status": null,
+      "recorded_at": "2026-12-14T16:21:03Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_10a0f00dff23_e9613004abce0751_c1",
+              "document_id": "doc_e9613004abce0751",
+              "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_10a0f00dff23_e9613004abce0751_c1",
+          "text": "Der Bericht gibt an, dass das AfD-Programm die Streichung staatlicher Zuschüsse für „antideutsche Kunst und Kultur“ vorsieht."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_10a0f00dff23_e9613004abce0751_c2",
+              "document_id": "doc_e9613004abce0751",
+              "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_10a0f00dff23_e9613004abce0751_c2",
+          "text": "Das Programm führt den Punkt „Patriotismus fördern - Kein Staatsgeld für antideutsche Kunst und Kultur!“ auf."
+        }
+      ],
+      "description": "Der Bericht gibt an, dass das AfD-Programm die Streichung staatlicher Zuschüsse für „antideutsche Kunst und Kultur“ vorsieht.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Im Regierungsprogramm vorgesehene Streichung staatlicher Zus",
+      "evidence": [
+        {
+          "claim_id": "pol_10a0f00dff23_e9613004abce0751_c1",
+          "document_id": "doc_e9613004abce0751",
+          "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b9f180eb5beef92a",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-14T16:21:03Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
