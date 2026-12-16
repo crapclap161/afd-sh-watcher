@@ -50,6 +50,98 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c2",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c2",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "BSW",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c2",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Landtag Sachsen-Anhalt",
+          "role": "decision_maker"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-16T02:11:56Z",
+      "current_stage": "adopted",
+      "current_status": "in_progress",
+      "event_ids": [
+        "ev_da2d4dfe1b98d217"
+      ],
+      "first_event_date": "2026-12-15",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_185368bfc403",
+      "instrument": "motion",
+      "last_event_date": "2026-12-15",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+          "document_id": "doc_d7266f053ed8d79d",
+          "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Der Landtag beschloss die Verlängerung des Geschwisterbonus; laut Bericht setzten sich AfD und BSW mit ihrem Antrag durch.",
+      "title": "Verlängerung des Geschwisterbonus bis Ende 2028",
+      "updated_at": "2026-12-16T02:11:56Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_1b90671012fc_1ef6ef210dca714e_c1",
               "document_id": "doc_1ef6ef210dca714e",
               "document_revision": "0841132b1849e3b91dd36ac1b5680f65174c702322576e889857d33079e2096c",
@@ -301,6 +393,51 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_449c482fcb37_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-16T02:11:56Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_aa4c2d31cab12f4d"
+      ],
+      "first_event_date": "2026-12-15",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_449c482fcb37",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-15",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_449c482fcb37_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Siegmund kündigte an, Gendersprache im Verwaltungshandeln zu untersagen.",
+      "title": "Verbot geschlechtergerechter Sprache in der Landesverwaltung",
+      "updated_at": "2026-12-16T02:11:56Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_516fb6134bf3_35a01c5e75eab94c_c1",
               "document_id": "doc_35a01c5e75eab94c",
               "document_revision": "657d1b34a9478e89eff5a72bee8892ddc9ac61135544e4b1c905e0eaad24964a",
@@ -401,6 +538,19 @@
           ],
           "name": "AfD in Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Christian Ulrich Hecht",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -419,19 +569,21 @@
         "ev_b9f180eb5beef92a",
         "ev_dc437b1707a6604c",
         "ev_e6ff4cc5fdb1462c",
-        "ev_e90772821ac443c8"
+        "ev_e90772821ac443c8",
+        "ev_cfaa89fb5c9f7858",
+        "ev_6a5c1378cecac515"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_5293ff44eca9",
       "instrument": "budget",
-      "last_event_date": "2026-12-14",
+      "last_event_date": "2026-12-16",
       "latest_evidence": [
         {
-          "claim_id": "pol_10a0f00dff23_e9613004abce0751_c1",
-          "document_id": "doc_e9613004abce0751",
-          "document_revision": "96fbdcdc787a20e1de7b4704d791e2d0181512f4ebcd8379bfd61a6f2b2f209c",
+          "claim_id": "pol_5293ff44eca9_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
           "locator": null,
           "support": "attributed"
         }
@@ -441,7 +593,7 @@
       "schema_version": 1,
       "short_description": "Laut Bericht sollen Vereine und Stiftungen weniger oder gar kein Geld mehr erhalten.",
       "title": "Förderpolitik: Kulturförderung und Mittel für Vereine",
-      "updated_at": "2026-12-14T16:21:03Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -536,6 +688,72 @@
           ],
           "name": "Peter Kurth",
           "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_0cbf864aaf12da9a_c1",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_73d615c88468_400389366ee3c514_c2",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung Sachsen-Anhalt",
+          "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_df71ed4925a5e3f9_c1",
+              "document_id": "doc_df71ed4925a5e3f9",
+              "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_73d615c88468_df71ed4925a5e3f9_c2",
+              "document_id": "doc_df71ed4925a5e3f9",
+              "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-geführte Landesregierung Sachsen-Anhalt",
+          "role": "implementer"
         }
       ],
       "category": null,
@@ -549,19 +767,24 @@
         "ev_ef93a59287b1d4c3",
         "ev_f4922196d276ba6a",
         "ev_8d69427111f251cf",
-        "ev_88efb21f0001aaf2"
+        "ev_88efb21f0001aaf2",
+        "ev_b44d89c01a619dfc",
+        "ev_75d465ee60b6f481",
+        "ev_f6c9090c62a3e4b4",
+        "ev_5832ac096fb4cc92",
+        "ev_541d2af69c72ba74"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_73d615c88468",
       "instrument": "budget",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-15",
       "latest_evidence": [
         {
-          "claim_id": "pol_73d615c88468_23e292cba39c033e_c1",
-          "document_id": "doc_23e292cba39c033e",
-          "document_revision": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+          "claim_id": "pol_73d615c88468_0cbf864aaf12da9a_c1",
+          "document_id": "doc_0cbf864aaf12da9a",
+          "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
           "locator": null,
           "support": "attributed"
         }
@@ -571,7 +794,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht schreibt dem AfD-Programm die Forderung zu, die Ausgaben in allen Ministerien um mindestens zehn Prozent zu kürzen.",
       "title": "Landeshaushalt: Kürzungen und Ausgabensperren",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -587,6 +810,32 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_7bef17fdd739_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Oliver Kirchner",
+          "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_604f547fa64e_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Oliver Kirchner",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -594,19 +843,23 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_aa29b93c769d4b08"
+        "ev_151e28544046fe19",
+        "ev_75e6906eb5866eb9",
+        "ev_9dfb281b7fe888fe",
+        "ev_aa29b93c769d4b08",
+        "ev_f5843f7ddb6439b8"
       ],
       "first_event_date": "2026-12-11",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_7bef17fdd739",
       "instrument": "motion",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-15",
       "latest_evidence": [
         {
-          "claim_id": "pol_7bef17fdd739_23e292cba39c033e_c1",
-          "document_id": "doc_23e292cba39c033e",
-          "document_revision": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+          "claim_id": "pol_604f547fa64e_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
           "locator": null,
           "support": "attributed"
         }
@@ -615,8 +868,66 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Der Bericht gibt die Planung eines Corona-Untersuchungsausschusses für Januar oder Februar wieder.",
-      "title": "Corona-Untersuchungsausschuss in Sachsen-Anhalt",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "title": "Corona-Politik: Untersuchung und Entschädigungen",
+      "updated_at": "2026-12-16T02:11:56Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Matthias Büttner",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-16T02:11:56Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_94272f29570ce95e"
+      ],
+      "first_event_date": "2026-12-15",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_82b50a308c7a",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-15",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Siegmund kündigte an, dass Innenminister Büttner verstärkt gegen Antifa-Gruppierungen vorgehen wolle.",
+      "title": "Verstärktes Vorgehen gegen Antifa-Gruppierungen",
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -710,6 +1021,19 @@
           ],
           "name": "AfD in Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Oliver Kirchner",
+          "role": "supporter"
         }
       ],
       "category": null,
@@ -736,19 +1060,23 @@
         "ev_715ad1f9659b44a2",
         "ev_c913b155fe8f823a",
         "ev_7759196b88b112a5",
-        "ev_2714a07fe809315a"
+        "ev_2714a07fe809315a",
+        "ev_2681e0726ae8526c",
+        "ev_263ac5288b9194c9",
+        "ev_6431cd936d4a0b4c",
+        "ev_4eeaa1e71e52eb80"
       ],
       "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_933a048f3562",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-13",
+      "last_event_date": "2026-12-15",
       "latest_evidence": [
         {
-          "claim_id": "pol_933a048f3562_00a6f8307706982e_c1",
-          "document_id": "doc_00a6f8307706982e",
-          "document_revision": "2f171f45a364bce3356e907f01ffaa694d61e8851a4f765125b6591ac42c1d57",
+          "claim_id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
           "locator": null,
           "support": "attributed"
         }
@@ -758,7 +1086,7 @@
       "schema_version": 1,
       "short_description": "Der Artikel nennt generelle Aufnahmestopps als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
       "title": "Asyl- und Migrationspolitik: Aufnahme, Abschiebung und Leistungen",
-      "updated_at": "2026-12-13T23:02:04Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -826,6 +1154,19 @@
           ],
           "name": "Matthias Büttner",
           "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Matthias Büttner",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -837,19 +1178,21 @@
         "ev_1e1d224dcabb6003",
         "ev_9c1db585b21d5a06",
         "ev_aeb88e95ba867fc8",
-        "ev_9dcd4eb386f35c24"
+        "ev_9dcd4eb386f35c24",
+        "ev_800babde86b320d2",
+        "ev_483b6a521f76d8d2"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_9845e849cfc9",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-14",
       "latest_evidence": [
         {
-          "claim_id": "pol_9845e849cfc9_23e292cba39c033e_c1",
-          "document_id": "doc_23e292cba39c033e",
-          "document_revision": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+          "claim_id": "pol_9845e849cfc9_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
           "locator": null,
           "support": "attributed"
         }
@@ -859,7 +1202,7 @@
       "schema_version": 1,
       "short_description": "Das AfD-Programm fordert, Verfassungsschutzberichte, die missliebige Parteien an den Pranger der Demokratie stellten, abzuschaffen.",
       "title": "Verfassungsschutz und Extremismusbeobachtung",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -1119,6 +1462,58 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung Sachsen-Anhalt",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung Sachsen-Anhalt",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung Sachsen-Anhalt",
+          "role": "decision_maker"
         }
       ],
       "category": null,
@@ -1141,19 +1536,24 @@
         "ev_b9c1b656805764dd",
         "ev_d57c009b47d16014",
         "ev_c87d313adfb41b67",
-        "ev_be21873bbb4b57f0"
+        "ev_be21873bbb4b57f0",
+        "ev_9b93745683c03032",
+        "ev_b06f9e0ee5c2d8f6",
+        "ev_1412cf242ca4af3a",
+        "ev_df06633fef2415f7",
+        "ev_8ead701af91da143"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_a58ec56fd903",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-16",
       "latest_evidence": [
         {
-          "claim_id": "pol_a58ec56fd903_23e292cba39c033e_c1",
-          "document_id": "doc_23e292cba39c033e",
-          "document_revision": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+          "claim_id": "pol_a58ec56fd903_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
           "locator": null,
           "support": "attributed"
         }
@@ -1163,7 +1563,7 @@
       "schema_version": 1,
       "short_description": "Ulrich Siegmund berichtete, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden.",
       "title": "Verwaltung und Ressortzuschnitt",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -1306,6 +1706,45 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_cda5dd599f95_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung Sachsen-Anhalt",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_cda5dd599f95_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_cda5dd599f95_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -1313,19 +1752,21 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_b614dccc61a1f200"
+        "ev_b614dccc61a1f200",
+        "ev_bece004efd1c97ef",
+        "ev_38fd4f9fb6632367"
       ],
       "first_event_date": "2026-12-11",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_cda5dd599f95",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-14",
       "latest_evidence": [
         {
-          "claim_id": "pol_cda5dd599f95_23e292cba39c033e_c1",
-          "document_id": "doc_23e292cba39c033e",
-          "document_revision": "b800ab0dfcfc050e220a3c6dd2e126b0488e3248e8282a6562ef5f5d93218314",
+          "claim_id": "pol_cda5dd599f95_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
           "locator": null,
           "support": "attributed"
         }
@@ -1335,7 +1776,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht gibt wieder, dass das bisherige Motto „#moderndenken“ durch „Deutsch denken“ ersetzt werden solle.",
       "title": "Änderung des Mottos der Landes-Imagekampagne zu „Deutsch denken“",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -1739,11 +2180,50 @@
           ],
           "name": "BSW-Landtagsfraktion",
           "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Fraktion",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_df71ed4925a5e3f9_c1",
+              "document_id": "doc_df71ed4925a5e3f9",
+              "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-geführte Landesregierung Sachsen-Anhalt",
+          "role": "implementer"
         }
       ],
       "category": null,
       "created_at": "2026-12-10T22:17:18Z",
-      "current_stage": "submitted",
+      "current_stage": "implementing",
       "current_status": "in_progress",
       "event_ids": [
         "ev_0ac0db63b81e57a1",
@@ -1794,19 +2274,28 @@
         "ev_a391374c7c8ba125",
         "ev_a9f90ad65695f451",
         "ev_aa2a8144628deb85",
-        "ev_5b29ef9768ee70c5"
+        "ev_5b29ef9768ee70c5",
+        "ev_51c773a9cff0fcb4",
+        "ev_d519866b945768f2",
+        "ev_fea4e4dd76bdc337",
+        "ev_afd0084b31d684ff",
+        "ev_8dd0450a677bdee3",
+        "ev_321c09eb42d25ede",
+        "ev_26f87e5d2b5f2ab5",
+        "ev_0a9ee461cf2d9d0b",
+        "ev_fb0d7d68c7652365"
       ],
       "first_event_date": "2026-12-07",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_e36eb968810d",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-14",
+      "last_event_date": "2029-12-31",
       "latest_evidence": [
         {
-          "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
-          "document_id": "doc_1a0a6f2aaed7a897",
-          "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
+          "claim_id": "pol_e36eb968810d_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
           "locator": null,
           "support": "attributed"
         }
@@ -1816,7 +2305,7 @@
       "schema_version": 1,
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
-      "updated_at": "2026-12-14T16:21:03Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     },
     {
       "actors": [
@@ -2127,6 +2616,19 @@
           ],
           "name": "AfD",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fd0c920470dd_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "BSW",
+          "role": "supporter"
         }
       ],
       "category": null,
@@ -2136,19 +2638,20 @@
       "event_ids": [
         "ev_b1351cefe90c24ec",
         "ev_07730eec8435b06e",
-        "ev_4f0ed639f412d533"
+        "ev_4f0ed639f412d533",
+        "ev_fcca0967c3511b47"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_fd0c920470dd",
       "instrument": "other",
-      "last_event_date": "2026-12-11",
+      "last_event_date": "2026-12-16",
       "latest_evidence": [
         {
-          "claim_id": "pol_fd0c920470dd_4b3978cdf3ed7723_c1",
-          "document_id": "doc_4b3978cdf3ed7723",
-          "document_revision": "72a5b3da8236c88a4c7b27aa058ac580496d121366eae9223f13955019b68f74",
+          "claim_id": "pol_fd0c920470dd_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
           "locator": null,
           "support": "attributed"
         }
@@ -2158,7 +2661,7 @@
       "schema_version": 1,
       "short_description": "Die AfD will Kitagebühren streichen.",
       "title": "Streichung von Kitagebühren",
-      "updated_at": "2026-12-12T14:06:23Z"
+      "updated_at": "2026-12-16T02:11:56Z"
     }
   ],
   "schema_version": 1

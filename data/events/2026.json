@@ -7805,6 +7805,144 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+          "text": "Siegmund nannte ein eingespartes Ministerium als bereits umgesetzten Teil des AfD-Programms."
+        }
+      ],
+      "description": "Siegmund nannte ein eingespartes Ministerium als bereits umgesetzten Teil des AfD-Programms.",
+      "event_date": "2026-12-12",
+      "event_date_precision": "day",
+      "event_type": "Ministerium im Zuge des Regierungsumbaus eingespart",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_1412cf242ca4af3a",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_cda5dd599f95_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_cda5dd599f95_6035e2d180e7b974_c1",
+          "text": "Die Landesregierung kündigte an, das Motto der Imagekampagne von „#moderndenken“ durch „Deutsch denken“ zu ersetzen."
+        }
+      ],
+      "description": "Die Landesregierung kündigte an, das Motto der Imagekampagne von „#moderndenken“ durch „Deutsch denken“ zu ersetzen.",
+      "event_date": "2026-12-12",
+      "event_date_precision": "day",
+      "event_type": "Motto der Landes-Imagekampagne soll von „#moderndenken“ zu „",
+      "evidence": [
+        {
+          "claim_id": "pol_cda5dd599f95_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_38fd4f9fb6632367",
+      "origin": "ai_validated",
+      "policy_id": "pol_cda5dd599f95",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_6035e2d180e7b974_c1",
+          "text": "AfD-Innenminister Matthias Büttner forderte nach eigenen Angaben die Akten zum Beobachtungsverfahren gegen die AfD an."
+        }
+      ],
+      "description": "AfD-Innenminister Matthias Büttner forderte nach eigenen Angaben die Akten zum Beobachtungsverfahren gegen die AfD an.",
+      "event_date": "2026-12-12",
+      "event_date_precision": "day",
+      "event_type": "Akten zum Beobachtungsverfahren gegen die AfD beim Verfassun",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_483b6a521f76d8d2",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_e36eb968810d_7fc46e4d01eef739_c1",
               "document_id": "doc_7fc46e4d01eef739",
               "document_revision": "70cccaccbedd922d41aed7a1e063ca963718c41347d8d1254af743e097f678ba",
@@ -7955,6 +8093,144 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+          "text": "Die Regierung kündigte an, eine Staatssekretärsstelle einzusparen."
+        }
+      ],
+      "description": "Die Regierung kündigte an, eine Staatssekretärsstelle einzusparen.",
+      "event_date": "2026-12-12",
+      "event_date_precision": "day",
+      "event_type": "Einsparung einer Staatssekretärsstelle angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_df06633fef2415f7",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_7bef17fdd739_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_7bef17fdd739_6035e2d180e7b974_c1",
+          "text": "Ein Corona-Untersuchungsausschuss wurde für Januar oder Februar geplant."
+        }
+      ],
+      "description": "Ein Corona-Untersuchungsausschuss wurde für Januar oder Februar geplant.",
+      "event_date": "2026-12-12",
+      "event_date_precision": "day",
+      "event_type": "Corona-Untersuchungsausschuss für Januar oder Februar geplan",
+      "evidence": [
+        {
+          "claim_id": "pol_7bef17fdd739_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_f5843f7ddb6439b8",
+      "origin": "ai_validated",
+      "policy_id": "pol_7bef17fdd739",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_6035e2d180e7b974_c1",
+          "text": "Siegmund ordnete die Haushaltssperre der Umsetzung des AfD-Programms zu; sie betrifft laut Bericht auch die staatliche Finanzierung von Nichtregierungsorganisationen."
+        }
+      ],
+      "description": "Siegmund ordnete die Haushaltssperre der Umsetzung des AfD-Programms zu; sie betrifft laut Bericht auch die staatliche Finanzierung von Nichtregierungsorganisationen.",
+      "event_date": "2026-12-12",
+      "event_date_precision": "day",
+      "event_type": "Haushaltssperre als Maßnahme des AfD-Programms verhängt und ",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_f6c9090c62a3e4b4",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -8291,6 +8567,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_7bef17fdd739_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_7bef17fdd739_400389366ee3c514_c1",
+          "text": "Siegmund zufolge ist für Januar oder Februar ein Corona-Untersuchungsausschuss geplant."
+        }
+      ],
+      "description": "Siegmund zufolge ist für Januar oder Februar ein Corona-Untersuchungsausschuss geplant.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Corona-Untersuchungsausschuss angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_7bef17fdd739_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_151e28544046fe19",
+      "origin": "ai_validated",
+      "policy_id": "pol_7bef17fdd739",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
               "document_id": "doc_1a0a6f2aaed7a897",
               "document_revision": "fa400d96c27100877159dd2337b819d93b5391bb5abfa154546954a7dba22a61",
@@ -8376,6 +8698,210 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_73d615c88468_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_73d615c88468_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_400389366ee3c514_c1",
+          "text": "Der Bericht meldet, dass die Haushaltssperre verhängt wurde und der Finanzminister Ausnahmen für Bildung und Polizei angekündigt hat."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_400389366ee3c514_c2",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_400389366ee3c514_c2",
+          "text": "Siegmund ordnete die Haushaltssperre dem AfD-Programm der ersten 100 Tage zu."
+        }
+      ],
+      "description": "Der Bericht meldet, dass die Haushaltssperre verhängt wurde und der Finanzminister Ausnahmen für Bildung und Polizei angekündigt hat.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Haushaltssperre verhängt; Ausnahmen für Bildung und Polizei ",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_75d465ee60b6f481",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_400389366ee3c514_c1",
+          "text": "Büttner erklärte nach eigenen Angaben, sämtliche Akten zum Beobachtungsverfahren gegen die AfD angefordert zu haben."
+        }
+      ],
+      "description": "Büttner erklärte nach eigenen Angaben, sämtliche Akten zum Beobachtungsverfahren gegen die AfD angefordert zu haben.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Akten zum Beobachtungsverfahren gegen die AfD beim Verfassun",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_800babde86b320d2",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_400389366ee3c514_c1",
+          "text": "Siegmund zufolge will sich die Landesregierung für die Kündigung der Rundfunkstaatsverträge ein Jahr länger Zeit nehmen und nannte den 31. Dezember 2029 als mögliches Kündigungsdatum."
+        }
+      ],
+      "description": "Siegmund zufolge will sich die Landesregierung für die Kündigung der Rundfunkstaatsverträge ein Jahr länger Zeit nehmen und nannte den 31. Dezember 2029 als mögliches Kündigungsdatum.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Zeitplan für eine mögliche Kündigung der Rundfunkstaatsvertr",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_8dd0450a677bdee3",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_400389366ee3c514_c1",
+          "text": "Siegmund zufolge hat die Landesregierung ein Ministerium eingespart und zählt dies zu den bereits umgesetzten Teilen des AfD-Programms."
+        }
+      ],
+      "description": "Siegmund zufolge hat die Landesregierung ein Ministerium eingespart und zählt dies zu den bereits umgesetzten Teilen des AfD-Programms.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Siegmund berichtet die Einsparung eines Ministeriums als ber",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9b93745683c03032",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_346e5ea6b73b_e1d76c89b949bed8_c1",
               "document_id": "doc_e1d76c89b949bed8",
               "document_revision": "5d72d7880205bffcca36fe973c7123ed6c2787dc4e4d1a3ac38116008bc015db",
@@ -8415,6 +8941,124 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "bd6de72644238337ae680410a5e0bab346b0249f1bace8ed05fa04c895bd5202",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+          "text": "Die AfD-Landtagsfraktion hat einen Antrag zur Kündigung der Medienstaatsverträge eingereicht."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c2",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "bd6de72644238337ae680410a5e0bab346b0249f1bace8ed05fa04c895bd5202",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c2",
+          "text": "Der Antrag sieht unter anderem die Kündigung der Rundfunkstaatsverträge zum 31. Dezember 2029 und eine Kommission zur Klärung offener Sach- und Rechtsfragen vor."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c3",
+              "document_id": "doc_1a0a6f2aaed7a897",
+              "document_revision": "bd6de72644238337ae680410a5e0bab346b0249f1bace8ed05fa04c895bd5202",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_1a0a6f2aaed7a897_c3",
+          "text": "Die BSW-Landtagsfraktion kündigte an, dem AfD-Antrag zuzustimmen."
+        }
+      ],
+      "description": "Die AfD-Landtagsfraktion hat einen Antrag zur Kündigung der Medienstaatsverträge eingereicht.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Einreichung eines Antrags zur Kündigung der Medienstaatsvert",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_1a0a6f2aaed7a897_c1",
+          "document_id": "doc_1a0a6f2aaed7a897",
+          "document_revision": "bd6de72644238337ae680410a5e0bab346b0249f1bace8ed05fa04c895bd5202",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_afd0084b31d684ff",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_400389366ee3c514_c1",
+          "text": "Die Landesregierung soll eine Staatssekretärsstelle einsparen."
+        }
+      ],
+      "description": "Die Landesregierung soll eine Staatssekretärsstelle einsparen.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Einsparung einer Staatssekretärsstelle angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b06f9e0ee5c2d8f6",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -8471,6 +9115,1182 @@
       "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-14T16:21:03Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_cda5dd599f95_400389366ee3c514_c1",
+              "document_id": "doc_400389366ee3c514",
+              "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_cda5dd599f95_400389366ee3c514_c1",
+          "text": "Siegmund zufolge soll das bisherige Motto „#moderndenken“ durch „Deutsch denken“ ersetzt werden."
+        }
+      ],
+      "description": "Siegmund zufolge soll das bisherige Motto „#moderndenken“ durch „Deutsch denken“ ersetzt werden.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Motto der Landes-Imagekampagne soll von „#moderndenken“ zu „",
+      "evidence": [
+        {
+          "claim_id": "pol_cda5dd599f95_400389366ee3c514_c1",
+          "document_id": "doc_400389366ee3c514",
+          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_bece004efd1c97ef",
+      "origin": "ai_validated",
+      "policy_id": "pol_cda5dd599f95",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_0fb6c89cdbd3669b_c1",
+              "document_id": "doc_0fb6c89cdbd3669b",
+              "document_revision": "228b8bc19a2e172b6d03c967db8721faf02234e4d186ac9ca5699d3d3743b833",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_0fb6c89cdbd3669b_c1",
+          "text": "Der Antrag der AfD-Fraktion fordert dazu auf, die Medienstaatsverträge zu kündigen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_0fb6c89cdbd3669b_c2",
+              "document_id": "doc_0fb6c89cdbd3669b",
+              "document_revision": "228b8bc19a2e172b6d03c967db8721faf02234e4d186ac9ca5699d3d3743b833",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_0fb6c89cdbd3669b_c2",
+          "text": "Laut Bericht soll der Landtag am Mittwoch über einen ersten Antrag abstimmen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_0fb6c89cdbd3669b_c3",
+              "document_id": "doc_0fb6c89cdbd3669b",
+              "document_revision": "228b8bc19a2e172b6d03c967db8721faf02234e4d186ac9ca5699d3d3743b833",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_0fb6c89cdbd3669b_c3",
+          "text": "Im Zusammenhang mit der Kündigung soll eine Kommission offene Sach- und Rechtsfragen klären."
+        }
+      ],
+      "description": "Der Antrag der AfD-Fraktion fordert dazu auf, die Medienstaatsverträge zu kündigen.",
+      "event_date": "2026-12-14",
+      "event_date_precision": "day",
+      "event_type": "Antrag der AfD-Fraktion zur Kündigung der Medienstaatsverträ",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_0fb6c89cdbd3669b_c1",
+          "document_id": "doc_0fb6c89cdbd3669b",
+          "document_revision": "228b8bc19a2e172b6d03c967db8721faf02234e4d186ac9ca5699d3d3743b833",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_fea4e4dd76bdc337",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_c6b870540d82af7a_c1",
+              "document_id": "doc_c6b870540d82af7a",
+              "document_revision": "ac84738cbc0dbc518ccbc5e4a5c188de2a07d63fc7ac8cf3c2af8801610344da",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_c6b870540d82af7a_c1",
+          "text": "Dem Bericht zufolge will die AfD den verpflichtenden Rundfunkbeitrag abschaffen."
+        }
+      ],
+      "description": "Dem Bericht zufolge will die AfD den verpflichtenden Rundfunkbeitrag abschaffen.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Der Bericht gibt die AfD-Position wieder, den verpflichtende",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_c6b870540d82af7a_c1",
+          "document_id": "doc_c6b870540d82af7a",
+          "document_revision": "ac84738cbc0dbc518ccbc5e4a5c188de2a07d63fc7ac8cf3c2af8801610344da",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0a9ee461cf2d9d0b",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_97718e2bd0d6659e_c1",
+              "document_id": "doc_97718e2bd0d6659e",
+              "document_revision": "d3418ad167fda5fe8a96a7b20c703bf084c77f40f7304551671edcea7dc80d9b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_97718e2bd0d6659e_c1",
+          "text": "Der Bericht bezeichnet eine Koordinierungsstelle Remigration in der Staatskanzlei als neue Stelle."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_97718e2bd0d6659e_c2",
+              "document_id": "doc_97718e2bd0d6659e",
+              "document_revision": "d3418ad167fda5fe8a96a7b20c703bf084c77f40f7304551671edcea7dc80d9b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_97718e2bd0d6659e_c2",
+          "text": "Laut Bericht soll die Stelle Anreize für illegale Migration abbauen und Straffällige zur freiwilligen Ausreise bewegen."
+        }
+      ],
+      "description": "Der Bericht bezeichnet eine Koordinierungsstelle Remigration in der Staatskanzlei als neue Stelle.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung und Aufgabenbeschreibung einer Koordinierungsste",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_97718e2bd0d6659e_c1",
+          "document_id": "doc_97718e2bd0d6659e",
+          "document_revision": "d3418ad167fda5fe8a96a7b20c703bf084c77f40f7304551671edcea7dc80d9b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_263ac5288b9194c9",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_0cbf864aaf12da9a_c1",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_0cbf864aaf12da9a_c1",
+          "text": "Der Bericht schreibt Siegmund die Ankündigung zu, eine Koordinierungsstelle für Remigration einzurichten."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_0cbf864aaf12da9a_c2",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_0cbf864aaf12da9a_c2",
+          "text": "Laut Bericht sollten Maßnahmen zur beschleunigten Rückführung ausreisepflichtiger Personen geprüft und umgesetzt werden."
+        }
+      ],
+      "description": "Der Bericht schreibt Siegmund die Ankündigung zu, eine Koordinierungsstelle für Remigration einzurichten.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer Koordinierungsstelle für Remigration sowie",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_0cbf864aaf12da9a_c1",
+          "document_id": "doc_0cbf864aaf12da9a",
+          "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_2681e0726ae8526c",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+          "text": "Kirchner nannte eine Arbeitspflicht für Asylbewerber als Beispiel für die Pläne der Landesregierung."
+        }
+      ],
+      "description": "Kirchner nannte eine Arbeitspflicht für Asylbewerber als Beispiel für die Pläne der Landesregierung.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Kirchner bekräftigt die von Siegmund vorgestellten Pläne für",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_4eeaa1e71e52eb80",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+          "text": "Der Bericht gibt wieder, dass laut Siegmund erste Schritte zur Kündigung der Medienstaatsverträge bereits eingeleitet wurden."
+        }
+      ],
+      "description": "Der Bericht gibt wieder, dass laut Siegmund erste Schritte zur Kündigung der Medienstaatsverträge bereits eingeleitet wurden.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Laut Siegmund sind erste Schritte zur Kündigung der Medienst",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+          "document_id": "doc_0cbf864aaf12da9a",
+          "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_51c773a9cff0fcb4",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_df71ed4925a5e3f9_c1",
+              "document_id": "doc_df71ed4925a5e3f9",
+              "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_df71ed4925a5e3f9_c1",
+          "text": "Der interviewte Politikwissenschaftler beschreibt die Haushaltssperre als bereits unmittelbar wirkend."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_df71ed4925a5e3f9_c2",
+              "document_id": "doc_df71ed4925a5e3f9",
+              "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_df71ed4925a5e3f9_c2",
+          "text": "Der interviewte Politikwissenschaftler ordnet die Kappung der NGO-Finanzierung dem 100-Tage-Sofortprogramm zu."
+        }
+      ],
+      "description": "Der interviewte Politikwissenschaftler beschreibt die Haushaltssperre als bereits unmittelbar wirkend.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Die Haushaltssperre wird als bereits sofort wirkend beschrie",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_df71ed4925a5e3f9_c1",
+          "document_id": "doc_df71ed4925a5e3f9",
+          "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_541d2af69c72ba74",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_97718e2bd0d6659e_c1",
+              "document_id": "doc_97718e2bd0d6659e",
+              "document_revision": "d3418ad167fda5fe8a96a7b20c703bf084c77f40f7304551671edcea7dc80d9b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_97718e2bd0d6659e_c1",
+          "text": "Der Bericht nennt eine Haushaltssperre des Finanzministers im Kabinett Siegmund."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_97718e2bd0d6659e_c2",
+              "document_id": "doc_97718e2bd0d6659e",
+              "document_revision": "d3418ad167fda5fe8a96a7b20c703bf084c77f40f7304551671edcea7dc80d9b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_97718e2bd0d6659e_c2",
+          "text": "Der Bericht führt Finanzierungslücken bei Frauenhäusern, Schulsozialarbeit und kofinanzierten Investitionen auf die Haushaltssperre zurück."
+        }
+      ],
+      "description": "Der Bericht nennt eine Haushaltssperre des Finanzministers im Kabinett Siegmund.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Medienbericht über eine Haushaltssperre des Finanzministers;",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_97718e2bd0d6659e_c1",
+          "document_id": "doc_97718e2bd0d6659e",
+          "document_revision": "d3418ad167fda5fe8a96a7b20c703bf084c77f40f7304551671edcea7dc80d9b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_5832ac096fb4cc92",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+          "text": "Kirchner nannte die Priorisierung von Abschiebungen als Beispiel für die Pläne der Landesregierung."
+        }
+      ],
+      "description": "Kirchner nannte die Priorisierung von Abschiebungen als Beispiel für die Pläne der Landesregierung.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Kirchner bekräftigt die von Siegmund vorgestellten Pläne zur",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_6431cd936d4a0b4c",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_a0f8bcc28b2f66ad_c1",
+          "text": "Die neue AfD-Landesregierung will mehreren Vereinen in Sachsen-Anhalt die finanzielle Unterstützung komplett streichen."
+        }
+      ],
+      "description": "Die neue AfD-Landesregierung will mehreren Vereinen in Sachsen-Anhalt die finanzielle Unterstützung komplett streichen.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Siegmund erklärt, die Landesregierung wolle mehreren Vereine",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_6a5c1378cecac515",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_7bef17fdd739_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_7bef17fdd739_a0f8bcc28b2f66ad_c1",
+          "text": "Kirchner legte besonderes Gewicht auf den geplanten Untersuchungsausschuss zur Corona-Politik."
+        }
+      ],
+      "description": "Kirchner legte besonderes Gewicht auf den geplanten Untersuchungsausschuss zur Corona-Politik.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Kirchner hebt den geplanten Untersuchungsausschuss zur Coron",
+      "evidence": [
+        {
+          "claim_id": "pol_7bef17fdd739_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_75e6906eb5866eb9",
+      "origin": "ai_validated",
+      "policy_id": "pol_7bef17fdd739",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
+          "text": "Siegmund kündigte an, dass Innenminister Büttner verstärkt gegen Antifa-Gruppierungen vorgehen wolle."
+        }
+      ],
+      "description": "Siegmund kündigte an, dass Innenminister Büttner verstärkt gegen Antifa-Gruppierungen vorgehen wolle.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Siegmund kündigt im Landtag an, dass die Landesregierung ver",
+      "evidence": [
+        {
+          "claim_id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_94272f29570ce95e",
+      "origin": "ai_validated",
+      "policy_id": "pol_82b50a308c7a",
+      "previous_status": null,
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_604f547fa64e_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_604f547fa64e_a0f8bcc28b2f66ad_c1",
+          "text": "Kirchner kündigte in diesem Zusammenhang Entschädigungen an; nähere Angaben zu Empfängern oder Umfang enthält der Bericht nicht."
+        }
+      ],
+      "description": "Kirchner kündigte in diesem Zusammenhang Entschädigungen an; nähere Angaben zu Empfängern oder Umfang enthält der Bericht nicht.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Kirchner kündigt Entschädigungen im Zusammenhang mit der Cor",
+      "evidence": [
+        {
+          "claim_id": "pol_604f547fa64e_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9dfb281b7fe888fe",
+      "origin": "ai_validated",
+      "policy_id": "pol_7bef17fdd739",
+      "previous_status": null,
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_449c482fcb37_a0f8bcc28b2f66ad_c1",
+              "document_id": "doc_a0f8bcc28b2f66ad",
+              "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_449c482fcb37_a0f8bcc28b2f66ad_c1",
+          "text": "Siegmund kündigte an, Gendersprache im Verwaltungshandeln zu untersagen."
+        }
+      ],
+      "description": "Siegmund kündigte an, Gendersprache im Verwaltungshandeln zu untersagen.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Siegmund kündigt an, geschlechtergerechte Sprache im Verwalt",
+      "evidence": [
+        {
+          "claim_id": "pol_449c482fcb37_a0f8bcc28b2f66ad_c1",
+          "document_id": "doc_a0f8bcc28b2f66ad",
+          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_aa4c2d31cab12f4d",
+      "origin": "ai_validated",
+      "policy_id": "pol_449c482fcb37",
+      "previous_status": null,
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_0cbf864aaf12da9a_c1",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_0cbf864aaf12da9a_c1",
+          "text": "Laut Bericht kündigte Siegmund in seiner Regierungserklärung Einsparungen und eine Verschlankung von Strukturen an."
+        }
+      ],
+      "description": "Laut Bericht kündigte Siegmund in seiner Regierungserklärung Einsparungen und eine Verschlankung von Strukturen an.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Siegmund kündigt Einsparungen und eine Verschlankung staatli",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_0cbf864aaf12da9a_c1",
+          "document_id": "doc_0cbf864aaf12da9a",
+          "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b44d89c01a619dfc",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+              "document_id": "doc_0cbf864aaf12da9a",
+              "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+          "text": "Der Bericht kündigt eine bevorstehende Abstimmung über einen Antrag der AfD-Fraktion an, der die Landesregierung zur Kündigung von sieben medienrechtlichen Staatsverträgen auffordert."
+        }
+      ],
+      "description": "Der Bericht kündigt eine bevorstehende Abstimmung über einen Antrag der AfD-Fraktion an, der die Landesregierung zur Kündigung von sieben medienrechtlichen Staatsverträgen auffordert.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Antrag der AfD-Fraktion, die Landesregierung zur Kündigung v",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
+          "document_id": "doc_0cbf864aaf12da9a",
+          "document_revision": "0e33c4d20a7f4fcf980201585f455a37943c9e8d22025777662e86e67326b9b0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_d519866b945768f2",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+          "text": "Der Landtag beschloss die Verlängerung des Geschwisterbonus; laut Bericht setzten sich AfD und BSW mit ihrem Antrag durch."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c2",
+              "document_id": "doc_d7266f053ed8d79d",
+              "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_185368bfc403_d7266f053ed8d79d_c2",
+          "text": "Die Regelung wird bis Ende 2028 verlängert."
+        }
+      ],
+      "description": "Der Landtag beschloss die Verlängerung des Geschwisterbonus; laut Bericht setzten sich AfD und BSW mit ihrem Antrag durch.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Antrag von AfD und BSW zur Verlängerung des Geschwisterbonus",
+      "evidence": [
+        {
+          "claim_id": "pol_185368bfc403_d7266f053ed8d79d_c1",
+          "document_id": "doc_d7266f053ed8d79d",
+          "document_revision": "457a9d6d0e452d775b265bd8db2b49eed2304794bb5faa477ad0b789f5c3e384",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_da2d4dfe1b98d217",
+      "origin": "ai_validated",
+      "policy_id": "pol_185368bfc403",
+      "previous_status": null,
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "adopted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_df71ed4925a5e3f9_c1",
+              "document_id": "doc_df71ed4925a5e3f9",
+              "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_df71ed4925a5e3f9_c1",
+          "text": "Der Interviewte verweist auf die Kündigung der Medienstaatsverträge, ohne den Verfahrensschritt näher zu erläutern."
+        }
+      ],
+      "description": "Der Interviewte verweist auf die Kündigung der Medienstaatsverträge, ohne den Verfahrensschritt näher zu erläutern.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Im Interview wird die Kündigung der Medienstaatsverträge im ",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_df71ed4925a5e3f9_c1",
+          "document_id": "doc_df71ed4925a5e3f9",
+          "document_revision": "0d0ddccb513b8b0c9b670eb5de98a5f4c84f908e3795d109a91e2f7586776013",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_fb0d7d68c7652365",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_6b46b17ed59638d8_c1",
+          "text": "Der Bericht bezeichnet die Kündigung der Medienstaatsverträge als von der AfD angestrebt."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_6b46b17ed59638d8_c2",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_6b46b17ed59638d8_c2",
+          "text": "Der Landtag soll sich am folgenden Sitzungstag unter anderem mit der Kündigung der Rundfunkstaatsverträge beschäftigen."
+        }
+      ],
+      "description": "Der Bericht bezeichnet die Kündigung der Medienstaatsverträge als von der AfD angestrebt.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Die AfD strebt die Kündigung der Medienstaatsverträge an; ei",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_26f87e5d2b5f2ab5",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_a58ec56fd903_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_6b46b17ed59638d8_c1",
+          "text": "Der Bericht schreibt der AfD Pläne zur Abschaffung der Mittelbehörden und zur Vereinfachung von Verwaltungsabläufen zu."
+        }
+      ],
+      "description": "Der Bericht schreibt der AfD Pläne zur Abschaffung der Mittelbehörden und zur Vereinfachung von Verwaltungsabläufen zu.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, die Mittelbehörden abzuschaffen und Verwaltungs",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_8ead701af91da143",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_6b46b17ed59638d8_c1",
+          "text": "Der AfD-Abgeordnete Christian Ulrich Hecht sagte, die AfD werde bei Fördergeldern andere Prioritäten setzen."
+        }
+      ],
+      "description": "Der AfD-Abgeordnete Christian Ulrich Hecht sagte, die AfD werde bei Fördergeldern andere Prioritäten setzen.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, bei der Vergabe von Fördergeldern an Vereine an",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_cfaa89fb5c9f7858",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_fd0c920470dd_6b46b17ed59638d8_c1",
+              "document_id": "doc_6b46b17ed59638d8",
+              "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_fd0c920470dd_6b46b17ed59638d8_c1",
+          "text": "Der Bericht sagt, AfD und BSW wollten die Betreuung in Kita, Hort und Krippe ab 2029 kostenfrei machen."
+        }
+      ],
+      "description": "Der Bericht sagt, AfD und BSW wollten die Betreuung in Kita, Hort und Krippe ab 2029 kostenfrei machen.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "AfD und BSW wollen die Betreuung in Kita, Hort und Krippe ab",
+      "evidence": [
+        {
+          "claim_id": "pol_fd0c920470dd_6b46b17ed59638d8_c1",
+          "document_id": "doc_6b46b17ed59638d8",
+          "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_fcca0967c3511b47",
+      "origin": "ai_validated",
+      "policy_id": "pol_fd0c920470dd",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-16T02:11:56Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",

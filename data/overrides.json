@@ -152,6 +152,15 @@
       "record_id": "pol_10a0f00dff23",
       "target_id": "pol_5293ff44eca9",
       "timestamp": "2026-12-14T16:21:03Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen den Umgang mit der Corona-Politik in Sachsen-Anhalt: ihre politische Aufarbeitung und angekündigte Entschädigungen.",
+      "record_id": "pol_604f547fa64e",
+      "target_id": "pol_7bef17fdd739",
+      "timestamp": "2026-12-16T02:11:56Z"
     }
   ],
   "schema_version": 1

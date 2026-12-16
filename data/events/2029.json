@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_6035e2d180e7b974_c1",
+              "document_id": "doc_6035e2d180e7b974",
+              "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_6035e2d180e7b974_c1",
+          "text": "Die Landesregierung will sich für die Kündigung der Rundfunkstaatsverträge ein Jahr länger Zeit nehmen; Siegmund nannte den 31. Dezember 2029 als mögliches Kündigungsdatum."
+        }
+      ],
+      "description": "Die Landesregierung will sich für die Kündigung der Rundfunkstaatsverträge ein Jahr länger Zeit nehmen; Siegmund nannte den 31. Dezember 2029 als mögliches Kündigungsdatum.",
+      "event_date": "2029-12-31",
+      "event_date_precision": "day",
+      "event_type": "Kündigung der Rundfunkstaatsverträge soll ein Jahr später er",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_6035e2d180e7b974_c1",
+          "document_id": "doc_6035e2d180e7b974",
+          "document_revision": "91b404f37d8a94fe2f560f6ff26086e59b5bc3b7beb10f332fb32d5b2770c631",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_321c09eb42d25ede",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    }
+  ],
+  "schema_version": 1
+}

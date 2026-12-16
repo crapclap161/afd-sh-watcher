@@ -350,6 +350,132 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/video/mdr-videos/c/video-1699744.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_0cbf864aaf12da9a",
+      "id": "rev_c2bd98550699",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "Die Angaben zum Stand der Vorhaben stammen aus einem Medienbericht; insbesondere die bereits eingeleiteten Schritte zur Kündigung sind im Dokument als Aussage Siegmunds wiedergegeben und nicht unabhängig bestätigt."
+      ],
+      "source_id": "tagesschau_innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_0fb6c89cdbd3669b",
+      "id": "rev_883670d904f7",
+      "published_date": "2026-12-14",
+      "reasons": [
+        "Der Verfahrensstand und die geplante Abstimmung werden ausschließlich in einem Medienbericht beschrieben."
+      ],
+      "source_id": "tagesschau_innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_1a0a6f2aaed7a897",
+      "id": "rev_813317f28e22",
+      "published_date": "2026-12-14",
+      "reasons": [
+        "Der Verfahrensstand wird ausschließlich in einem Medienbericht wiedergegeben und ist nicht amtlich verifiziert."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/regierungserklaerung-siegmund-medienstaatsvertraege,live-ticker-272.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_400389366ee3c514",
+      "id": "rev_c7ff054e7db9",
+      "published_date": "2026-12-14",
+      "reasons": [
+        "policy:out_of_order_event"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/news-afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_6035e2d180e7b974",
+      "id": "rev_a61165698218",
+      "published_date": "2026-12-12",
+      "reasons": [
+        "Die Umsetzung beziehungsweise Planung der Vorhaben ist jeweils durch einen Medienbericht belegt, aber im Dokument nicht durch eine amtliche Primärquelle bestätigt.",
+        "policy:out_of_order_event"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_6b46b17ed59638d8",
+      "id": "rev_de7be9e5e62b",
+      "published_date": "2026-12-16",
+      "reasons": [
+        "Die Haushaltssperre und die Einstellungsstopps werden im Medienbericht nicht anhand einer amtlichen Quelle belegt; die Einstellungsstopps werden als Vorwurf eines Grünen-Abgeordneten wiedergegeben.",
+        "policy:status_stage_mismatch"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-kita-sparkurs,live-ticker-landtagssitzung-100.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_97718e2bd0d6659e",
+      "id": "rev_b63ae3d11c1d",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "Die Haushaltssperre und ihr Umsetzungsstand sind nur durch einen Medienbericht belegt; daher wird sie als laufend geführt.",
+        "Unklar bleibt, ob die Stabsstelle für Großansiedlungen neu eingerichtet oder eine frühere Stelle wieder eingerichtet beziehungsweise fortgeführt werden soll.",
+        "policy:ambiguous:Der Bericht klärt nicht, ob die angekündigte Stabsstelle neu"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/regierungserklaerung-siegmund,analyse-290.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_a0f8bcc28b2f66ad",
+      "id": "rev_646aacb21171",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-102.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_c6b870540d82af7a",
+      "id": "rev_891e5da87926",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/zukunft-oeffentlich-rechtlicher-rundfunk-kuendigung-bsw-afd,antrag-landtag-abstimmung-100.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_d7266f053ed8d79d",
+      "id": "rev_95ec9db4fbd4",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "policy:out_of_order_event"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/kita-beitrag-landtag-gesetz-verlaengert-ende-2028,kinderfoerdergesetz-100.html"
+    },
+    {
+      "created_at": "2026-12-16T02:11:56Z",
+      "document_id": "doc_df71ed4925a5e3f9",
+      "id": "rev_2660c813baa8",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "Bei der Kündigung der Medienstaatsverträge bleibt der konkrete Verfahrensschritt unklar; die Erwähnung ist knapp und qualifiziert.",
+        "Die Angaben zu Haushaltssperre und Kürzung der NGO-Finanzierung beruhen auf der Einschätzung eines interviewten Politikwissenschaftlers und sind im Dokument nicht unabhängig bestätigt."
+      ],
+      "source_id": "tagesschau_innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html"
     }
   ],
   "schema_version": 1
