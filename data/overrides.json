@@ -161,6 +161,42 @@
       "record_id": "pol_604f547fa64e",
       "target_id": "pol_7bef17fdd739",
       "timestamp": "2026-12-16T02:11:56Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen finanzielle Entlastungen bei den Kosten der Kinderbetreuung.",
+      "record_id": "pol_fd0c920470dd",
+      "target_id": "pol_185368bfc403",
+      "timestamp": "2026-12-17T13:16:33Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben richten sich auf politische beziehungsweise ideologische Inhalte und die Meinungsäußerung im Unterricht.",
+      "record_id": "pol_df1dd5f61bf2",
+      "target_id": "pol_1daa6a261810",
+      "timestamp": "2026-12-17T13:16:33Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Die Ressortneuordnung und die Einrichtung einer Stabsstelle betreffen die organisatorische Struktur der Landesverwaltung.",
+      "record_id": "pol_9006ee4c1524",
+      "target_id": "pol_a58ec56fd903",
+      "timestamp": "2026-12-17T13:16:33Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Einträge betreffen die Personalstärke der Landespolizei; einer umfasst zusätzlich Lehrkräfte.",
+      "record_id": "pol_667666de9b00",
+      "target_id": "pol_a46b4c245059",
+      "timestamp": "2026-12-17T13:16:33Z"
     }
   ],
   "schema_version": 1

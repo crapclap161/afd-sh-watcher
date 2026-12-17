@@ -476,6 +476,129 @@
       ],
       "source_id": "tagesschau_innenpolitik",
       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_0aade89bb6d5c1ba",
+      "id": "rev_ff45d718102e",
+      "published_date": "2026-12-16",
+      "reasons": [
+        "Das Dokument nennt nicht ausdrücklich Sachsen-Anhalt oder die Ebene der AfD-Regierung.",
+        "policy:government_level_missing"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/video/mdr-videos/c/video-1702548.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_0cbf864aaf12da9a",
+      "id": "rev_1e9fee43ac73",
+      "published_date": "2026-12-15",
+      "reasons": [
+        "Die bereits eingeleiteten Kündigungsschritte werden im Dokument nur als Aussage Siegmunds wiedergegeben und nicht unabhängig bestätigt."
+      ],
+      "source_id": "tagesschau_innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_204bc2d5c6870959",
+      "id": "rev_1dea298e874d",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Die bereits angelaufene Haushaltssperre wird nur in einem Medienbericht beschrieben; ihr Vollzug ist damit nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/regierungserklaerung-siegmund-afd-ministerpraesident,analyse-290.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_316f3d3a139fee7e",
+      "id": "rev_404832c422a5",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Die konkrete Reichweite und ein formeller Umsetzungsstand der angekündigten Kürzungen sind im Medienbericht nicht näher belegt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/stendal/stendal/veranstaltungen-toleranz-rassismus-antisemitismus,denken-ohne-gelaender-kultur-news-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_378595b327d40466",
+      "id": "rev_746bc684839c",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Der Beschlussstatus wird nur durch einen Medienbericht belegt; eine amtliche Primärquelle ist im Dokument nicht enthalten."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/rundfunkstaatsvertrag-kuendigung-kulturfoerderung-mittwoch,live-ticker-landtagssitzung-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_3b0899b3dd05710d",
+      "id": "rev_fffc3b5bdf91",
+      "published_date": "2026-12-16",
+      "reasons": [
+        "Die Absicht wird in einem Medienbericht wiedergegeben und ist durch das bereitgestellte Dokument nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/video/mdr-videos/c/video-1702546.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_6dd82de7563e8ab3",
+      "id": "rev_1558f91f3776",
+      "published_date": "2026-12-16",
+      "reasons": [
+        "Der Beschluss zum Antrag und der berichtete Kürzungswunsch werden nur in einem Medienbericht wiedergegeben; eine Primärquelle liegt nicht vor.",
+        "Zum Kürzungswunsch für kirchliche Staatsleistungen nennt der Bericht weder Ausgestaltung noch ein formelles Verfahren."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/rundfunkstaatsvertrag-kuendigung-kulturfoerderung-mittwoch-debatte,live-ticker-landtagssitzung-108.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_80bba9c1bb517576",
+      "id": "rev_40b5f99e5ad8",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Die AfD-Pläne werden nur als Kritik des französischen Regionspräsidenten wiedergegeben; eine konkrete Ankündigung oder Ausgestaltung durch die AfD ist im Dokument nicht belegt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-regierung-regionalpartnerschaft,partnerschaft-frankreich-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_a9d6cd0a23f1947a",
+      "id": "rev_41ba7ac9ff2a",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Die Einbringung wird im Medienbericht behauptet; ein eigenständiger Nachweis der Drucksache ist im Dokument nicht enthalten."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/afd-rundfunkstaatsvertrag-kuendigung-audio-kultur-news-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_ba195f6ad40858a9",
+      "id": "rev_944ea691c71d",
+      "published_date": "2026-12-16",
+      "reasons": [
+        "Medienbericht: Der angenommene Antrag ist belegt, nicht aber der tatsächliche Vollzug der Kündigung oder weiterer Maßnahmen."
+      ],
+      "source_id": "tagesschau_innenpolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+    },
+    {
+      "created_at": "2026-12-17T13:16:33Z",
+      "document_id": "doc_cf831f3d235d9111",
+      "id": "rev_ae0eadc29ea6",
+      "published_date": "2026-12-16",
+      "reasons": [
+        "Die Aussage zu Einstellungsstopps stammt aus einer Kritik des Grünen-Politikers Olaf Meister; eine konkrete Umsetzung durch die Landesregierung ist im Dokument nicht unabhängig belegt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-kita-sparkurs,live-ticker-landtagssitzung-104.html"
     }
   ],
   "schema_version": 1
