@@ -197,6 +197,33 @@
       "record_id": "pol_667666de9b00",
       "target_id": "pol_a46b4c245059",
       "timestamp": "2026-12-17T13:16:33Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Sonderklassen und der Abbau von Inklusion betreffen beide die gemeinsame beziehungsweise getrennte Beschulung.",
+      "record_id": "pol_b11e2bd49490",
+      "target_id": "pol_1d87d5b5a41a",
+      "timestamp": "2026-12-18T05:47:26Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Beide Vorhaben betreffen die Kürzung oder Beendigung öffentlicher Fördermittel für Organisationen.",
+      "record_id": "pol_e639ccf359bd",
+      "target_id": "pol_5293ff44eca9",
+      "timestamp": "2026-12-18T05:47:26Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Aufnahmestopps und eine Koordinierungsstelle für Remigration sind Maßnahmen derselben migrationspolitischen Ausrichtung.",
+      "record_id": "pol_579baa449758",
+      "target_id": "pol_933a048f3562",
+      "timestamp": "2026-12-18T05:47:26Z"
     }
   ],
   "schema_version": 1

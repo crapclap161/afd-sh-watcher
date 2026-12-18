@@ -219,6 +219,19 @@
           ],
           "name": "AfD in Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1d87d5b5a41a_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -226,9 +239,11 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_6c6822e16bdfa5a7"
+        "ev_3bbc76ec64f67e47",
+        "ev_6c6822e16bdfa5a7",
+        "ev_8293c48cc5d1ab3e"
       ],
-      "first_event_date": "2026-12-17",
+      "first_event_date": "2026-12-16",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_1d87d5b5a41a",
@@ -247,8 +262,8 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Die AfD fordert in ihrem Regierungsprogramm, Kinder von Flüchtlingen und Asylbewerbern in Sonderklassen unterrichten zu lassen.",
-      "title": "Sonderklassen für Kinder von Geflüchteten und Asylbewerbern",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "title": "Inklusion und getrennte Beschulung",
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -303,6 +318,19 @@
           ],
           "name": "AfD in Sachsen-Anhalt",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1daa6a261810_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -343,7 +371,8 @@
         "ev_ea2ac317e56a2cda",
         "ev_ef6f0ea245e2df6f",
         "ev_fb9b650884af9547",
-        "ev_fdc9cf07f8a75e76"
+        "ev_fdc9cf07f8a75e76",
+        "ev_82281d609c0e4821"
       ],
       "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
@@ -365,7 +394,59 @@
       "schema_version": 1,
       "short_description": "Der Beitrag berichtet, dass die AfD in ihrem Regierungsprogramm ein Ende aus ihrer Sicht ideologischer Bildungsinhalte fordert.",
       "title": "Schulunterricht: Ideologische Inhalte und Neutralität",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "updated_at": "2026-12-18T05:47:26Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_3429b88520af_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_3429b88520af_355f276cc5795216_c2",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-18T05:47:26Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_b2d3406f37d5867e"
+      ],
+      "first_event_date": "2026-12-16",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_3429b88520af",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-16",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_3429b88520af_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Siegmund kündigte 20 Prozent mehr Studienplätze in Human- und Zahnmedizin an.",
+      "title": "Ausbau der Medizin-Studienplätze und Landarztquote",
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -493,19 +574,20 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
-        "ev_aa4c2d31cab12f4d"
+        "ev_aa4c2d31cab12f4d",
+        "ev_2cdcb8d0a02d88ef"
       ],
       "first_event_date": "2026-12-15",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_449c482fcb37",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-15",
+      "last_event_date": "2026-12-16",
       "latest_evidence": [
         {
-          "claim_id": "pol_449c482fcb37_a0f8bcc28b2f66ad_c1",
-          "document_id": "doc_a0f8bcc28b2f66ad",
-          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "claim_id": "pol_449c482fcb37_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
           "locator": null,
           "support": "attributed"
         }
@@ -515,7 +597,124 @@
       "schema_version": 1,
       "short_description": "Siegmund kündigte an, Gendersprache im Verwaltungshandeln zu untersagen.",
       "title": "Verbot geschlechtergerechter Sprache in der Landesverwaltung",
-      "updated_at": "2026-12-16T02:11:56Z"
+      "updated_at": "2026-12-18T05:47:26Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c1",
+              "document_id": "doc_bb6b1b9da22223bd",
+              "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c2",
+              "document_id": "doc_bb6b1b9da22223bd",
+              "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Landesregierung Sachsen-Anhalt",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c1",
+              "document_id": "doc_bb6b1b9da22223bd",
+              "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c2",
+              "document_id": "doc_bb6b1b9da22223bd",
+              "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Waffenbehörden Sachsen-Anhalts",
+          "role": "implementer"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-18T05:47:26Z",
+      "current_stage": "implementing",
+      "current_status": "in_progress",
+      "event_ids": [
+        "ev_4a5cea38c607e826"
+      ],
+      "first_event_date": "2026-12-17",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_453f474fa7ee",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-17",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c1",
+          "document_id": "doc_bb6b1b9da22223bd",
+          "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Die neue Landesregierung hält bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie fest.",
+      "title": "Waffenrechtliche Überprüfung und Entziehung von Erlaubnissen bei AfD-Mitgliedern",
+      "updated_at": "2026-12-18T05:47:26Z"
+    },
+    {
+      "actors": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_49e3e8d3ef5c_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ulrich Siegmund",
+          "role": "initiator"
+        }
+      ],
+      "category": null,
+      "created_at": "2026-12-18T05:47:26Z",
+      "current_stage": "announced",
+      "current_status": "planned",
+      "event_ids": [
+        "ev_46ba1bd7dc930b7c"
+      ],
+      "first_event_date": "2026-12-16",
+      "geography": "Sachsen-Anhalt",
+      "government_level": "state",
+      "id": "pol_49e3e8d3ef5c",
+      "instrument": "administrative_measure",
+      "last_event_date": "2026-12-16",
+      "latest_evidence": [
+        {
+          "claim_id": "pol_49e3e8d3ef5c_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "procedure_ids": [],
+      "related_policy_ids": [],
+      "schema_version": 1,
+      "short_description": "Siegmund kündigte eine zentrale Anlaufstelle für Firmen an, die bürokratische Hürden abbauen soll.",
+      "title": "Zentrale Anlaufstelle für Unternehmen",
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -688,25 +887,26 @@
       "current_stage": "announced",
       "current_status": "planned",
       "event_ids": [
+        "ev_1878c2bf69832fec",
         "ev_2b4c5ea8279fe6dc",
         "ev_5c5b5caba9e34bae",
+        "ev_6a5c1378cecac515",
         "ev_779fca054748fc4b",
+        "ev_787a89fa555657ff",
+        "ev_99af94a97d314a67",
         "ev_9fdf13f10ebc8819",
+        "ev_a8c3205b832abd5e",
         "ev_ac6f508e5b6d7558",
         "ev_b11fcd17d33f661a",
         "ev_b2702442c4cc5ba0",
         "ev_b5713a75922e9999",
         "ev_b9f180eb5beef92a",
+        "ev_cfaa89fb5c9f7858",
+        "ev_d9d650d7163c882b",
         "ev_dc437b1707a6604c",
         "ev_e6ff4cc5fdb1462c",
-        "ev_e90772821ac443c8",
-        "ev_cfaa89fb5c9f7858",
-        "ev_6a5c1378cecac515",
-        "ev_99af94a97d314a67",
-        "ev_787a89fa555657ff",
-        "ev_a8c3205b832abd5e",
-        "ev_d9d650d7163c882b",
-        "ev_1878c2bf69832fec"
+        "ev_e7abdd62f7ee1132",
+        "ev_e90772821ac443c8"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
@@ -727,60 +927,8 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Laut Bericht sollen Vereine und Stiftungen weniger oder gar kein Geld mehr erhalten.",
-      "title": "Förderpolitik: Kulturförderung und Mittel für Vereine",
-      "updated_at": "2026-12-17T13:16:33Z"
-    },
-    {
-      "actors": [
-        {
-          "evidence": [
-            {
-              "claim_id": "pol_579baa449758_204bc2d5c6870959_c1",
-              "document_id": "doc_204bc2d5c6870959",
-              "document_revision": "2926dff9707c70c2734b103a94f5806b7241dc77710847015792453a2edebab9",
-              "locator": null,
-              "support": "attributed"
-            },
-            {
-              "claim_id": "pol_579baa449758_204bc2d5c6870959_c2",
-              "document_id": "doc_204bc2d5c6870959",
-              "document_revision": "2926dff9707c70c2734b103a94f5806b7241dc77710847015792453a2edebab9",
-              "locator": null,
-              "support": "attributed"
-            }
-          ],
-          "name": "Ulrich Siegmund",
-          "role": "initiator"
-        }
-      ],
-      "category": null,
-      "created_at": "2026-12-17T13:16:33Z",
-      "current_stage": "announced",
-      "current_status": "planned",
-      "event_ids": [
-        "ev_3e668f52636d151d"
-      ],
-      "first_event_date": "2026-12-17",
-      "geography": "Sachsen-Anhalt",
-      "government_level": "state",
-      "id": "pol_579baa449758",
-      "instrument": "administrative_measure",
-      "last_event_date": "2026-12-17",
-      "latest_evidence": [
-        {
-          "claim_id": "pol_579baa449758_204bc2d5c6870959_c1",
-          "document_id": "doc_204bc2d5c6870959",
-          "document_revision": "2926dff9707c70c2734b103a94f5806b7241dc77710847015792453a2edebab9",
-          "locator": null,
-          "support": "attributed"
-        }
-      ],
-      "procedure_ids": [],
-      "related_policy_ids": [],
-      "schema_version": 1,
-      "short_description": "Siegmund kündigte eine Koordinierungsstelle für Remigration in der Staatskanzlei an.",
-      "title": "Koordinierungsstelle Remigration in der Staatskanzlei",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "title": "Förderpolitik: Zuschüsse für Vereine und Stiftungen",
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -824,9 +972,10 @@
       "current_status": "planned",
       "event_ids": [
         "ev_9c40ca0707fb449e",
-        "ev_086fc882b3f6c094"
+        "ev_086fc882b3f6c094",
+        "ev_69ecd926178b8baf"
       ],
-      "first_event_date": "2026-12-17",
+      "first_event_date": "2026-12-16",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_660f8d6e9d6e",
@@ -846,7 +995,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht beschreibt als AfD-Vorhaben, Eltern häuslichen Unterricht mit halbjährlichen Prüfungen zu ermöglichen.",
       "title": "Lockerung der Schulpflicht durch häuslichen Unterricht",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -1089,7 +1238,8 @@
         "ev_216e4dc49572d5a9",
         "ev_5ba0723615338b35",
         "ev_f57b4a8759126cee",
-        "ev_c3870a42ad1f0f17"
+        "ev_c3870a42ad1f0f17",
+        "ev_857e7af1decb8cfd"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
@@ -1111,7 +1261,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht schreibt dem AfD-Programm die Forderung zu, die Ausgaben in allen Ministerien um mindestens zehn Prozent zu kürzen.",
       "title": "Landeshaushalt: Kürzungen und Ausgabensperren",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -1164,19 +1314,20 @@
         "ev_75e6906eb5866eb9",
         "ev_9dfb281b7fe888fe",
         "ev_aa29b93c769d4b08",
-        "ev_f5843f7ddb6439b8"
+        "ev_f5843f7ddb6439b8",
+        "ev_e431e33ff272a8e6"
       ],
       "first_event_date": "2026-12-11",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_7bef17fdd739",
       "instrument": "motion",
-      "last_event_date": "2026-12-15",
+      "last_event_date": "2026-12-16",
       "latest_evidence": [
         {
-          "claim_id": "pol_604f547fa64e_a0f8bcc28b2f66ad_c1",
-          "document_id": "doc_a0f8bcc28b2f66ad",
-          "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
+          "claim_id": "pol_7bef17fdd739_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
           "locator": null,
           "support": "attributed"
         }
@@ -1186,7 +1337,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht gibt die Planung eines Corona-Untersuchungsausschusses für Januar oder Februar wieder.",
       "title": "Corona-Politik: Untersuchung und Entschädigungen",
-      "updated_at": "2026-12-16T02:11:56Z"
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -1363,39 +1514,42 @@
         "ev_0a4182ad629ddc8d",
         "ev_12b39950867f6f60",
         "ev_1aecdd9594f7c522",
+        "ev_263ac5288b9194c9",
         "ev_268122b5c21db361",
+        "ev_2681e0726ae8526c",
+        "ev_2714a07fe809315a",
+        "ev_3e668f52636d151d",
         "ev_3f017de3fbbe6bd6",
+        "ev_42bcc508a3567a3b",
+        "ev_4ae8fc575ca69928",
+        "ev_4eeaa1e71e52eb80",
+        "ev_552406617528627f",
+        "ev_6431cd936d4a0b4c",
         "ev_6623860c437b8c48",
         "ev_6eb9a692360730dc",
+        "ev_715ad1f9659b44a2",
+        "ev_7759196b88b112a5",
+        "ev_814b2415170a0fc6",
         "ev_8e362abcf1a28b95",
         "ev_bfe61035fd73a191",
+        "ev_c913b155fe8f823a",
+        "ev_ca7593971e0d93eb",
         "ev_d327ce9af2f62f87",
         "ev_d62b87a4b726182a",
-        "ev_ffdecdf8726edf7f",
         "ev_fbbbdd54af412c8b",
-        "ev_552406617528627f",
-        "ev_715ad1f9659b44a2",
-        "ev_c913b155fe8f823a",
-        "ev_7759196b88b112a5",
-        "ev_2714a07fe809315a",
-        "ev_2681e0726ae8526c",
-        "ev_263ac5288b9194c9",
-        "ev_6431cd936d4a0b4c",
-        "ev_4eeaa1e71e52eb80",
-        "ev_4ae8fc575ca69928",
-        "ev_ca7593971e0d93eb"
+        "ev_ffdecdf8726edf7f"
       ],
       "first_event_date": "2026-12-06",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_933a048f3562",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-15",
+      "last_event_date": "2026-12-17",
       "latest_evidence": [
         {
-          "claim_id": "pol_933a048f3562_0cbf864aaf12da9a_c1",
-          "document_id": "doc_0cbf864aaf12da9a",
-          "document_revision": "7cec4f8be7f5d98762c146112cedb190499cef05c314b3898a3db35aab5d0331",
+          "claim_id": "pol_579baa449758_204bc2d5c6870959_c1",
+          "document_id": "doc_204bc2d5c6870959",
+          "document_revision": "2926dff9707c70c2734b103a94f5806b7241dc77710847015792453a2edebab9",
           "locator": null,
           "support": "attributed"
         }
@@ -1404,8 +1558,8 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Der Artikel nennt generelle Aufnahmestopps als migrationspolitische Forderung im AfD-Regierungsprogramm für Sachsen-Anhalt.",
-      "title": "Asyl- und Migrationspolitik: Aufnahme, Abschiebung und Leistungen",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "title": "Migrationspolitik: Aufnahme und Remigration",
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -1636,6 +1790,32 @@
           ],
           "name": "Olaf Meister (Grüne)",
           "role": "opponent"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a46b4c245059_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Martin Reichardt",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a46b4c245059_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Matthias Büttner",
+          "role": "implementer"
         }
       ],
       "category": null,
@@ -1645,7 +1825,8 @@
       "event_ids": [
         "ev_827d1774642ea4d2",
         "ev_adf21358d39c0df1",
-        "ev_e81fd026663ee64a"
+        "ev_e81fd026663ee64a",
+        "ev_ad397867867ebb1e"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
@@ -1667,7 +1848,7 @@
       "schema_version": 1,
       "short_description": "Das AfD-Programm sieht vor, die Landespolizei auf mindestens 7.500 Vollzugsbeamte anwachsen zu lassen.",
       "title": "Personalplanung bei Polizei und Lehrkräften",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -1903,7 +2084,8 @@
         "ev_d57c009b47d16014",
         "ev_df06633fef2415f7",
         "ev_e23f3f9fdebda6e7",
-        "ev_f83e1c506279d92d"
+        "ev_f83e1c506279d92d",
+        "ev_e03a07b70a004de8"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
@@ -1925,7 +2107,7 @@
       "schema_version": 1,
       "short_description": "Ulrich Siegmund berichtete, das Kabinett habe beschlossen, ein Ministerium einzusparen und die Ressorts neu zuzuschneiden.",
       "title": "Verwaltung und Ressortzuschnitt",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [
@@ -2718,7 +2900,8 @@
         "ev_5f8ce103ec0e9725",
         "ev_74c8c1247c13ddcf",
         "ev_805d75a4f73c01ab",
-        "ev_2287ece697b7cfb1"
+        "ev_2287ece697b7cfb1",
+        "ev_cdfd1567d9af0d5a"
       ],
       "first_event_date": "2026-12-07",
       "geography": "Sachsen-Anhalt",
@@ -2742,7 +2925,7 @@
       "schema_version": 1,
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
-      "updated_at": "2026-12-17T13:16:33Z"
+      "updated_at": "2026-12-18T05:47:26Z"
     },
     {
       "actors": [

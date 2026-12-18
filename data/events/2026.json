@@ -10571,6 +10571,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_449c482fcb37_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_449c482fcb37_355f276cc5795216_c1",
+          "text": "Siegmund führte ein Verbot des Genderns in der Verwaltung als weiteres Ziel an."
+        }
+      ],
+      "description": "Siegmund führte ein Verbot des Genderns in der Verwaltung als weiteres Ziel an.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Verbot des Genderns in der Verwaltung als Ziel angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_449c482fcb37_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_2cdcb8d0a02d88ef",
+      "origin": "ai_validated",
+      "policy_id": "pol_449c482fcb37",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_e36eb968810d_3b0899b3dd05710d_c1",
               "document_id": "doc_3b0899b3dd05710d",
               "document_revision": "c9ff4a01377b0304c675cf9ae8940f670fad99a556dfc99d466a98796c1566bd",
@@ -10603,6 +10649,144 @@
       "resulting_status": "in_progress",
       "schema_version": 1,
       "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1d87d5b5a41a_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1d87d5b5a41a_355f276cc5795216_c1",
+          "text": "Die AfD hatte in ihrem Wahlprogramm angekündigt, separate Klassen für geflüchtete Kinder einzurichten."
+        }
+      ],
+      "description": "Die AfD hatte in ihrem Wahlprogramm angekündigt, separate Klassen für geflüchtete Kinder einzurichten.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Im Wahlprogramm angekündigte Einrichtung separater Klassen f",
+      "evidence": [
+        {
+          "claim_id": "pol_1d87d5b5a41a_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_3bbc76ec64f67e47",
+      "origin": "ai_validated",
+      "policy_id": "pol_1d87d5b5a41a",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_579baa449758_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_579baa449758_355f276cc5795216_c1",
+          "text": "Siegmund kündigte an, dass es künftig eine Koordinierungsstelle Remigration in der Staatskanzlei geben solle."
+        }
+      ],
+      "description": "Siegmund kündigte an, dass es künftig eine Koordinierungsstelle Remigration in der Staatskanzlei geben solle.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Einrichtung einer Koordinierungsstelle Remigration in der St",
+      "evidence": [
+        {
+          "claim_id": "pol_579baa449758_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_42bcc508a3567a3b",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_49e3e8d3ef5c_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_49e3e8d3ef5c_355f276cc5795216_c1",
+          "text": "Siegmund kündigte eine zentrale Anlaufstelle für Firmen an, die bürokratische Hürden abbauen soll."
+        }
+      ],
+      "description": "Siegmund kündigte eine zentrale Anlaufstelle für Firmen an, die bürokratische Hürden abbauen soll.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Einrichtung einer zentralen Anlaufstelle für Firmen zum Abba",
+      "evidence": [
+        {
+          "claim_id": "pol_49e3e8d3ef5c_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_46ba1bd7dc930b7c",
+      "origin": "ai_validated",
+      "policy_id": "pol_49e3e8d3ef5c",
+      "previous_status": null,
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -10735,6 +10919,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_660f8d6e9d6e_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_660f8d6e9d6e_355f276cc5795216_c1",
+          "text": "Die AfD hatte in ihrem Wahlprogramm angekündigt, die Schulpflicht durch eine Bildungspflicht ersetzen zu wollen."
+        }
+      ],
+      "description": "Die AfD hatte in ihrem Wahlprogramm angekündigt, die Schulpflicht durch eine Bildungspflicht ersetzen zu wollen.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Im Wahlprogramm angekündigte Ersetzung der Schulpflicht durc",
+      "evidence": [
+        {
+          "claim_id": "pol_660f8d6e9d6e_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_69ecd926178b8baf",
+      "origin": "ai_validated",
+      "policy_id": "pol_660f8d6e9d6e",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_e36eb968810d_113001675e7b3f38_c1",
               "document_id": "doc_113001675e7b3f38",
               "document_revision": "3412f9f437d4223cdbfc3a711ad1ed62b93ac8ba83bf384e41ecadbce9fb0acd",
@@ -10839,6 +11069,197 @@
       "resulting_status": "in_progress",
       "schema_version": 1,
       "stage": "adopted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_355f276cc5795216_c1",
+          "text": "Siegmund kündigte als nächsten Schritt die Einführung einer flächendeckenden Arbeitspflicht für Asylbewerber an."
+        }
+      ],
+      "description": "Siegmund kündigte als nächsten Schritt die Einführung einer flächendeckenden Arbeitspflicht für Asylbewerber an.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Flächendeckende Arbeitspflicht für Asylbewerber angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_814b2415170a0fc6",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1daa6a261810_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_1daa6a261810_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1daa6a261810_355f276cc5795216_c1",
+          "text": "Siegmund kündigte eine Überprüfung der Lehrpläne und erste Korrekturen zum kommenden Schuljahr an; als Beispiel nannte er eine Stärkung der Naturwissenschaften."
+        }
+      ],
+      "description": "Siegmund kündigte eine Überprüfung der Lehrpläne und erste Korrekturen zum kommenden Schuljahr an; als Beispiel nannte er eine Stärkung der Naturwissenschaften.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Überprüfung der Lehrpläne und erste Änderungen zum kommenden",
+      "evidence": [
+        {
+          "claim_id": "pol_1daa6a261810_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_82281d609c0e4821",
+      "origin": "ai_validated",
+      "policy_id": "pol_1daa6a261810",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_b11e2bd49490_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_b11e2bd49490_355f276cc5795216_c1",
+          "text": "Die AfD hatte laut Dokument in ihrem Wahlprogramm angekündigt, die Inklusion von Kindern mit Behinderung abzubauen."
+        }
+      ],
+      "description": "Die AfD hatte laut Dokument in ihrem Wahlprogramm angekündigt, die Inklusion von Kindern mit Behinderung abzubauen.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Im Wahlprogramm angekündigter Abbau der Inklusion von Kinder",
+      "evidence": [
+        {
+          "claim_id": "pol_b11e2bd49490_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_8293c48cc5d1ab3e",
+      "origin": "ai_validated",
+      "policy_id": "pol_1d87d5b5a41a",
+      "previous_status": null,
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_355f276cc5795216_c1",
+          "text": "Der neue Finanzminister Peter Kurth verhängte die Haushaltssperre als eine der ersten Amtshandlungen der neuen Regierung."
+        }
+      ],
+      "description": "Der neue Finanzminister Peter Kurth verhängte die Haushaltssperre als eine der ersten Amtshandlungen der neuen Regierung.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Haushaltssperre durch den Finanzminister als eine der ersten",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_857e7af1decb8cfd",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -10965,6 +11386,59 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_a46b4c245059_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_a46b4c245059_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a46b4c245059_355f276cc5795216_c1",
+          "text": "Die AfD-Minister für Bildung und Inneres erklärten, angehende Polizisten und Lehrkräfte sollten trotz der Haushaltssperre in den Landesdienst übernommen werden; die Übergabe sei geregelt."
+        }
+      ],
+      "description": "Die AfD-Minister für Bildung und Inneres erklärten, angehende Polizisten und Lehrkräfte sollten trotz der Haushaltssperre in den Landesdienst übernommen werden; die Übergabe sei geregelt.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Übernahme angehender Polizisten und Lehrkräfte trotz Haushal",
+      "evidence": [
+        {
+          "claim_id": "pol_a46b4c245059_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_ad397867867ebb1e",
+      "origin": "ai_validated",
+      "policy_id": "pol_a46b4c245059",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_667666de9b00_cf831f3d235d9111_c1",
               "document_id": "doc_cf831f3d235d9111",
               "document_revision": "be8ee352eb5c6268eccc6e73c24e82ee81aefd36665de16536e1a07c12942a85",
@@ -11004,6 +11478,65 @@
       "resulting_status": "in_progress",
       "schema_version": 1,
       "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_3429b88520af_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_3429b88520af_355f276cc5795216_c1",
+          "text": "Siegmund kündigte 20 Prozent mehr Studienplätze in Human- und Zahnmedizin an."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_3429b88520af_355f276cc5795216_c2",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_3429b88520af_355f276cc5795216_c2",
+          "text": "Siegmund kündigte außerdem eine Landarztquote von etwa 30 Prozent an."
+        }
+      ],
+      "description": "Siegmund kündigte 20 Prozent mehr Studienplätze in Human- und Zahnmedizin an.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Mehr Studienplätze in Human- und Zahnmedizin sowie eine Land",
+      "evidence": [
+        {
+          "claim_id": "pol_3429b88520af_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_b2d3406f37d5867e",
+      "origin": "ai_validated",
+      "policy_id": "pol_3429b88520af",
+      "previous_status": null,
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -11130,6 +11663,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_e36eb968810d_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_355f276cc5795216_c1",
+          "text": "Die AfD-Fraktion will den Ministerpräsidenten mit einem Antrag auffordern, die Kündigung der Medienstaatsverträge einzuleiten; der Antrag soll am Mittwoch im Landtag behandelt werden."
+        }
+      ],
+      "description": "Die AfD-Fraktion will den Ministerpräsidenten mit einem Antrag auffordern, die Kündigung der Medienstaatsverträge einzuleiten; der Antrag soll am Mittwoch im Landtag behandelt werden.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "AfD-Fraktion will den Ministerpräsidenten per Antrag zur Ein",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_cdfd1567d9af0d5a",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_5293ff44eca9_6b46b17ed59638d8_c1",
               "document_id": "doc_6b46b17ed59638d8",
               "document_revision": "8241c44eaad1e3abc5f55a87502b9a969b421769a74a04a0094d32882d857aa1",
@@ -11205,6 +11784,144 @@
       "policy_id": "pol_5293ff44eca9",
       "previous_status": "planned",
       "recorded_at": "2026-12-17T13:16:33Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a58ec56fd903_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a58ec56fd903_355f276cc5795216_c1",
+          "text": "Siegmund kündigte an, Strukturen zu verschlanken und prüfen zu lassen, ob landeseigene Gesellschaften aufgelöst oder zusammengelegt werden."
+        }
+      ],
+      "description": "Siegmund kündigte an, Strukturen zu verschlanken und prüfen zu lassen, ob landeseigene Gesellschaften aufgelöst oder zusammengelegt werden.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Prüfung einer Auflösung oder Zusammenlegung landeseigener Ge",
+      "evidence": [
+        {
+          "claim_id": "pol_a58ec56fd903_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e03a07b70a004de8",
+      "origin": "ai_validated",
+      "policy_id": "pol_a58ec56fd903",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_7bef17fdd739_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_7bef17fdd739_355f276cc5795216_c1",
+          "text": "Siegmund nannte die Einsetzung eines Corona-Untersuchungsausschusses als einen der nächsten Schritte."
+        }
+      ],
+      "description": "Siegmund nannte die Einsetzung eines Corona-Untersuchungsausschusses als einen der nächsten Schritte.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Einsetzung eines Corona-Untersuchungsausschusses als nächste",
+      "evidence": [
+        {
+          "claim_id": "pol_7bef17fdd739_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e431e33ff272a8e6",
+      "origin": "ai_validated",
+      "policy_id": "pol_7bef17fdd739",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T05:47:26Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e639ccf359bd_355f276cc5795216_c1",
+              "document_id": "doc_355f276cc5795216",
+              "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e639ccf359bd_355f276cc5795216_c1",
+          "text": "Siegmund kündigte an, dass künftig kein Steuergeld mehr für parteipolitische Stiftungen fließen solle."
+        }
+      ],
+      "description": "Siegmund kündigte an, dass künftig kein Steuergeld mehr für parteipolitische Stiftungen fließen solle.",
+      "event_date": "2026-12-16",
+      "event_date_precision": "day",
+      "event_type": "Einstellung der Finanzierung parteipolitischer Stiftungen an",
+      "evidence": [
+        {
+          "claim_id": "pol_e639ccf359bd_355f276cc5795216_c1",
+          "document_id": "doc_355f276cc5795216",
+          "document_revision": "20f2675bbbfef321219a7c63d4e50f8117c482cd48225227bc2001dd7e996d0b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e7abdd62f7ee1132",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": null,
+      "recorded_at": "2026-12-18T05:47:26Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -11491,7 +12208,7 @@
       ],
       "id": "ev_3e668f52636d151d",
       "origin": "ai_validated",
-      "policy_id": "pol_579baa449758",
+      "policy_id": "pol_933a048f3562",
       "previous_status": null,
       "recorded_at": "2026-12-17T13:16:33Z",
       "resulting_status": "planned",
@@ -11678,6 +12395,65 @@
       "policy_id": "pol_e36eb968810d",
       "previous_status": "in_progress",
       "recorded_at": "2026-12-17T13:16:33Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c1",
+              "document_id": "doc_bb6b1b9da22223bd",
+              "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_bb6b1b9da22223bd_c1",
+          "text": "Die neue Landesregierung hält bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie fest."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c2",
+              "document_id": "doc_bb6b1b9da22223bd",
+              "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_bb6b1b9da22223bd_c2",
+          "text": "Der Bericht meldet den Beginn der Entwaffnung durch Behörden und berichtet, dass fünf Betroffene bereits Post erhielten."
+        }
+      ],
+      "description": "Die neue Landesregierung hält bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie fest.",
+      "event_date": "2026-12-17",
+      "event_date_precision": "day",
+      "event_type": "Fortführung der waffenrechtlichen Prüfungen und Beginn der E",
+      "evidence": [
+        {
+          "claim_id": "pol_453f474fa7ee_bb6b1b9da22223bd_c1",
+          "document_id": "doc_bb6b1b9da22223bd",
+          "document_revision": "0a84543cf3f79e66beeb89116ea864963a0d7888c79ea130692d8f79fc227eb3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_4a5cea38c607e826",
+      "origin": "ai_validated",
+      "policy_id": "pol_453f474fa7ee",
+      "previous_status": null,
+      "recorded_at": "2026-12-18T05:47:26Z",
       "resulting_status": "in_progress",
       "schema_version": 1,
       "stage": "implementing",

@@ -599,6 +599,32 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-kita-sparkurs,live-ticker-landtagssitzung-104.html"
+    },
+    {
+      "created_at": "2026-12-18T05:47:26Z",
+      "document_id": "doc_9fc04e43674812e0",
+      "id": "rev_c06299db54f0",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Der Bericht klärt nicht, ob die Patriotismus-Erklärung formal beschlossen oder bereits angewendet wird.",
+        "Umfang und Zeitpunkt der Haushaltssperre bleiben ungenannt.",
+        "policy:ambiguous:Der Bericht belegt die Erklärung und die darin beschriebene ",
+        "policy:ambiguous:Der Bericht nennt weder den Umfang noch den Zeitpunkt der Ha"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/signal-fuer-kulturfreiheit-100.html"
+    },
+    {
+      "created_at": "2026-12-18T05:47:26Z",
+      "document_id": "doc_bb6b1b9da22223bd",
+      "id": "rev_6cd348c790b9",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Der Bericht bezeichnet den AfD-Landesverband einerseits als seit Oktober 2023 gesichert rechtsextremistisch eingestuft und nennt ihn an anderer Stelle einen Verdachtsfall.",
+        "Der Umsetzungsstand wird nur in einem Medienbericht beschrieben und ist nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-waffen-gericht-erlaubnis,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html"
     }
   ],
   "schema_version": 1
