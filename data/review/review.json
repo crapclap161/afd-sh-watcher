@@ -625,6 +625,40 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-waffen-gericht-erlaubnis,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html"
+    },
+    {
+      "created_at": "2026-12-18T16:46:12Z",
+      "document_id": "doc_142c968226c97861",
+      "id": "rev_8c25b2b2fca4",
+      "published_date": "2026-12-18",
+      "reasons": [
+        "Der Bericht gibt an, dass der konkrete Wortlaut der geplanten Klausel noch nicht vorliegt; Details der Ausgestaltung sind daher nicht verifiziert.",
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/afd-kultur-bildung-minister-politik-,martin-reichardt-kultur-news-100.html"
+    },
+    {
+      "created_at": "2026-12-18T16:46:12Z",
+      "document_id": "doc_1675604ec38aa880",
+      "id": "rev_8edf38e853b3",
+      "published_date": "2026-12-18",
+      "reasons": [
+        "Der Bericht belegt die Patriotismus-Erklärung und ihre Identifikationsvorgabe, lässt aber offen, ob diese bereits als verbindliches Förderkriterium angewandt wird."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/kulturfoerderung-afd-bsw-reichardt-landtag,signal-fuer-kulturfreiheit-100.html"
+    },
+    {
+      "created_at": "2026-12-18T16:46:12Z",
+      "document_id": "doc_a5fbcdf27972fd92",
+      "id": "rev_e9f380d707bb",
+      "published_date": "2026-12-18",
+      "reasons": [
+        "Der Medienbericht belegt die Bestätigung der Linie durch den Innenminister, ordnet die erneuten Hinweise des Landesverwaltungsamts aber nicht ausdrücklich als eine von der AfD-Landesregierung veranlasste Maßnahme ein."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-afd-waffen-gericht-erlaubnis,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html"
     }
   ],
   "schema_version": 1

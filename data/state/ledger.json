@@ -43,10 +43,10 @@
       "requests": 24
     },
     "2026-12-18": {
-      "cost_usd": 0.014172,
-      "input_tokens": 26596,
-      "output_tokens": 23024,
-      "requests": 6
+      "cost_usd": 0.031479,
+      "input_tokens": 70295,
+      "output_tokens": 48896,
+      "requests": 16
     }
   },
   "schema_version": 1

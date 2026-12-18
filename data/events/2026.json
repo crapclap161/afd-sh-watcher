@@ -12169,6 +12169,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_1daa6a261810_b1550b5360bf65bd_c1",
+              "document_id": "doc_b1550b5360bf65bd",
+              "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1daa6a261810_b1550b5360bf65bd_c1",
+          "text": "Der Beitrag berichtet, die AfD wolle Lehrkräfte im Unterricht auf eine moderierende Rolle beschränken und ein strenges Neutralitätsgebot einführen."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD wolle Lehrkräfte im Unterricht auf eine moderierende Rolle beschränken und ein strenges Neutralitätsgebot einführen.",
+      "event_date": "2026-12-17",
+      "event_date_precision": "day",
+      "event_type": "Lehrkräfte sollen Debatten nur noch moderieren",
+      "evidence": [
+        {
+          "claim_id": "pol_1daa6a261810_b1550b5360bf65bd_c1",
+          "document_id": "doc_b1550b5360bf65bd",
+          "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_2b5ddb46a77b3efd",
+      "origin": "ai_validated",
+      "policy_id": "pol_1daa6a261810",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_579baa449758_204bc2d5c6870959_c1",
               "document_id": "doc_204bc2d5c6870959",
               "document_revision": "2926dff9707c70c2734b103a94f5806b7241dc77710847015792453a2edebab9",
@@ -12211,6 +12257,52 @@
       "policy_id": "pol_933a048f3562",
       "previous_status": null,
       "recorded_at": "2026-12-17T13:16:33Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1d87d5b5a41a_b1550b5360bf65bd_c1",
+              "document_id": "doc_b1550b5360bf65bd",
+              "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1d87d5b5a41a_b1550b5360bf65bd_c1",
+          "text": "Der Beitrag berichtet, die AfD wolle die gemeinsame Beschulung von Kindern mit und ohne Behinderung beenden."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD wolle die gemeinsame Beschulung von Kindern mit und ohne Behinderung beenden.",
+      "event_date": "2026-12-17",
+      "event_date_precision": "day",
+      "event_type": "Beendigung der gemeinsamen Beschulung angekündigt",
+      "evidence": [
+        {
+          "claim_id": "pol_1d87d5b5a41a_b1550b5360bf65bd_c1",
+          "document_id": "doc_b1550b5360bf65bd",
+          "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_41e9744ae206c53f",
+      "origin": "ai_validated",
+      "policy_id": "pol_1d87d5b5a41a",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T16:46:12Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -13147,6 +13239,415 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1daa6a261810_b1550b5360bf65bd_c1",
+              "document_id": "doc_b1550b5360bf65bd",
+              "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1daa6a261810_b1550b5360bf65bd_c1",
+          "text": "Der Beitrag berichtet, im Fach Geschichte solle das deutsche Kaiserreich mehr Raum erhalten; die Formulierung wird dem Autor des Regierungsprogramms zugeschrieben."
+        }
+      ],
+      "description": "Der Beitrag berichtet, im Fach Geschichte solle das deutsche Kaiserreich mehr Raum erhalten; die Formulierung wird dem Autor des Regierungsprogramms zugeschrieben.",
+      "event_date": "2026-12-17",
+      "event_date_precision": "day",
+      "event_type": "Mehr Raum für das deutsche Kaiserreich im Fach Geschichte an",
+      "evidence": [
+        {
+          "claim_id": "pol_1daa6a261810_b1550b5360bf65bd_c1",
+          "document_id": "doc_b1550b5360bf65bd",
+          "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_d8088b11b5fc8e26",
+      "origin": "ai_validated",
+      "policy_id": "pol_1daa6a261810",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_660f8d6e9d6e_b1550b5360bf65bd_c1",
+              "document_id": "doc_b1550b5360bf65bd",
+              "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_660f8d6e9d6e_b1550b5360bf65bd_c1",
+          "text": "Der Beitrag bezeichnet die Lockerung der Schulpflicht und häuslichen Unterricht mit halbjährlichen Prüfungen als Vorhaben der AfD."
+        }
+      ],
+      "description": "Der Beitrag bezeichnet die Lockerung der Schulpflicht und häuslichen Unterricht mit halbjährlichen Prüfungen als Vorhaben der AfD.",
+      "event_date": "2026-12-17",
+      "event_date_precision": "day",
+      "event_type": "Häuslichen Unterricht mit halbjährlichen Prüfungen ermöglich",
+      "evidence": [
+        {
+          "claim_id": "pol_660f8d6e9d6e_b1550b5360bf65bd_c1",
+          "document_id": "doc_b1550b5360bf65bd",
+          "document_revision": "dfe10cd19d6da6e6e0ea2cd1322dd4c0b2fe920218e3ff246d46bb28cf1d3eaf",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_f2db0dd7fa678290",
+      "origin": "ai_validated",
+      "policy_id": "pol_660f8d6e9d6e",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+              "document_id": "doc_f91066218aff9cc2",
+              "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+              "document_id": "doc_f91066218aff9cc2",
+              "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+          "text": "Rausch kündigte für Januar einen gemeinsamen Kommissionsantrag von AfD und BSW an; die Kommission soll über das weitere Verfahren beraten."
+        }
+      ],
+      "description": "Rausch kündigte für Januar einen gemeinsamen Kommissionsantrag von AfD und BSW an; die Kommission soll über das weitere Verfahren beraten.",
+      "event_date": "2026-12-18",
+      "event_date_precision": "day",
+      "event_type": "Tobias Rausch kündigte für Januar einen gemeinsamen Antrag v",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+          "document_id": "doc_f91066218aff9cc2",
+          "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_312b7f36428d736f",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+              "document_id": "doc_f91066218aff9cc2",
+              "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+              "document_id": "doc_f91066218aff9cc2",
+              "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+          "text": "Siegmund bat um Zustimmung, damit die Landesregierung die Legitimation für eine Kündigung der Medienstaatsverträge in diesem Jahr erhält; der Antrag erhielt 43 Stimmen, 39 waren dagegen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c2",
+              "document_id": "doc_f91066218aff9cc2",
+              "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_f91066218aff9cc2_c2",
+          "text": "Die Kündigung war zum Zeitpunkt des Berichts noch nicht vollzogen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c3",
+              "document_id": "doc_f91066218aff9cc2",
+              "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_f91066218aff9cc2_c3",
+          "text": "Der Antrag sieht eine Expertenkommission der Landesregierung und das Ende der Finanzierung über Pflichtbeiträge als Eckpunkte vor."
+        }
+      ],
+      "description": "Siegmund bat um Zustimmung, damit die Landesregierung die Legitimation für eine Kündigung der Medienstaatsverträge in diesem Jahr erhält; der Antrag erhielt 43 Stimmen, 39 waren dagegen.",
+      "event_date": "2026-12-18",
+      "event_date_precision": "day",
+      "event_type": "Der Landtag stimmte einem Antrag zu, der der Landesregierung",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_f91066218aff9cc2_c1",
+          "document_id": "doc_f91066218aff9cc2",
+          "document_revision": "6a77a48f1c4cbe5a7fa0fbd57120bc25baf11db5f6ffbe2e94628ef5b11f67b0",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_50009a42cac4ae3a",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "adopted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_1675604ec38aa880_c1",
+              "document_id": "doc_1675604ec38aa880",
+              "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_5293ff44eca9_1675604ec38aa880_c1",
+              "document_id": "doc_1675604ec38aa880",
+              "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_1675604ec38aa880_c1",
+          "text": "Kulturminister Martin Reichardt verteidigte eine Patriotismus-Erklärung, die als Mindestanforderung festhält, dass Geförderte sich mit Deutschland identifizieren und diese Identität nicht ablehnen."
+        }
+      ],
+      "description": "Kulturminister Martin Reichardt verteidigte eine Patriotismus-Erklärung, die als Mindestanforderung festhält, dass Geförderte sich mit Deutschland identifizieren und diese Identität nicht ablehnen.",
+      "event_date": "2026-12-18",
+      "event_date_precision": "day",
+      "event_type": "Kulturminister verteidigt Patriotismus-Erklärung mit Identif",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_1675604ec38aa880_c1",
+          "document_id": "doc_1675604ec38aa880",
+          "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_d11bd6798e1f9f31",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_1675604ec38aa880_c1",
+              "document_id": "doc_1675604ec38aa880",
+              "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_73d615c88468_1675604ec38aa880_c1",
+              "document_id": "doc_1675604ec38aa880",
+              "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_1675604ec38aa880_c1",
+          "text": "Der Bericht schreibt der Landesregierung eine bereits vollzogene Haushaltssperre zu und bezeichnet sie im selben Zusammenhang als AfD-Landesregierung."
+        }
+      ],
+      "description": "Der Bericht schreibt der Landesregierung eine bereits vollzogene Haushaltssperre zu und bezeichnet sie im selben Zusammenhang als AfD-Landesregierung.",
+      "event_date": "2026-12-18",
+      "event_date_precision": "day",
+      "event_type": "Landeshaushalt sperren",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_1675604ec38aa880_c1",
+          "document_id": "doc_1675604ec38aa880",
+          "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e33a17c8342caa61",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_a5fbcdf27972fd92_c1",
+              "document_id": "doc_a5fbcdf27972fd92",
+              "document_revision": "31713a899e2fdfd544bd004f33d4c7ccab6c9880f384c8be3e6c6348158ac144",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_a5fbcdf27972fd92_c1",
+          "text": "Die neue Landesregierung hält bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie fest."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_a5fbcdf27972fd92_c2",
+              "document_id": "doc_a5fbcdf27972fd92",
+              "document_revision": "31713a899e2fdfd544bd004f33d4c7ccab6c9880f384c8be3e6c6348158ac144",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_453f474fa7ee_a5fbcdf27972fd92_c2",
+              "document_id": "doc_a5fbcdf27972fd92",
+              "document_revision": "31713a899e2fdfd544bd004f33d4c7ccab6c9880f384c8be3e6c6348158ac144",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_a5fbcdf27972fd92_c2",
+          "text": "Innenminister Matthias Büttner (AfD) übersandte die Antwort auf eine Kleine Anfrage der Linken; darin wird die Auffassung des Ministeriums durch die Gerichtsbeschlüsse bestätigt."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_a5fbcdf27972fd92_c3",
+              "document_id": "doc_a5fbcdf27972fd92",
+              "document_revision": "31713a899e2fdfd544bd004f33d4c7ccab6c9880f384c8be3e6c6348158ac144",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_a5fbcdf27972fd92_c3",
+          "text": "Das Landesverwaltungsamt forderte die Waffenbehörden nach den OVG-Beschlüssen am 13. August 2026 erneut dazu auf und gab am 26. Oktober einen weiteren Hinweis."
+        }
+      ],
+      "description": "Die neue Landesregierung hält bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie fest.",
+      "event_date": "2026-12-18",
+      "event_date_precision": "day",
+      "event_type": "Die neue Landesregierung bestätigt die Fortführung der waffe",
+      "evidence": [
+        {
+          "claim_id": "pol_453f474fa7ee_a5fbcdf27972fd92_c1",
+          "document_id": "doc_a5fbcdf27972fd92",
+          "document_revision": "31713a899e2fdfd544bd004f33d4c7ccab6c9880f384c8be3e6c6348158ac144",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_f41882cd5a319b06",
+      "origin": "ai_validated",
+      "policy_id": "pol_453f474fa7ee",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-18T16:46:12Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
     }
