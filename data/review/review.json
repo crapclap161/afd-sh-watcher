@@ -659,6 +659,66 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-afd-waffen-gericht-erlaubnis,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html"
+    },
+    {
+      "created_at": "2026-12-19T14:46:08Z",
+      "document_id": "doc_4e4fe7c8af16f13d",
+      "id": "rev_81c183f4e52c",
+      "published_date": "2026-12-19",
+      "reasons": [
+        "Die Prüfung und die angekündigte Entscheidung sind nur durch einen Medienbericht belegt; eine Aufhebung der Einstufung ist noch nicht erfolgt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-aufhebung-verfassungsschutz,einstufung-rechtsextremistisch-100.html"
+    },
+    {
+      "created_at": "2026-12-19T14:46:08Z",
+      "document_id": "doc_7d766bfd8555f398",
+      "id": "rev_97f684cccf31",
+      "published_date": "2026-12-19",
+      "reasons": [
+        "Die Einordnung der laufenden Umsetzung stützt sich auf einen Medienbericht und ist nicht durch eine bereitgestellte Primärquelle bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/update-afd-waffen-gericht-erlaubnis-waffenentzug,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html"
+    },
+    {
+      "created_at": "2026-12-19T14:46:08Z",
+      "document_id": "doc_97319cfad29216b2",
+      "id": "rev_e3900450c33e",
+      "published_date": "2026-12-18",
+      "reasons": [
+        "Die Vollzugsmeldung zur Haushaltssperre stammt aus einem Medienbericht und ist nicht unabhängig bestätigt.",
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/dessau-rosslau/grundschule-integration,startchancen-programm-102.html"
+    },
+    {
+      "created_at": "2026-12-19T14:46:08Z",
+      "document_id": "doc_b106bd5523b8eaa9",
+      "id": "rev_0002d9470c68",
+      "published_date": "2026-12-17",
+      "reasons": [
+        "Der Bericht nennt weder den konkreten Umfang noch ein formelles Instrument oder einen Verfahrensstand; die Absicht wird lediglich als Drohung berichtet.",
+        "policy:status_stage_mismatch"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/stendal/stendal/veranstaltungen-rassismus-antisemitismus-rechtsextremismus-politische-Bildung,denken-ohne-gelaender-kultur-news-100.html"
+    },
+    {
+      "created_at": "2026-12-19T14:46:08Z",
+      "document_id": "doc_edb56623b838a796",
+      "id": "rev_52ff98e75990",
+      "published_date": "2026-12-19",
+      "reasons": [
+        "Der Bericht belegt nicht, ob die Patriotismus-Erklärung formell beschlossen oder bereits bei Förderentscheidungen angewandt wird.",
+        "Die Haushaltssperre und ihr Vollzugsstand sind nur im Medienbericht belegt; Umfang und formeller Stand bleiben offen.",
+        "policy:downgrade_to_unverified",
+        "policy:status_stage_mismatch"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/kultur-foerderung-afd-bsw-reichardt-landtag,signal-fuer-kulturfreiheit-100.html"
     }
   ],
   "schema_version": 1

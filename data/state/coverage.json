@@ -3,12 +3,12 @@
     "_consolidated": "484ba6e2ad8ad6340c21df45767464d848640c3ce17f669f53cdd2752d8066a2",
     "_run": {
       "ai_blocked": null,
-      "ai_requests": 10,
-      "at": "2026-12-18T16:50:06Z",
+      "ai_requests": 8,
+      "at": "2026-12-19T14:49:10Z",
       "changed_docs": 4,
-      "fetched": 156,
-      "last_success_at": "2026-12-18T16:50:06Z",
-      "new_docs": 41,
+      "fetched": 144,
+      "last_success_at": "2026-12-19T14:49:10Z",
+      "new_docs": 28,
       "run_status": "ok"
     },
     "sources": {
@@ -30,18 +30,18 @@
       },
       "landtag_pm": {
         "archive": "ja (Jahreslisten auf derselben Seite, derzeit nur aktuelles Jahr ausgewertet)",
-        "checked_from": "2019-01-18",
+        "checked_from": "2019-01-07",
         "checked_to": "2026-12-11",
         "desired_from": "2016-01-01",
-        "documents": 266,
+        "documents": 269,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mdr_sachsen_anhalt": {
         "archive": "nein (RSS enthält nur aktuelle Beiträge)",
         "checked_from": "2025-07-08",
-        "checked_to": "2026-12-18",
+        "checked_to": "2026-12-19",
         "desired_from": "2016-01-01",
-        "documents": 311,
+        "documents": 332,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mz": {
@@ -57,7 +57,7 @@
         "checked_from": "2026-12-08",
         "checked_to": "2026-12-18",
         "desired_from": "2016-01-01",
-        "documents": 87,
+        "documents": 91,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "volksstimme": {

@@ -670,6 +670,33 @@
           ],
           "name": "Matthias Büttner (AfD)",
           "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c1",
+              "document_id": "doc_7d766bfd8555f398",
+              "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c2",
+              "document_id": "doc_7d766bfd8555f398",
+              "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c3",
+              "document_id": "doc_7d766bfd8555f398",
+              "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Matthias Büttner (AfD)",
+          "role": "implementer"
         }
       ],
       "category": null,
@@ -678,19 +705,20 @@
       "current_status": "in_progress",
       "event_ids": [
         "ev_4a5cea38c607e826",
-        "ev_f41882cd5a319b06"
+        "ev_f41882cd5a319b06",
+        "ev_9c70a017e418b2e3"
       ],
       "first_event_date": "2026-12-17",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_453f474fa7ee",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-18",
+      "last_event_date": "2026-12-19",
       "latest_evidence": [
         {
-          "claim_id": "pol_453f474fa7ee_a5fbcdf27972fd92_c1",
-          "document_id": "doc_a5fbcdf27972fd92",
-          "document_revision": "31713a899e2fdfd544bd004f33d4c7ccab6c9880f384c8be3e6c6348158ac144",
+          "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c1",
+          "document_id": "doc_7d766bfd8555f398",
+          "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
           "locator": null,
           "support": "attributed"
         }
@@ -700,7 +728,7 @@
       "schema_version": 1,
       "short_description": "Die neue Landesregierung hält bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie fest.",
       "title": "Waffenrechtliche Überprüfung und Entziehung von Erlaubnissen bei AfD-Mitgliedern",
-      "updated_at": "2026-12-18T16:46:12Z"
+      "updated_at": "2026-12-19T14:46:08Z"
     },
     {
       "actors": [
@@ -1700,11 +1728,51 @@
           ],
           "name": "Matthias Büttner",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
+              "document_id": "doc_4e4fe7c8af16f13d",
+              "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c2",
+              "document_id": "doc_4e4fe7c8af16f13d",
+              "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-geführte Landesregierung in Sachsen-Anhalt",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
+              "document_id": "doc_4e4fe7c8af16f13d",
+              "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c2",
+              "document_id": "doc_4e4fe7c8af16f13d",
+              "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Ministerpräsident Siegmund",
+          "role": "decision_maker"
         }
       ],
       "category": null,
       "created_at": "2026-12-11T00:01:06Z",
-      "current_stage": "submitted",
+      "current_stage": "implementing",
       "current_status": "in_progress",
       "event_ids": [
         "ev_194f67aedef196c7",
@@ -1713,19 +1781,20 @@
         "ev_aeb88e95ba867fc8",
         "ev_9dcd4eb386f35c24",
         "ev_800babde86b320d2",
-        "ev_483b6a521f76d8d2"
+        "ev_483b6a521f76d8d2",
+        "ev_a6ca9d73b631ed50"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_9845e849cfc9",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-14",
+      "last_event_date": "2026-12-19",
       "latest_evidence": [
         {
-          "claim_id": "pol_9845e849cfc9_400389366ee3c514_c1",
-          "document_id": "doc_400389366ee3c514",
-          "document_revision": "18ce9f3976fee4cf29a19a661df474ff11d2dbb06d4cad3a7d3c7a2d5fc9b830",
+          "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
+          "document_id": "doc_4e4fe7c8af16f13d",
+          "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
           "locator": null,
           "support": "attributed"
         }
@@ -1735,7 +1804,7 @@
       "schema_version": 1,
       "short_description": "Das AfD-Programm fordert, Verfassungsschutzberichte, die missliebige Parteien an den Pranger der Demokratie stellten, abzuschaffen.",
       "title": "Verfassungsschutz und Extremismusbeobachtung",
-      "updated_at": "2026-12-16T02:11:56Z"
+      "updated_at": "2026-12-19T14:46:08Z"
     },
     {
       "actors": [

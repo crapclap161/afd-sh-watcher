@@ -13650,6 +13650,137 @@
       "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c1",
+              "document_id": "doc_7d766bfd8555f398",
+              "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_7d766bfd8555f398_c1",
+          "text": "Der Bericht sagt, dass die neue Landesregierung bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie festhält."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c2",
+              "document_id": "doc_7d766bfd8555f398",
+              "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_7d766bfd8555f398_c2",
+          "text": "Der Bericht nennt Matthias Büttner (AfD) als neuen Innenminister und berichtet, dass er die Antwort auf eine Kleine Anfrage der Linken übersandt hat."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c3",
+              "document_id": "doc_7d766bfd8555f398",
+              "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_453f474fa7ee_7d766bfd8555f398_c3",
+          "text": "Das Landesverwaltungsamt forderte die Waffenbehörden laut Bericht nach den OVG-Beschlüssen erneut zu Prüfungen auf; ein weiterer Hinweis folgte am 26. Oktober."
+        }
+      ],
+      "description": "Der Bericht sagt, dass die neue Landesregierung bei Waffenerlaubnissen für AfD-Mitglieder an der vom Oberverwaltungsgericht bestätigten Linie festhält.",
+      "event_date": "2026-12-19",
+      "event_date_precision": "day",
+      "event_type": "Fortführung der waffenrechtlichen Überprüfung von AfD-Mitgli",
+      "evidence": [
+        {
+          "claim_id": "pol_453f474fa7ee_7d766bfd8555f398_c1",
+          "document_id": "doc_7d766bfd8555f398",
+          "document_revision": "36376d2e7c9e39fd188bfdc308052ad013247ddbb4ea9dd2b780fd92fedf14a8",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9c70a017e418b2e3",
+      "origin": "ai_validated",
+      "policy_id": "pol_453f474fa7ee",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-19T14:46:08Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
+              "document_id": "doc_4e4fe7c8af16f13d",
+              "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
+          "text": "Die AfD-geführte Landesregierung will innerhalb der nächsten zwei Wochen über eine mögliche Aufhebung der Einstufung des AfD-Landesverbands als rechtsextremistisch entscheiden."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c2",
+              "document_id": "doc_4e4fe7c8af16f13d",
+              "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c2",
+          "text": "Laut Dokument sichtet die Landesregierung die Unterlagen des Verfassungsschutzes und prüft belastende sowie entlastende Umstände."
+        }
+      ],
+      "description": "Die AfD-geführte Landesregierung will innerhalb der nächsten zwei Wochen über eine mögliche Aufhebung der Einstufung des AfD-Landesverbands als rechtsextremistisch entscheiden.",
+      "event_date": "2026-12-19",
+      "event_date_precision": "day",
+      "event_type": "Prüfung der Einstufung läuft; Entscheidung über eine möglich",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
+          "document_id": "doc_4e4fe7c8af16f13d",
+          "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_a6ca9d73b631ed50",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-19T14:46:08Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
     }
   ],
   "schema_version": 1
