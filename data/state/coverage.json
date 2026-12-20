@@ -4,11 +4,11 @@
     "_run": {
       "ai_blocked": null,
       "ai_requests": 2,
-      "at": "2026-12-19T21:58:12Z",
+      "at": "2026-12-20T01:24:06Z",
       "changed_docs": 2,
       "fetched": 141,
-      "last_success_at": "2026-12-19T21:58:12Z",
-      "new_docs": 6,
+      "last_success_at": "2026-12-20T01:24:06Z",
+      "new_docs": 0,
       "run_status": "ok"
     },
     "sources": {
