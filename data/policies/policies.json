@@ -979,19 +979,20 @@
         "ev_e6ff4cc5fdb1462c",
         "ev_e7abdd62f7ee1132",
         "ev_e90772821ac443c8",
-        "ev_d11bd6798e1f9f31"
+        "ev_d11bd6798e1f9f31",
+        "ev_e8943aac667f5030"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_5293ff44eca9",
       "instrument": "budget",
-      "last_event_date": "2026-12-18",
+      "last_event_date": "2026-12-21",
       "latest_evidence": [
         {
-          "claim_id": "pol_5293ff44eca9_1675604ec38aa880_c1",
-          "document_id": "doc_1675604ec38aa880",
-          "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+          "claim_id": "pol_5293ff44eca9_ce44584f91c12967_c1",
+          "document_id": "doc_ce44584f91c12967",
+          "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
           "locator": null,
           "support": "attributed"
         }
@@ -1001,7 +1002,7 @@
       "schema_version": 1,
       "short_description": "Laut Bericht sollen Vereine und Stiftungen weniger oder gar kein Geld mehr erhalten.",
       "title": "Förderpolitik: Zuschüsse für Vereine und Stiftungen",
-      "updated_at": "2026-12-18T16:46:12Z"
+      "updated_at": "2026-12-22T03:05:47Z"
     },
     {
       "actors": [
@@ -1303,6 +1304,32 @@
           ],
           "name": "AfD-Landesregierung",
           "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_9b283db6f137e0e7_c1",
+              "document_id": "doc_9b283db6f137e0e7",
+              "document_revision": "afbe2b4e1ea47f786a347df460eaaaadf2df279bc55c1415b81d44e5cf66c555",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Regierung",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_ce44584f91c12967_c1",
+              "document_id": "doc_ce44584f91c12967",
+              "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Landesregierung Sachsen-Anhalt",
+          "role": "implementer"
         }
       ],
       "category": null,
@@ -1327,19 +1354,22 @@
         "ev_f57b4a8759126cee",
         "ev_c3870a42ad1f0f17",
         "ev_857e7af1decb8cfd",
-        "ev_e33a17c8342caa61"
+        "ev_e33a17c8342caa61",
+        "ev_1103b25f8d0d3de6",
+        "ev_bffc1976a95ad468",
+        "ev_cfc57a4d621008da"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_73d615c88468",
       "instrument": "budget",
-      "last_event_date": "2026-12-18",
+      "last_event_date": "2026-12-21",
       "latest_evidence": [
         {
-          "claim_id": "pol_73d615c88468_1675604ec38aa880_c1",
-          "document_id": "doc_1675604ec38aa880",
-          "document_revision": "d85297e01c73fa44e82fd8a624164e795233cb0d4a9e73c2da463101b99b4142",
+          "claim_id": "pol_73d615c88468_ce44584f91c12967_c1",
+          "document_id": "doc_ce44584f91c12967",
+          "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
           "locator": null,
           "support": "attributed"
         }
@@ -1349,7 +1379,7 @@
       "schema_version": 1,
       "short_description": "Der Bericht schreibt dem AfD-Programm die Forderung zu, die Ausgaben in allen Ministerien um mindestens zehn Prozent zu kürzen.",
       "title": "Landeshaushalt: Kürzungen und Ausgabensperren",
-      "updated_at": "2026-12-18T16:46:12Z"
+      "updated_at": "2026-12-22T03:05:47Z"
     },
     {
       "actors": [
@@ -1768,6 +1798,59 @@
           ],
           "name": "Ministerpräsident Siegmund",
           "role": "decision_maker"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_3a7ce2a19777b716_c1",
+              "document_id": "doc_3a7ce2a19777b716",
+              "document_revision": "7414334d66b584fae9d4b3893d5bb151c49e0c8217580e5e9ccafe58d73e6c96",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-Regierung",
+          "role": "implementer"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_45630680375559c9_c1",
+              "document_id": "doc_45630680375559c9",
+              "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_9845e849cfc9_45630680375559c9_c2",
+              "document_id": "doc_45630680375559c9",
+              "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD-geführte Landesregierung in Sachsen-Anhalt",
+          "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_45630680375559c9_c1",
+              "document_id": "doc_45630680375559c9",
+              "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_9845e849cfc9_45630680375559c9_c2",
+              "document_id": "doc_45630680375559c9",
+              "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Siegmund",
+          "role": "decision_maker"
         }
       ],
       "category": null,
@@ -1782,19 +1865,22 @@
         "ev_9dcd4eb386f35c24",
         "ev_800babde86b320d2",
         "ev_483b6a521f76d8d2",
-        "ev_a6ca9d73b631ed50"
+        "ev_a6ca9d73b631ed50",
+        "ev_d12da39a975c3c0e",
+        "ev_8c15877d10f9f28a",
+        "ev_01ab0848b6340dbb"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_9845e849cfc9",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-19",
+      "last_event_date": "2026-12-20",
       "latest_evidence": [
         {
-          "claim_id": "pol_9845e849cfc9_4e4fe7c8af16f13d_c1",
-          "document_id": "doc_4e4fe7c8af16f13d",
-          "document_revision": "dbcb6fdd75e86f17f182c7e7d530cbaed206cfb6f7149f378ad7f687fad15aa8",
+          "claim_id": "pol_9845e849cfc9_3a7ce2a19777b716_c1",
+          "document_id": "doc_3a7ce2a19777b716",
+          "document_revision": "7414334d66b584fae9d4b3893d5bb151c49e0c8217580e5e9ccafe58d73e6c96",
           "locator": null,
           "support": "attributed"
         }
@@ -1804,7 +1890,7 @@
       "schema_version": 1,
       "short_description": "Das AfD-Programm fordert, Verfassungsschutzberichte, die missliebige Parteien an den Pranger der Demokratie stellten, abzuschaffen.",
       "title": "Verfassungsschutz und Extremismusbeobachtung",
-      "updated_at": "2026-12-19T14:46:08Z"
+      "updated_at": "2026-12-22T03:05:47Z"
     },
     {
       "actors": [
@@ -3343,6 +3429,19 @@
           ],
           "name": "AfD-geführte Landesregierung",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_c4e42eeaf672c05c_c1",
+              "document_id": "doc_c4e42eeaf672c05c",
+              "document_revision": "fcd179038155217e524da2d470ad38c8cf791a60096d8d30138234313ab5a3a3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD",
+          "role": "initiator"
         }
       ],
       "category": null,
@@ -3351,19 +3450,20 @@
       "current_status": "in_progress",
       "event_ids": [
         "ev_0e4c992eb456ed2f",
-        "ev_e66fcf7e50cf0c97"
+        "ev_e66fcf7e50cf0c97",
+        "ev_3a5c0ab10b999611"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_f7fc57ca79c7",
       "instrument": "other",
-      "last_event_date": "2026-12-10",
+      "last_event_date": "2026-12-21",
       "latest_evidence": [
         {
-          "claim_id": "pol_f7fc57ca79c7_4c3c43939ac6bd7f_c1",
-          "document_id": "doc_4c3c43939ac6bd7f",
-          "document_revision": "513acf7828eb3a2829612650c8f9588ead94d778ed0fe4548f3f32f258e4aeef",
+          "claim_id": "pol_f7fc57ca79c7_c4e42eeaf672c05c_c1",
+          "document_id": "doc_c4e42eeaf672c05c",
+          "document_revision": "fcd179038155217e524da2d470ad38c8cf791a60096d8d30138234313ab5a3a3",
           "locator": null,
           "support": "attributed"
         }
@@ -3373,7 +3473,7 @@
       "schema_version": 1,
       "short_description": "Die neue Landesregierung fordert einen Kurswechsel in der Energiepolitik.",
       "title": "Kurswechsel in der Energiepolitik und veränderter Energiemix",
-      "updated_at": "2026-12-11T00:20:40Z"
+      "updated_at": "2026-12-22T03:05:47Z"
     },
     {
       "actors": [

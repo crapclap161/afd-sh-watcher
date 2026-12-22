@@ -13781,6 +13781,420 @@
       "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_9b283db6f137e0e7_c1",
+              "document_id": "doc_9b283db6f137e0e7",
+              "document_revision": "afbe2b4e1ea47f786a347df460eaaaadf2df279bc55c1415b81d44e5cf66c555",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_9b283db6f137e0e7_c1",
+          "text": "Das Dokument berichtet, dass die AfD-Regierung die Einstufung ihres Landesverbands als rechtsextremistisch prüft."
+        }
+      ],
+      "description": "Das Dokument berichtet, dass die AfD-Regierung die Einstufung ihres Landesverbands als rechtsextremistisch prüft.",
+      "event_date": "2026-12-20",
+      "event_date_precision": "day",
+      "event_type": "Prüfung einer Einstufung des AfD-Landesverbands als rechtsex",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_9b283db6f137e0e7_c1",
+          "document_id": "doc_9b283db6f137e0e7",
+          "document_revision": "afbe2b4e1ea47f786a347df460eaaaadf2df279bc55c1415b81d44e5cf66c555",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_01ab0848b6340dbb",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_9b283db6f137e0e7_c1",
+              "document_id": "doc_9b283db6f137e0e7",
+              "document_revision": "afbe2b4e1ea47f786a347df460eaaaadf2df279bc55c1415b81d44e5cf66c555",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_9b283db6f137e0e7_c1",
+          "text": "Das Dokument bezeichnet eine Haushaltssperre als Maßnahme der AfD-Regierung."
+        }
+      ],
+      "description": "Das Dokument bezeichnet eine Haushaltssperre als Maßnahme der AfD-Regierung.",
+      "event_date": "2026-12-20",
+      "event_date_precision": "day",
+      "event_type": "Haushaltssperre wird als bestehende Maßnahme erwähnt",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_9b283db6f137e0e7_c1",
+          "document_id": "doc_9b283db6f137e0e7",
+          "document_revision": "afbe2b4e1ea47f786a347df460eaaaadf2df279bc55c1415b81d44e5cf66c555",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_1103b25f8d0d3de6",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_45630680375559c9_c1",
+              "document_id": "doc_45630680375559c9",
+              "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_45630680375559c9_c1",
+          "text": "Laut Bericht will die AfD-geführte Landesregierung innerhalb der nächsten zwei Wochen über eine mögliche Aufhebung der Einstufung des AfD-Landesverbands als rechtsextremistisch entscheiden."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_45630680375559c9_c2",
+              "document_id": "doc_45630680375559c9",
+              "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_45630680375559c9_c2",
+          "text": "Laut Bericht werden die Unterlagen des Verfassungsschutzes bereits gesichtet."
+        }
+      ],
+      "description": "Laut Bericht will die AfD-geführte Landesregierung innerhalb der nächsten zwei Wochen über eine mögliche Aufhebung der Einstufung des AfD-Landesverbands als rechtsextremistisch entscheiden.",
+      "event_date": "2026-12-20",
+      "event_date_precision": "day",
+      "event_type": "Laufende Prüfung der Einstufung und angekündigte Entscheidun",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_45630680375559c9_c1",
+          "document_id": "doc_45630680375559c9",
+          "document_revision": "9e035cfac458f373c82d5793536ac0c61c175d6bb09a7b12ea3015bc1a245346",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_8c15877d10f9f28a",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_f22b3637b2da2515_c1",
+              "document_id": "doc_f22b3637b2da2515",
+              "document_revision": "304c502751d4753230f8fdd05ae4ad2c1ab38a440615d56d132e72d3932dff23",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_f22b3637b2da2515_c1",
+          "text": "Der Bericht schreibt der AfD-Landesregierung eine verhängte Haushaltssperre zu und nennt Finanzminister Peter Kurth als denjenigen, durch den sie verhängt wurde."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_f22b3637b2da2515_c2",
+              "document_id": "doc_f22b3637b2da2515",
+              "document_revision": "304c502751d4753230f8fdd05ae4ad2c1ab38a440615d56d132e72d3932dff23",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_f22b3637b2da2515_c2",
+          "text": "Bis zum Beschluss des Haushalts 2027 sind laut Bericht nur Ausgaben zulässig, zu denen das Land rechtlich verpflichtet ist."
+        }
+      ],
+      "description": "Der Bericht schreibt der AfD-Landesregierung eine verhängte Haushaltssperre zu und nennt Finanzminister Peter Kurth als denjenigen, durch den sie verhängt wurde.",
+      "event_date": "2026-12-20",
+      "event_date_precision": "day",
+      "event_type": "Haushaltssperre verhängt; bis zum Beschluss des Haushalts 20",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_f22b3637b2da2515_c1",
+          "document_id": "doc_f22b3637b2da2515",
+          "document_revision": "304c502751d4753230f8fdd05ae4ad2c1ab38a440615d56d132e72d3932dff23",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_cfc57a4d621008da",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_3a7ce2a19777b716_c1",
+              "document_id": "doc_3a7ce2a19777b716",
+              "document_revision": "7414334d66b584fae9d4b3893d5bb151c49e0c8217580e5e9ccafe58d73e6c96",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_3a7ce2a19777b716_c1",
+          "text": "Der Text meldet, dass die AfD-Regierung die Einstufung des eigenen Landesverbands als rechtsextremistisch prüft."
+        }
+      ],
+      "description": "Der Text meldet, dass die AfD-Regierung die Einstufung des eigenen Landesverbands als rechtsextremistisch prüft.",
+      "event_date": "2026-12-20",
+      "event_date_precision": "day",
+      "event_type": "Prüfung der Einstufung des eigenen Landesverbands als rechts",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_3a7ce2a19777b716_c1",
+          "document_id": "doc_3a7ce2a19777b716",
+          "document_revision": "7414334d66b584fae9d4b3893d5bb151c49e0c8217580e5e9ccafe58d73e6c96",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_d12da39a975c3c0e",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_c4e42eeaf672c05c_c1",
+              "document_id": "doc_c4e42eeaf672c05c",
+              "document_revision": "fcd179038155217e524da2d470ad38c8cf791a60096d8d30138234313ab5a3a3",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f7fc57ca79c7_c4e42eeaf672c05c_c1",
+          "text": "Die AfD kündigt an, vorerst keine neuen Windenergieanlagen genehmigen zu wollen."
+        }
+      ],
+      "description": "Die AfD kündigt an, vorerst keine neuen Windenergieanlagen genehmigen zu wollen.",
+      "event_date": "2026-12-21",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, vorerst keine neuen Windenergieanlagen zu geneh",
+      "evidence": [
+        {
+          "claim_id": "pol_f7fc57ca79c7_c4e42eeaf672c05c_c1",
+          "document_id": "doc_c4e42eeaf672c05c",
+          "document_revision": "fcd179038155217e524da2d470ad38c8cf791a60096d8d30138234313ab5a3a3",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_3a5c0ab10b999611",
+      "origin": "ai_validated",
+      "policy_id": "pol_f7fc57ca79c7",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_73d615c88468_ce44584f91c12967_c1",
+              "document_id": "doc_ce44584f91c12967",
+              "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_73d615c88468_ce44584f91c12967_c1",
+              "document_id": "doc_ce44584f91c12967",
+              "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_73d615c88468_ce44584f91c12967_c1",
+          "text": "Der Bericht nennt eine verhängte Haushaltssperre und ordnet sie der AfD-Landesregierung zu."
+        }
+      ],
+      "description": "Der Bericht nennt eine verhängte Haushaltssperre und ordnet sie der AfD-Landesregierung zu.",
+      "event_date": "2026-12-21",
+      "event_date_precision": "day",
+      "event_type": "Haushaltssperre verhängt",
+      "evidence": [
+        {
+          "claim_id": "pol_73d615c88468_ce44584f91c12967_c1",
+          "document_id": "doc_ce44584f91c12967",
+          "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_bffc1976a95ad468",
+      "origin": "ai_validated",
+      "policy_id": "pol_73d615c88468",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_ce44584f91c12967_c1",
+              "document_id": "doc_ce44584f91c12967",
+              "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_ce44584f91c12967_c1",
+          "text": "Der Bericht schreibt der AfD die Absicht zu, bestimmten Projekten die Förderung zu entziehen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_ce44584f91c12967_c2",
+              "document_id": "doc_ce44584f91c12967",
+              "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_ce44584f91c12967_c2",
+          "text": "Laut Bericht knüpft das AfD-Wahlprogramm Fördermittel für Vereine an ein Bekenntnis zur demokratischen Ordnung und zu einer patriotischen Grundhaltung."
+        }
+      ],
+      "description": "Der Bericht schreibt der AfD die Absicht zu, bestimmten Projekten die Förderung zu entziehen.",
+      "event_date": "2026-12-21",
+      "event_date_precision": "day",
+      "event_type": "Förderentzug für bestimmte Projekte angekündigt; Fördermitte",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_ce44584f91c12967_c1",
+          "document_id": "doc_ce44584f91c12967",
+          "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e8943aac667f5030",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T03:05:47Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
     }
   ],
   "schema_version": 1

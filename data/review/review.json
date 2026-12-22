@@ -719,6 +719,73 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/kultur-foerderung-afd-bsw-reichardt-landtag,signal-fuer-kulturfreiheit-100.html"
+    },
+    {
+      "created_at": "2026-12-22T03:05:47Z",
+      "document_id": "doc_3a7ce2a19777b716",
+      "id": "rev_66740cc98468",
+      "published_date": "2026-12-20",
+      "reasons": [
+        "Die Meldung ist nur als knappe Überschrift ohne nähere Angaben zum Prüfauftrag oder Verfahrensstand enthalten; der Vorgang ist daher nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/2026-cdu-linke-afd-landtagswahl,parteien-mitgliederzahlen-102.html"
+    },
+    {
+      "created_at": "2026-12-22T03:05:47Z",
+      "document_id": "doc_45630680375559c9",
+      "id": "rev_f4d480e56e54",
+      "published_date": "2026-12-20",
+      "reasons": [
+        "Die Angaben zur laufenden Prüfung und angekündigten Entscheidung stammen aus einem Medienbericht und sind nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/afd-aufhebung-verfassungsschutz-entscheidung,einstufung-rechtsextremistisch-100.html"
+    },
+    {
+      "created_at": "2026-12-22T03:05:47Z",
+      "document_id": "doc_9b283db6f137e0e7",
+      "id": "rev_baf6b41bfba1",
+      "published_date": "2026-12-20",
+      "reasons": [
+        "Beide Hinweise erscheinen nur als knappe Überschriften beziehungsweise Teaser; der Fließtext erläutert weder die Haushaltssperre noch die Prüfung der Einstufung näher."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/stahlknecht-brandmauer-afd-linke,cdu-strategie-100.html"
+    },
+    {
+      "created_at": "2026-12-22T03:05:47Z",
+      "document_id": "doc_ce44584f91c12967",
+      "id": "rev_d12ebe7d65d8",
+      "published_date": "2026-12-21",
+      "reasons": [
+        "Die Angaben zu Haushaltssperre und Förderpolitik stammen aus einem Medienbericht; die tatsächliche Umsetzung beziehungsweise der Stand der Maßnahmen ist damit nicht unabhängig bestätigt."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/stiftungen-millionen-vereine-haushaltssperre-foerderungen,spenden-demokratie-projekte-100.html"
+    },
+    {
+      "created_at": "2026-12-22T03:05:47Z",
+      "document_id": "doc_f22b3637b2da2515",
+      "id": "rev_ea9b8b56bf55",
+      "published_date": "2026-12-20",
+      "reasons": [
+        "Der Vollzug der Haushaltssperre wird ausschließlich in einem Medienbericht geschildert."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/fans-haushaltssperre-afd-fanprojekt,fcm-protest-100.html"
+    },
+    {
+      "created_at": "2026-12-22T03:05:47Z",
+      "document_id": "doc_f6ab830b596e3cf5",
+      "id": "rev_91b83e115d06",
+      "published_date": "2026-12-20",
+      "reasons": [
+        "Der Vollzug wird in einem Medienbericht geschildert und ist durch das vorliegende Dokument nicht unabhängig bestätigt.",
+        "policy:span_not_in_document"
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/dessau-rosslau/grundschule-integration-haushaltssperre-afd-regierung,startchancen-programm-102.html"
     }
   ],
   "schema_version": 1
