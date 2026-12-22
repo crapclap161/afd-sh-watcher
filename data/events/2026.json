@@ -9296,6 +9296,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_7bef17fdd739_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_7bef17fdd739_16f7e8ebc8ed1bad_c1",
+          "text": "Siegmund kündigte einen Untersuchungsausschuss zur Aufarbeitung der Corona-Zeit an."
+        }
+      ],
+      "description": "Siegmund kündigte einen Untersuchungsausschuss zur Aufarbeitung der Corona-Zeit an.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung eines Untersuchungsausschusses",
+      "evidence": [
+        {
+          "claim_id": "pol_7bef17fdd739_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0d6de6f5c5319a94",
+      "origin": "ai_validated",
+      "policy_id": "pol_7bef17fdd739",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_e36eb968810d_0cbf864aaf12da9a_c1",
               "document_id": "doc_0cbf864aaf12da9a",
               "document_revision": "7cec4f8be7f5d98762c146112cedb190499cef05c314b3898a3db35aab5d0331",
@@ -9489,6 +9535,98 @@
       "policy_id": "pol_933a048f3562",
       "previous_status": "planned",
       "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_a46b4c245059_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_a46b4c245059_16f7e8ebc8ed1bad_c1",
+          "text": "Innenminister Matthias Büttner versicherte, dass Polizeianwärter in Sachsen-Anhalt in den Dienst übernommen werden."
+        }
+      ],
+      "description": "Innenminister Matthias Büttner versicherte, dass Polizeianwärter in Sachsen-Anhalt in den Dienst übernommen werden.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Zusage zur Übernahme von Polizeianwärtern in den Dienst",
+      "evidence": [
+        {
+          "claim_id": "pol_a46b4c245059_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_2cb12dc5c8c39858",
+      "origin": "ai_validated",
+      "policy_id": "pol_a46b4c245059",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_16f7e8ebc8ed1bad_c1",
+          "text": "Das AfD-Programm sieht die Streichung von Landesmitteln für demokratiefördernde Programme oder Vereine vor."
+        }
+      ],
+      "description": "Das AfD-Programm sieht die Streichung von Landesmitteln für demokratiefördernde Programme oder Vereine vor.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Vorhaben des AfD-Programms zur Streichung von Landesmitteln",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_41ea368c4bdeb73c",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -9946,6 +10084,65 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_e36eb968810d_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_16f7e8ebc8ed1bad_c1",
+          "text": "Siegmund berichtete, dass erste Schritte zur Kündigung des Medienstaatsvertrages eingeleitet worden seien."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_16f7e8ebc8ed1bad_c2",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_16f7e8ebc8ed1bad_c2",
+          "text": "Der eingebettete Liveticker berichtet, der Landtag habe dem AfD-Antrag zur Kündigung der Medienstaatsverträge zugestimmt."
+        }
+      ],
+      "description": "Siegmund berichtete, dass erste Schritte zur Kündigung des Medienstaatsvertrages eingeleitet worden seien.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Kündigungsschritte eingeleitet; Zustimmung des Landtags zum ",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_7ab696220f143cb4",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "adopted",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_82b50a308c7a_a0f8bcc28b2f66ad_c1",
               "document_id": "doc_a0f8bcc28b2f66ad",
               "document_revision": "bc70fefdd4e725fe5c55e84026a221fdf88bc2313b25400e881ad6385aaabaa0",
@@ -9975,6 +10172,52 @@
       "policy_id": "pol_82b50a308c7a",
       "previous_status": null,
       "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_1daa6a261810_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_1daa6a261810_16f7e8ebc8ed1bad_c1",
+          "text": "Siegmund kündigte eine Überprüfung der Lehrpläne sowie Änderungen vor Beginn des kommenden Schuljahres an; als Beispiel nannte er eine Stärkung der Naturwissenschaften."
+        }
+      ],
+      "description": "Siegmund kündigte eine Überprüfung der Lehrpläne sowie Änderungen vor Beginn des kommenden Schuljahres an; als Beispiel nannte er eine Stärkung der Naturwissenschaften.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer Lehrplanüberprüfung und von Änderungen vor",
+      "evidence": [
+        {
+          "claim_id": "pol_1daa6a261810_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_98916655085948d4",
+      "origin": "ai_validated",
+      "policy_id": "pol_1daa6a261810",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -10067,6 +10310,98 @@
       "policy_id": "pol_7bef17fdd739",
       "previous_status": null,
       "recorded_at": "2026-12-16T02:11:56Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_933a048f3562_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_933a048f3562_16f7e8ebc8ed1bad_c1",
+          "text": "Siegmund kündigte eine Arbeitspflicht für Asylbewerber an."
+        }
+      ],
+      "description": "Siegmund kündigte eine Arbeitspflicht für Asylbewerber an.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung einer Arbeitspflicht für Asylbewerber",
+      "evidence": [
+        {
+          "claim_id": "pol_933a048f3562_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9e6452600891cd8e",
+      "origin": "ai_validated",
+      "policy_id": "pol_933a048f3562",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_5293ff44eca9_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_5293ff44eca9_16f7e8ebc8ed1bad_c1",
+          "text": "Siegmund kündigte an, dass künftig kein Steuergeld mehr für parteipolitische Stiftungen ausgegeben werden solle."
+        }
+      ],
+      "description": "Siegmund kündigte an, dass künftig kein Steuergeld mehr für parteipolitische Stiftungen ausgegeben werden solle.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, staatliche Mittel für parteipolitische Stiftung",
+      "evidence": [
+        {
+          "claim_id": "pol_5293ff44eca9_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_a0a43c40e7ef4ee0",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
@@ -10366,6 +10701,52 @@
       "resulting_status": "in_progress",
       "schema_version": 1,
       "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_449c482fcb37_16f7e8ebc8ed1bad_c1",
+              "document_id": "doc_16f7e8ebc8ed1bad",
+              "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_449c482fcb37_16f7e8ebc8ed1bad_c1",
+          "text": "Siegmund kündigte an, Gendersprache im Verwaltungshandeln zu untersagen."
+        }
+      ],
+      "description": "Siegmund kündigte an, Gendersprache im Verwaltungshandeln zu untersagen.",
+      "event_date": "2026-12-15",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung eines Verbots von Gendersprache im Verwaltungsha",
+      "evidence": [
+        {
+          "claim_id": "pol_449c482fcb37_16f7e8ebc8ed1bad_c1",
+          "document_id": "doc_16f7e8ebc8ed1bad",
+          "document_revision": "0619a5fd3c192ba707a698f6ffe2dee596b68d598243402a75f321668a710572",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_e86e781c85f56488",
+      "origin": "ai_validated",
+      "policy_id": "pol_449c482fcb37",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
       "supersedes_event_id": null,
       "validation_version": 1
     },
@@ -14049,6 +14430,52 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_cda5dd599f95_76174ebdfae89b80_c1",
+              "document_id": "doc_76174ebdfae89b80",
+              "document_revision": "c6e3bf93cacadd906603c7651aa7df5483cb0cac21234168a788409bb7c1f51e",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_cda5dd599f95_76174ebdfae89b80_c1",
+          "text": "Die AfD-Regierung möchte das Landesmotto von Sachsen-Anhalt in „Deutsch denken“ ändern."
+        }
+      ],
+      "description": "Die AfD-Regierung möchte das Landesmotto von Sachsen-Anhalt in „Deutsch denken“ ändern.",
+      "event_date": "2026-12-21",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung der Änderung des Landesmottos zu „Deutsch denken",
+      "evidence": [
+        {
+          "claim_id": "pol_cda5dd599f95_76174ebdfae89b80_c1",
+          "document_id": "doc_76174ebdfae89b80",
+          "document_revision": "c6e3bf93cacadd906603c7651aa7df5483cb0cac21234168a788409bb7c1f51e",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0c3ae5ef7bb3cd84",
+      "origin": "ai_validated",
+      "policy_id": "pol_cda5dd599f95",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_f7fc57ca79c7_c4e42eeaf672c05c_c1",
               "document_id": "doc_c4e42eeaf672c05c",
               "document_revision": "fcd179038155217e524da2d470ad38c8cf791a60096d8d30138234313ab5a3a3",
@@ -14193,6 +14620,52 @@
       "resulting_status": "planned",
       "schema_version": 1,
       "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_5e565141c53b283c_c1",
+              "document_id": "doc_5e565141c53b283c",
+              "document_revision": "f2b51a99b8ecb31d0a96edf9f0ee46722f98acd68b3b6bd2f5645db06f1ecede",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f7fc57ca79c7_5e565141c53b283c_c1",
+          "text": "Der Bericht schreibt der AfD die Absicht zu, vorerst keine neuen Windenergieanlagen genehmigen zu lassen."
+        }
+      ],
+      "description": "Der Bericht schreibt der AfD die Absicht zu, vorerst keine neuen Windenergieanlagen genehmigen zu lassen.",
+      "event_date": "2026-12-22",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, vorerst keine neuen Windenergieanlagen zu geneh",
+      "evidence": [
+        {
+          "claim_id": "pol_f7fc57ca79c7_5e565141c53b283c_c1",
+          "document_id": "doc_5e565141c53b283c",
+          "document_revision": "f2b51a99b8ecb31d0a96edf9f0ee46722f98acd68b3b6bd2f5645db06f1ecede",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_de4aea3698dc9e4a",
+      "origin": "ai_validated",
+      "policy_id": "pol_f7fc57ca79c7",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-22T14:51:46Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
       "supersedes_event_id": null,
       "validation_version": 1
     }
