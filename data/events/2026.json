@@ -14668,6 +14668,52 @@
       "stage": "submitted",
       "supersedes_event_id": null,
       "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_f7fc57ca79c7_5d722ff75cc268a9_c1",
+              "document_id": "doc_5d722ff75cc268a9",
+              "document_revision": "040f4ad2065a2eb3dcb884480a25f3cc916bdc6ffeffad55a6c6cbffb68de131",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_f7fc57ca79c7_5d722ff75cc268a9_c1",
+          "text": "Die AfD will vorerst keine neuen Windenergieanlagen genehmigen."
+        }
+      ],
+      "description": "Die AfD will vorerst keine neuen Windenergieanlagen genehmigen.",
+      "event_date": "2026-12-23",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, vorerst keine neuen Windenergieanlagen zu geneh",
+      "evidence": [
+        {
+          "claim_id": "pol_f7fc57ca79c7_5d722ff75cc268a9_c1",
+          "document_id": "doc_5d722ff75cc268a9",
+          "document_revision": "040f4ad2065a2eb3dcb884480a25f3cc916bdc6ffeffad55a6c6cbffb68de131",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_91edbce7dc553d5e",
+      "origin": "ai_validated",
+      "policy_id": "pol_f7fc57ca79c7",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-23T14:43:20Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "submitted",
+      "supersedes_event_id": null,
+      "validation_version": 1
     }
   ],
   "schema_version": 1

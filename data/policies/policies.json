@@ -3487,19 +3487,20 @@
         "ev_0e4c992eb456ed2f",
         "ev_e66fcf7e50cf0c97",
         "ev_3a5c0ab10b999611",
-        "ev_de4aea3698dc9e4a"
+        "ev_de4aea3698dc9e4a",
+        "ev_91edbce7dc553d5e"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_f7fc57ca79c7",
       "instrument": "other",
-      "last_event_date": "2026-12-22",
+      "last_event_date": "2026-12-23",
       "latest_evidence": [
         {
-          "claim_id": "pol_f7fc57ca79c7_5e565141c53b283c_c1",
-          "document_id": "doc_5e565141c53b283c",
-          "document_revision": "f2b51a99b8ecb31d0a96edf9f0ee46722f98acd68b3b6bd2f5645db06f1ecede",
+          "claim_id": "pol_f7fc57ca79c7_5d722ff75cc268a9_c1",
+          "document_id": "doc_5d722ff75cc268a9",
+          "document_revision": "040f4ad2065a2eb3dcb884480a25f3cc916bdc6ffeffad55a6c6cbffb68de131",
           "locator": null,
           "support": "attributed"
         }
@@ -3509,7 +3510,7 @@
       "schema_version": 1,
       "short_description": "Die neue Landesregierung fordert einen Kurswechsel in der Energiepolitik.",
       "title": "Kurswechsel in der Energiepolitik und veränderter Energiemix",
-      "updated_at": "2026-12-22T14:51:46Z"
+      "updated_at": "2026-12-23T14:43:20Z"
     },
     {
       "actors": [
