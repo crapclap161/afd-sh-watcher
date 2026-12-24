@@ -1874,19 +1874,20 @@
         "ev_a6ca9d73b631ed50",
         "ev_d12da39a975c3c0e",
         "ev_8c15877d10f9f28a",
-        "ev_01ab0848b6340dbb"
+        "ev_01ab0848b6340dbb",
+        "ev_7f0b11144d6b4836"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_9845e849cfc9",
       "instrument": "administrative_measure",
-      "last_event_date": "2026-12-20",
+      "last_event_date": "2026-12-24",
       "latest_evidence": [
         {
-          "claim_id": "pol_9845e849cfc9_3a7ce2a19777b716_c1",
-          "document_id": "doc_3a7ce2a19777b716",
-          "document_revision": "7414334d66b584fae9d4b3893d5bb151c49e0c8217580e5e9ccafe58d73e6c96",
+          "claim_id": "pol_9845e849cfc9_d2cc5f1094b3250c_c1",
+          "document_id": "doc_d2cc5f1094b3250c",
+          "document_revision": "4acaca5a5e169d56d831fe32244cd6a30ad1bbbd1e6f2eb7f15ac4e31a2dfba5",
           "locator": null,
           "support": "attributed"
         }
@@ -1896,7 +1897,7 @@
       "schema_version": 1,
       "short_description": "Das AfD-Programm fordert, Verfassungsschutzberichte, die missliebige Parteien an den Pranger der Demokratie stellten, abzuschaffen.",
       "title": "Verfassungsschutz und Extremismusbeobachtung",
-      "updated_at": "2026-12-22T03:05:47Z"
+      "updated_at": "2026-12-24T14:43:20Z"
     },
     {
       "actors": [
@@ -3220,7 +3221,8 @@
         "ev_cdfd1567d9af0d5a",
         "ev_50009a42cac4ae3a",
         "ev_312b7f36428d736f",
-        "ev_7ab696220f143cb4"
+        "ev_7ab696220f143cb4",
+        "ev_3c6d3f7be7725f55"
       ],
       "first_event_date": "2026-12-07",
       "geography": "Sachsen-Anhalt",
@@ -3244,7 +3246,7 @@
       "schema_version": 1,
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
-      "updated_at": "2026-12-22T14:51:46Z"
+      "updated_at": "2026-12-24T14:43:20Z"
     },
     {
       "actors": [
