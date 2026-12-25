@@ -834,6 +834,17 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/faq-verfassungsschutz-100.html"
+    },
+    {
+      "created_at": "2026-12-25T14:36:51Z",
+      "document_id": "doc_235f5c04d5deec80",
+      "id": "rev_cafcb89b7f94",
+      "published_date": "2026-12-24",
+      "reasons": [
+        "Die Prüfung wird in einer Zwischenüberschrift als laufend bezeichnet; der Fließtext belegt jedoch keine konkrete Handlung oder ausdrückliche Ankündigung des Ministers."
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/staatsrechtler,afd-neubewertung-100.html"
     }
   ],
   "schema_version": 1

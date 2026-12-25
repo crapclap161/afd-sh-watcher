@@ -14772,6 +14772,65 @@
         {
           "evidence": [
             {
+              "claim_id": "pol_9845e849cfc9_235f5c04d5deec80_c1",
+              "document_id": "doc_235f5c04d5deec80",
+              "document_revision": "37d74ff2ea31dca5c6a4b7baf2f335a5daf94dadcdec342f19fdb247a9e9a3c1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_235f5c04d5deec80_c1",
+          "text": "Der Beitrag berichtet, die AfD-geführte Landesregierung prüfe die Einstufung des eigenen Landesverbands als rechtsextremistisch."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_9845e849cfc9_235f5c04d5deec80_c2",
+              "document_id": "doc_235f5c04d5deec80",
+              "document_revision": "37d74ff2ea31dca5c6a4b7baf2f335a5daf94dadcdec342f19fdb247a9e9a3c1",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_9845e849cfc9_235f5c04d5deec80_c2",
+          "text": "Der Beitrag nennt Matthias Büttner als Innenminister Sachsen-Anhalts und als AfD-Mitglied."
+        }
+      ],
+      "description": "Der Beitrag berichtet, die AfD-geführte Landesregierung prüfe die Einstufung des eigenen Landesverbands als rechtsextremistisch.",
+      "event_date": "2026-12-24",
+      "event_date_precision": "day",
+      "event_type": "Prüfung einer Änderung der Einstufung des AfD-Landesverbands",
+      "evidence": [
+        {
+          "claim_id": "pol_9845e849cfc9_235f5c04d5deec80_c1",
+          "document_id": "doc_235f5c04d5deec80",
+          "document_revision": "37d74ff2ea31dca5c6a4b7baf2f335a5daf94dadcdec342f19fdb247a9e9a3c1",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_4bbbee4960b624e0",
+      "origin": "ai_validated",
+      "policy_id": "pol_9845e849cfc9",
+      "previous_status": "in_progress",
+      "recorded_at": "2026-12-25T14:36:51Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
               "claim_id": "pol_9845e849cfc9_d2cc5f1094b3250c_c1",
               "document_id": "doc_d2cc5f1094b3250c",
               "document_revision": "4acaca5a5e169d56d831fe32244cd6a30ad1bbbd1e6f2eb7f15ac4e31a2dfba5",
