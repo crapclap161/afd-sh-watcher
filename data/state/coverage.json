@@ -4,10 +4,10 @@
     "_run": {
       "ai_blocked": null,
       "ai_requests": 1,
-      "at": "2026-12-26T14:00:50Z",
-      "changed_docs": 2,
+      "at": "2026-12-27T14:19:26Z",
+      "changed_docs": 3,
       "fetched": 141,
-      "last_success_at": "2026-12-26T14:00:50Z",
+      "last_success_at": "2026-12-27T14:19:26Z",
       "new_docs": 12,
       "run_status": "ok"
     },
@@ -39,9 +39,9 @@
       "mdr_sachsen_anhalt": {
         "archive": "nein (RSS enthält nur aktuelle Beiträge)",
         "checked_from": "2025-07-08",
-        "checked_to": "2026-12-26",
+        "checked_to": "2026-12-27",
         "desired_from": "2016-01-01",
-        "documents": 453,
+        "documents": 461,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "mz": {
@@ -55,9 +55,9 @@
       "tagesschau_innenpolitik": {
         "archive": "nein (RSS enthält nur aktuelle Beiträge)",
         "checked_from": "2026-12-08",
-        "checked_to": "2026-12-26",
+        "checked_to": "2026-12-27",
         "desired_from": "2016-01-01",
-        "documents": 108,
+        "documents": 112,
         "gaps": "Vollständigkeit nicht garantiert; Zeitraum vor dem ersten Abruf nicht geprüft."
       },
       "volksstimme": {
