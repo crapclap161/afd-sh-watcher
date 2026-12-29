@@ -954,21 +954,38 @@
           ],
           "name": "Martin Reichardt (AfD)",
           "role": "supporter"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_bf1907f66938_d5b7399fbfe6dc8c_c1",
+              "document_id": "doc_d5b7399fbfe6dc8c",
+              "document_revision": "b8d4613251b4ba55d43d9d9e724187cd3e7689e809182eb7d35e78eb088a2f03",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "AfD Sachsen-Anhalt",
+          "role": "initiator"
         }
       ],
       "category": null,
       "created_at": "2026-12-11T00:01:06Z",
-      "current_stage": "announced",
-      "current_status": "planned",
+      "current_stage": "debated",
+      "current_status": "in_progress",
       "event_ids": [
         "ev_1878c2bf69832fec",
         "ev_2b4c5ea8279fe6dc",
+        "ev_32a7bac4290e52dd",
+        "ev_41ea368c4bdeb73c",
         "ev_5c5b5caba9e34bae",
         "ev_6a5c1378cecac515",
         "ev_779fca054748fc4b",
         "ev_787a89fa555657ff",
         "ev_99af94a97d314a67",
+        "ev_9c1d8987e9fbe866",
         "ev_9fdf13f10ebc8819",
+        "ev_a0a43c40e7ef4ee0",
         "ev_a8c3205b832abd5e",
         "ev_ac6f508e5b6d7558",
         "ev_b11fcd17d33f661a",
@@ -976,27 +993,25 @@
         "ev_b5713a75922e9999",
         "ev_b9f180eb5beef92a",
         "ev_cfaa89fb5c9f7858",
+        "ev_d11bd6798e1f9f31",
         "ev_d9d650d7163c882b",
         "ev_dc437b1707a6604c",
         "ev_e6ff4cc5fdb1462c",
         "ev_e7abdd62f7ee1132",
-        "ev_e90772821ac443c8",
-        "ev_d11bd6798e1f9f31",
         "ev_e8943aac667f5030",
-        "ev_a0a43c40e7ef4ee0",
-        "ev_41ea368c4bdeb73c"
+        "ev_e90772821ac443c8"
       ],
       "first_event_date": "2026-12-09",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_5293ff44eca9",
       "instrument": "budget",
-      "last_event_date": "2026-12-21",
+      "last_event_date": "2026-12-29",
       "latest_evidence": [
         {
-          "claim_id": "pol_5293ff44eca9_ce44584f91c12967_c1",
-          "document_id": "doc_ce44584f91c12967",
-          "document_revision": "d7b445e185641608a0d888f2c99a1b017ccdec0b1b172158b6bac0635966931b",
+          "claim_id": "pol_96fb4b79cad2_2784cdf2a03dbdfb_c1",
+          "document_id": "doc_2784cdf2a03dbdfb",
+          "document_revision": "a783dd5b18378d23d03d05e73870a8fc1dbe05b9c210ce5d7d83d0e42e9b02ed",
           "locator": null,
           "support": "attributed"
         }
@@ -1005,8 +1020,8 @@
       "related_policy_ids": [],
       "schema_version": 1,
       "short_description": "Laut Bericht sollen Vereine und Stiftungen weniger oder gar kein Geld mehr erhalten.",
-      "title": "Förderpolitik: Zuschüsse für Vereine und Stiftungen",
-      "updated_at": "2026-12-22T14:51:46Z"
+      "title": "Förderpolitik: Kürzungen und Bedingungen staatlicher Zuschüsse",
+      "updated_at": "2026-12-29T15:40:33Z"
     },
     {
       "actors": [

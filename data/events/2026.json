@@ -14898,6 +14898,111 @@
       "stage": "implementing",
       "supersedes_event_id": null,
       "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_bf1907f66938_d5b7399fbfe6dc8c_c1",
+              "document_id": "doc_d5b7399fbfe6dc8c",
+              "document_revision": "b8d4613251b4ba55d43d9d9e724187cd3e7689e809182eb7d35e78eb088a2f03",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_bf1907f66938_d5b7399fbfe6dc8c_c1",
+          "text": "Die AfD will die Landesförderung für Provenienzforschung in Höhe von 73.500 Euro pro Jahr streichen."
+        }
+      ],
+      "description": "Die AfD will die Landesförderung für Provenienzforschung in Höhe von 73.500 Euro pro Jahr streichen.",
+      "event_date": "2026-12-28",
+      "event_date_precision": "day",
+      "event_type": "Im Wahlprogramm angekündigte Streichung der Landesförderung ",
+      "evidence": [
+        {
+          "claim_id": "pol_bf1907f66938_d5b7399fbfe6dc8c_c1",
+          "document_id": "doc_d5b7399fbfe6dc8c",
+          "document_revision": "b8d4613251b4ba55d43d9d9e724187cd3e7689e809182eb7d35e78eb088a2f03",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_32a7bac4290e52dd",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": null,
+      "recorded_at": "2026-12-29T15:40:33Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_96fb4b79cad2_2784cdf2a03dbdfb_c1",
+              "document_id": "doc_2784cdf2a03dbdfb",
+              "document_revision": "a783dd5b18378d23d03d05e73870a8fc1dbe05b9c210ce5d7d83d0e42e9b02ed",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_96fb4b79cad2_2784cdf2a03dbdfb_c1",
+          "text": "Der AfD wird die Ankündigung zugeschrieben, die Förderung von Kulturinstitutionen von einer Patriotismus-Klausel abhängig zu machen."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_96fb4b79cad2_2784cdf2a03dbdfb_c2",
+              "document_id": "doc_2784cdf2a03dbdfb",
+              "document_revision": "a783dd5b18378d23d03d05e73870a8fc1dbe05b9c210ce5d7d83d0e42e9b02ed",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_96fb4b79cad2_2784cdf2a03dbdfb_c2",
+          "text": "Der Artikel berichtet, dass der Landtag den AfD-Vorschlag am 16. Dezember abgelehnt habe."
+        }
+      ],
+      "description": "Der AfD wird die Ankündigung zugeschrieben, die Förderung von Kulturinstitutionen von einer Patriotismus-Klausel abhängig zu machen.",
+      "event_date": "2026-12-29",
+      "event_date_precision": "day",
+      "event_type": "Der Artikel berichtet, der Landtag habe den Vorschlag abgele",
+      "evidence": [
+        {
+          "claim_id": "pol_96fb4b79cad2_2784cdf2a03dbdfb_c1",
+          "document_id": "doc_2784cdf2a03dbdfb",
+          "document_revision": "a783dd5b18378d23d03d05e73870a8fc1dbe05b9c210ce5d7d83d0e42e9b02ed",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_9c1d8987e9fbe866",
+      "origin": "ai_validated",
+      "policy_id": "pol_5293ff44eca9",
+      "previous_status": null,
+      "recorded_at": "2026-12-29T15:40:33Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "debated",
+      "supersedes_event_id": null,
+      "validation_version": 1
     }
   ],
   "schema_version": 1

@@ -224,6 +224,24 @@
       "record_id": "pol_579baa449758",
       "target_id": "pol_933a048f3562",
       "timestamp": "2026-12-18T05:47:26Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Alle drei Vorhaben betreffen die Vergabe staatlicher Fördermittel: Kürzungen, Streichungen oder eine inhaltliche Förderbedingung.",
+      "record_id": "pol_96fb4b79cad2",
+      "target_id": "pol_5293ff44eca9",
+      "timestamp": "2026-12-29T15:40:33Z"
+    },
+    {
+      "action": "merge",
+      "evidence_refs": [],
+      "operator": "ai-consolidation",
+      "reason": "Alle drei Vorhaben betreffen die Vergabe staatlicher Fördermittel: Kürzungen, Streichungen oder eine inhaltliche Förderbedingung.",
+      "record_id": "pol_bf1907f66938",
+      "target_id": "pol_5293ff44eca9",
+      "timestamp": "2026-12-29T15:40:33Z"
     }
   ],
   "schema_version": 1
