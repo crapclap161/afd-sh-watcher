@@ -867,6 +867,18 @@
       ],
       "source_id": "mdr_sachsen_anhalt",
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/nazis-ns-kunst-museum-forschung-druck,raubkunst-mifri-akt-100.html"
+    },
+    {
+      "created_at": "2026-12-31T15:09:22Z",
+      "document_id": "doc_6dd1cb2948947cd2",
+      "id": "rev_b5ed8d2a893b",
+      "published_date": "2026-12-30",
+      "reasons": [
+        "Beim berichteten Schritt zur Verlängerung der Geschwisterkindregelung sind formaler Beschluss, umsetzende Stelle und genauer Verfahrensstand nicht eindeutig belegt.",
+        "policy:ambiguous:Der Bericht nennt die Verlängerung als ersten Schritt, legt "
+      ],
+      "source_id": "mdr_sachsen_anhalt",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/2027-afd-ministerpraesident-brandmauer,neujahrsansprache-siegmund-100.html"
     }
   ],
   "schema_version": 1

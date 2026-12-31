@@ -15003,6 +15003,65 @@
       "stage": "debated",
       "supersedes_event_id": null,
       "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_6dd1cb2948947cd2_c1",
+              "document_id": "doc_6dd1cb2948947cd2",
+              "document_revision": "394255d9b5c65f3f00fb852d2623b4b73f8980a853fd148f6d85163ee1dc6283",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_185368bfc403_6dd1cb2948947cd2_c1",
+          "text": "Siegmund erklärte, seine Regierung strebe beitragsfreie Kita-Betreuung an."
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_6dd1cb2948947cd2_c2",
+              "document_id": "doc_6dd1cb2948947cd2",
+              "document_revision": "394255d9b5c65f3f00fb852d2623b4b73f8980a853fd148f6d85163ee1dc6283",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_185368bfc403_6dd1cb2948947cd2_c2",
+          "text": "Der Bericht nennt keine Angaben dazu, wann und wie die Regierung das Vorhaben umsetzen und finanzieren will."
+        }
+      ],
+      "description": "Siegmund erklärte, seine Regierung strebe beitragsfreie Kita-Betreuung an.",
+      "event_date": "2026-12-30",
+      "event_date_precision": "day",
+      "event_type": "Siegmund kündigt das Ziel beitragsfreier Kita-Betreuung durc",
+      "evidence": [
+        {
+          "claim_id": "pol_185368bfc403_6dd1cb2948947cd2_c1",
+          "document_id": "doc_6dd1cb2948947cd2",
+          "document_revision": "394255d9b5c65f3f00fb852d2623b4b73f8980a853fd148f6d85163ee1dc6283",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_d31a848b2fe3bd3c",
+      "origin": "ai_validated",
+      "policy_id": "pol_185368bfc403",
+      "previous_status": "planned",
+      "recorded_at": "2026-12-31T15:09:22Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
     }
   ],
   "schema_version": 1
