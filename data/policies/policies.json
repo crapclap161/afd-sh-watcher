@@ -139,6 +139,19 @@
           ],
           "name": "Ulrich Siegmund",
           "role": "initiator"
+        },
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_eddb5520950a901e_c1",
+              "document_id": "doc_eddb5520950a901e",
+              "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "name": "Landesregierung Sachsen-Anhalt",
+          "role": "implementer"
         }
       ],
       "category": null,
@@ -152,19 +165,20 @@
         "ev_b1351cefe90c24ec",
         "ev_da2d4dfe1b98d217",
         "ev_fcca0967c3511b47",
-        "ev_d31a848b2fe3bd3c"
+        "ev_d31a848b2fe3bd3c",
+        "ev_ecb3168281a78a77"
       ],
       "first_event_date": "2026-12-10",
       "geography": "Sachsen-Anhalt",
       "government_level": "state",
       "id": "pol_185368bfc403",
       "instrument": "motion",
-      "last_event_date": "2026-12-30",
+      "last_event_date": "2027-01-02",
       "latest_evidence": [
         {
-          "claim_id": "pol_185368bfc403_6dd1cb2948947cd2_c1",
-          "document_id": "doc_6dd1cb2948947cd2",
-          "document_revision": "394255d9b5c65f3f00fb852d2623b4b73f8980a853fd148f6d85163ee1dc6283",
+          "claim_id": "pol_185368bfc403_eddb5520950a901e_c1",
+          "document_id": "doc_eddb5520950a901e",
+          "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
           "locator": null,
           "support": "attributed"
         }
@@ -174,7 +188,7 @@
       "schema_version": 1,
       "short_description": "Der Landtag beschloss die Verlängerung des Geschwisterbonus; laut Bericht setzten sich AfD und BSW mit ihrem Antrag durch.",
       "title": "Kita-Gebühren und Geschwisterentlastung",
-      "updated_at": "2026-12-31T15:09:22Z"
+      "updated_at": "2027-01-02T14:19:46Z"
     },
     {
       "actors": [
@@ -3259,7 +3273,8 @@
         "ev_50009a42cac4ae3a",
         "ev_312b7f36428d736f",
         "ev_7ab696220f143cb4",
-        "ev_3c6d3f7be7725f55"
+        "ev_3c6d3f7be7725f55",
+        "ev_0800e89b778c5d7a"
       ],
       "first_event_date": "2026-12-07",
       "geography": "Sachsen-Anhalt",
@@ -3283,7 +3298,7 @@
       "schema_version": 1,
       "short_description": "Laut Liveticker bekräftigte Staatskanzleichef Laurens Nothdurft vor der Rundfunkkommission der Länder den Plan der Landesregierung, sämtliche Rundfunkstaatsverträge zu kündigen.",
       "title": "Rundfunkstaatsverträge: Kündigung und Neuorganisation",
-      "updated_at": "2026-12-24T14:43:20Z"
+      "updated_at": "2027-01-02T14:19:46Z"
     },
     {
       "actors": [

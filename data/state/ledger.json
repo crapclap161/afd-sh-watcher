@@ -119,6 +119,12 @@
       "input_tokens": 7907,
       "output_tokens": 338,
       "requests": 2
+    },
+    "2027-01-02": {
+      "cost_usd": 0.002555,
+      "input_tokens": 7954,
+      "output_tokens": 3519,
+      "requests": 2
     }
   },
   "schema_version": 1

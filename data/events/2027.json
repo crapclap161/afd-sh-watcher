@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_e36eb968810d_eddb5520950a901e_c1",
+              "document_id": "doc_eddb5520950a901e",
+              "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
+              "locator": null,
+              "support": "attributed"
+            },
+            {
+              "claim_id": "pol_e36eb968810d_eddb5520950a901e_c1",
+              "document_id": "doc_eddb5520950a901e",
+              "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_e36eb968810d_eddb5520950a901e_c1",
+          "text": "Der Bericht beschreibt, dass die Landesregierung die Kündigung der Medienstaatsverträge auf den Weg bringt und Siegmund die Kündigung des MDR-Staatsvertrags sowie weiterer medienrechtlicher Staatsverträge vorantreibt."
+        }
+      ],
+      "description": "Der Bericht beschreibt, dass die Landesregierung die Kündigung der Medienstaatsverträge auf den Weg bringt und Siegmund die Kündigung des MDR-Staatsvertrags sowie weiterer medienrechtlicher Staatsverträge vorantreibt.",
+      "event_date": "2027-01-02",
+      "event_date_precision": "day",
+      "event_type": "Die Landesregierung bringt die Kündigung des MDR-Staatsvertr",
+      "evidence": [
+        {
+          "claim_id": "pol_e36eb968810d_eddb5520950a901e_c1",
+          "document_id": "doc_eddb5520950a901e",
+          "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_0800e89b778c5d7a",
+      "origin": "ai_validated",
+      "policy_id": "pol_e36eb968810d",
+      "previous_status": "in_progress",
+      "recorded_at": "2027-01-02T14:19:46Z",
+      "resulting_status": "in_progress",
+      "schema_version": 1,
+      "stage": "implementing",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    },
+    {
+      "analysis_metadata": {
+        "model": "gpt-6-luna",
+        "prompt_hash": "92721cc5d333b3f7",
+        "provider": "openai",
+        "schema_version": "1"
+      },
+      "claims": [
+        {
+          "evidence": [
+            {
+              "claim_id": "pol_185368bfc403_eddb5520950a901e_c1",
+              "document_id": "doc_eddb5520950a901e",
+              "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
+              "locator": null,
+              "support": "attributed"
+            }
+          ],
+          "id": "pol_185368bfc403_eddb5520950a901e_c1",
+          "text": "Siegmund erklärte, seine Regierung strebe eine beitragsfreie Kita-Betreuung an."
+        }
+      ],
+      "description": "Siegmund erklärte, seine Regierung strebe eine beitragsfreie Kita-Betreuung an.",
+      "event_date": "2027-01-02",
+      "event_date_precision": "day",
+      "event_type": "Ankündigung, eine beitragsfreie Kita-Betreuung anzustreben",
+      "evidence": [
+        {
+          "claim_id": "pol_185368bfc403_eddb5520950a901e_c1",
+          "document_id": "doc_eddb5520950a901e",
+          "document_revision": "19c26cbaf839c51fc5ae0103ec85e2ed8b91e816185c609ed3e3756b91fb77aa",
+          "locator": null,
+          "support": "attributed"
+        }
+      ],
+      "id": "ev_ecb3168281a78a77",
+      "origin": "ai_validated",
+      "policy_id": "pol_185368bfc403",
+      "previous_status": "planned",
+      "recorded_at": "2027-01-02T14:19:46Z",
+      "resulting_status": "planned",
+      "schema_version": 1,
+      "stage": "announced",
+      "supersedes_event_id": null,
+      "validation_version": 1
+    }
+  ],
+  "schema_version": 1
+}
